@@ -1,0 +1,189 @@
+[09/26 23:20:02      0s] 
+[09/26 23:20:02      0s] Cadence Innovus(TM) Implementation System.
+[09/26 23:20:02      0s] Copyright 2020 Cadence Design Systems, Inc. All rights reserved worldwide.
+[09/26 23:20:02      0s] 
+[09/26 23:20:02      0s] Version:	v20.14-s095_1, built Mon Apr 19 14:41:42 PDT 2021
+[09/26 23:20:02      0s] Options:	
+[09/26 23:20:02      0s] Date:		Fri Sep 26 23:20:02 2025
+[09/26 23:20:02      0s] Host:		nsdcs.iiti.ac.in (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (4cores*4cpus*Intel(R) Xeon(R) CPU E5-1607 v3 @ 3.10GHz 10240KB)
+[09/26 23:20:02      0s] OS:		CentOS Linux release 7.9.2009 (Core)
+[09/26 23:20:02      0s] 
+[09/26 23:20:02      0s] License:
+[09/26 23:20:03      0s] 		invs	Innovus Implementation System	20.1	checkout succeeded
+[09/26 23:20:03      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[09/26 23:20:17     13s] @(#)CDS: Innovus v20.14-s095_1 (64bit) 04/19/2021 14:41 (Linux 2.6.32-431.11.2.el6.x86_64)
+[09/26 23:20:17     13s] @(#)CDS: NanoRoute 20.14-s095_1 NR210411-1939/20_14-UB (database version 18.20.547) {superthreading v2.13}
+[09/26 23:20:17     13s] @(#)CDS: AAE 20.14-s018 (64bit) 04/19/2021 (Linux 2.6.32-431.11.2.el6.x86_64)
+[09/26 23:20:17     13s] @(#)CDS: CTE 20.14-s027_1 () Apr 13 2021 21:29:07 ( )
+[09/26 23:20:17     13s] @(#)CDS: SYNTECH 20.14-s017_1 () Mar 25 2021 13:07:27 ( )
+[09/26 23:20:17     13s] @(#)CDS: CPE v20.14-s080
+[09/26 23:20:17     13s] @(#)CDS: IQuantus/TQuantus 20.1.1-s460 (64bit) Fri Mar 5 18:46:16 PST 2021 (Linux 2.6.32-431.11.2.el6.x86_64)
+[09/26 23:20:17     13s] @(#)CDS: OA 22.60-p052 Thu Feb 25 10:35:13 2021
+[09/26 23:20:17     13s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[09/26 23:20:17     13s] @(#)CDS: RCDB 11.15.0
+[09/26 23:20:17     13s] @(#)CDS: STYLUS 20.10-p026_1 (03/12/2021 08:04 PST)
+[09/26 23:20:17     13s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_8716_nsdcs.iiti.ac.in_Chandrahaas_WOlKvX.
+
+[09/26 23:20:17     13s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[09/26 23:20:18     15s] 
+[09/26 23:20:18     15s] **INFO:  MMMC transition support version v31-84 
+[09/26 23:20:18     15s] 
+[09/26 23:20:18     15s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[09/26 23:20:18     15s] <CMD> suppressMessage ENCEXT-2799
+[09/26 23:20:18     15s] <CMD> win
+[09/26 23:20:35     17s] <CMD> encMessage warning 0
+[09/26 23:20:35     17s] Suppress "**WARN ..." messages.
+[09/26 23:20:35     17s] <CMD> encMessage debug 0
+[09/26 23:20:35     17s] <CMD> encMessage info 0
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'apc3d01' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03ed' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b21eu' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b25eu' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3d00' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:20:36     17s] **WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+[09/26 23:20:36     17s] To increase the message display limit, refer to the product command reference manual.
+[09/26 23:20:36     17s] Loading view definition file from /opt/chandrahaas/TEST/07_FP/FloorPlanning/rca_fp_filler.enc.dat/viewDefinition.tcl
+[09/26 23:20:37     19s] *** End library_loading (cpu=0.03min, real=0.02min, mem=19.3M, fe_cpu=0.33min, fe_real=0.58min, fe_mem=832.8M) ***
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'aoim22d1' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'aoim22d1' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'or04d2' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'or04d2' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'an02d1' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'an02d1' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'nd02da' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'nd02da' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'dl03d2' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'dl03d2' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'invtd7' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'invtd7' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'slnht2' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'slnht2' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'aoim22d2' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'aoim22d2' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'mffnrb2' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'mffnrb2' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'nr03d7' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'nr03d7' is defined in LEF but not in the timing library.
+[09/26 23:20:37     19s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[09/26 23:20:37     19s] To increase the message display limit, refer to the product command reference manual.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3t03u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3t03d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3t03' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3t02u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3t02d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3t02' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3t01u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3t01d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3t01' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3o03' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3o02' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pt3o01' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pc3t05u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pc3t05d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pc3t05' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pc3t04u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pc3t04d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pc3t04' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pc3t03u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (IMPTS-282):	Cell 'pc3t03d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:20:37     19s] **WARN: (EMS-27):	Message (IMPTS-282) has exceeded the current message display limit of 20.
+[09/26 23:20:37     19s] To increase the message display limit, refer to the product command reference manual.
+[09/26 23:20:37     19s] *** Netlist is unique.
+[09/26 23:20:37     19s] **WARN: (IMPFP-3961):	The techSite 'CO_MSTR_c' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[09/26 23:20:37     19s] **WARN: (IMPFP-3961):	The techSite 'IOSite_c' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[09/26 23:20:38     19s] Loading preference file /opt/chandrahaas/TEST/07_FP/FloorPlanning/rca_fp_filler.enc.dat/gui.pref.tcl ...
+[09/26 23:20:38     20s] 
+[09/26 23:20:38     20s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[09/26 23:20:38     20s] 
+[09/26 23:20:38     20s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[09/26 23:20:38     20s] 
+[09/26 23:20:38     20s] TimeStamp Deleting Cell Server Begin ...
+[09/26 23:20:38     20s] 
+[09/26 23:20:38     20s] TimeStamp Deleting Cell Server End ...
+[09/26 23:20:38     20s] 
+[09/26 23:20:38     20s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[09/26 23:20:38     20s] 
+[09/26 23:20:38     20s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[09/26 23:20:38     20s] **WARN: (IMPFP-3961):	The techSite 'CO_MSTR_c' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[09/26 23:20:38     20s] **WARN: (IMPFP-3961):	The techSite 'IOSite_c' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[09/26 23:20:43     20s] Loading place ...
+[09/26 23:20:44     20s] **WARN: (IMPEXT-2662):	Cap table /opt/chandrahaas/TEST/07_FP/FloorPlanning/rca_fp_filler.enc.dat/libs/mmmc/SCL_NEW_26092019_basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
+[09/26 23:20:44     20s] **WARN: (IMPEXT-2662):	Cap table /opt/chandrahaas/TEST/07_FP/FloorPlanning/rca_fp_filler.enc.dat/libs/mmmc/SCL_NEW_26092019_basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
+[09/26 23:20:44     20s] 
+[09/26 23:20:44     20s] TimeStamp Deleting Cell Server Begin ...
+[09/26 23:20:44     20s] 
+[09/26 23:20:44     20s] TimeStamp Deleting Cell Server End ...
+[09/26 23:20:44     20s] 
+[09/26 23:20:44     20s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[09/26 23:20:44     20s] 
+[09/26 23:20:44     20s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[09/26 23:20:44     20s] 
+[09/26 23:20:44     20s] TimeStamp Deleting Cell Server Begin ...
+[09/26 23:20:44     20s] 
+[09/26 23:20:44     20s] TimeStamp Deleting Cell Server End ...
+[09/26 23:20:44     20s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version 20.14-s095_1. They will be removed in the next release. 
+[09/26 23:20:44     20s] timing_enable_default_delay_arc
+[09/26 23:20:48     21s] <CMD> zoomBox -1037.04300 162.17100 2714.53300 1975.92200
+[09/26 23:20:48     21s] <CMD> zoomBox -495.73400 864.89100 1462.61400 1811.68100
+[09/26 23:20:49     21s] <CMD> zoomBox -407.06200 980.06000 1257.53500 1784.83200
+[09/26 23:20:49     21s] <CMD> zoomBox -113.05800 1333.09000 625.53400 1690.17200
+[09/26 23:20:49     21s] <CMD> zoomBox -47.98400 1411.22800 485.64900 1669.22000
+[09/26 23:20:49     21s] <CMD> zoomBox 17.39400 1489.73100 345.11100 1648.17000
+[09/26 23:20:50     21s] <CMD> zoomBox 33.00100 1508.47100 311.56100 1643.14500
+[09/26 23:20:50     21s] <CMD> zoomBox 17.39200 1489.73000 345.11100 1648.17000
+[09/26 23:20:50     21s] <CMD> zoomBox -77.88600 1375.32500 549.92100 1678.84700
+[09/26 23:20:51     21s] <CMD> zoomBox -113.06200 1333.08800 625.53500 1690.17300
+[09/26 23:20:51     21s] <CMD> zoomBox -154.44500 1283.39700 714.49300 1703.49700
+[09/26 23:20:51     21s] <CMD> zoomBox -407.07000 980.05600 1257.54200 1784.83500
+[09/26 23:20:52     21s] <CMD> zoomBox -500.33700 868.06500 1458.03000 1814.86400
+[09/26 23:20:53     21s] <CMD> setDrawView place
+[09/26 23:20:54     21s] <CMD> zoomBox -682.17400 767.69100 1621.78700 1881.57200
+[09/26 23:20:54     21s] <CMD> zoomBox -1443.24400 347.23400 2308.37400 2161.00500
+[09/26 23:20:54     21s] <CMD> zoomBox -1790.79000 154.94900 2622.87800 2288.79700
+[09/26 23:20:55     21s] <CMD> zoomBox -2196.39100 -76.42100 2996.16100 2433.98900
+[09/26 23:20:57     22s] <CMD> zoomBox -756.14000 795.19200 1954.40500 2105.64200
+[09/26 23:20:57     22s] <CMD> zoomBox -149.21100 1162.49400 1515.40400 1967.27500
+[09/26 23:20:57     22s] <CMD> zoomBox 388.13300 1487.68500 1126.73300 1844.77100
+[09/26 23:20:58     22s] <CMD> zoomBox 452.42100 1526.59100 1080.23200 1830.11500
+[09/26 23:20:59     22s] <CMD> zoomBox 118.83100 1324.71000 1321.52100 1906.16700
+[09/26 23:20:59     22s] <CMD> zoomBox -149.21800 1162.49100 1515.40500 1967.27600
+[09/26 23:21:00     22s] <CMD> zoomBox -520.22100 937.96600 1783.75700 2051.85600
+[09/26 23:21:00     22s] <CMD> zoomBox -756.15400 795.18500 1954.41000 2105.64400
+[09/26 23:21:00     22s] <CMD> zoomBox -1360.27000 429.58500 2391.37600 2243.36900
+[09/26 23:21:01     22s] <CMD> zoomBox -2196.41600 -76.43500 2996.17400 2433.99300
+[09/26 23:21:14     25s] 
+--------------------------------------------------------------------------------
+Exiting Innovus on Fri Sep 26 23:21:14 2025
+  Total CPU time:     0:00:25
+  Total real time:    0:01:13
+  Peak memory (main): 1010.73MB
+
+[09/26 23:21:14     25s] 
+[09/26 23:21:14     25s] *** Memory Usage v#1 (Current mem = 1162.977M, initial mem = 284.301M) ***
+[09/26 23:21:14     25s] 
+[09/26 23:21:14     25s] *** Summary of all messages that are not suppressed in this session:
+[09/26 23:21:14     25s] Severity  ID               Count  Summary                                  
+[09/26 23:21:14     25s] WARNING   IMPLF-200           49  Pin '%s' in macro '%s' has no ANTENNAGAT...
+[09/26 23:21:14     25s] WARNING   IMPFP-3961           4  The techSite '%s' has no related standar...
+[09/26 23:21:14     25s] WARNING   IMPTS-282           92  Cell '%s' is not a level shifter cell bu...
+[09/26 23:21:14     25s] WARNING   IMPEXT-2662          2  Cap table %s does not have the EXTENDED ...
+[09/26 23:21:14     25s] WARNING   IMPVL-159         1435  Pin '%s' of cell '%s' is defined in LEF ...
+[09/26 23:21:14     25s] WARNING   IMPCTE-107           1  The following globals have been obsolete...
+[09/26 23:21:14     25s] *** Message Summary: 1583 warning(s), 0 error(s)
+[09/26 23:21:14     25s] 
+[09/26 23:21:14     25s] --- Ending "Innovus" (totcpu=0:00:25.1, real=0:01:12, mem=1163.0M) ---

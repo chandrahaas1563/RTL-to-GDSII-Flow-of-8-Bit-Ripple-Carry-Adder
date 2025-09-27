@@ -1,0 +1,612 @@
+[09/26 23:17:00      0s] 
+[09/26 23:17:00      0s] Cadence Innovus(TM) Implementation System.
+[09/26 23:17:00      0s] Copyright 2020 Cadence Design Systems, Inc. All rights reserved worldwide.
+[09/26 23:17:00      0s] 
+[09/26 23:17:00      0s] Version:	v20.14-s095_1, built Mon Apr 19 14:41:42 PDT 2021
+[09/26 23:17:00      0s] Options:	
+[09/26 23:17:00      0s] Date:		Fri Sep 26 23:17:00 2025
+[09/26 23:17:00      0s] Host:		nsdcs.iiti.ac.in (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (4cores*4cpus*Intel(R) Xeon(R) CPU E5-1607 v3 @ 3.10GHz 10240KB)
+[09/26 23:17:00      0s] OS:		CentOS Linux release 7.9.2009 (Core)
+[09/26 23:17:00      0s] 
+[09/26 23:17:00      0s] License:
+[09/26 23:17:01      0s] 		invs	Innovus Implementation System	20.1	checkout succeeded
+[09/26 23:17:01      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[09/26 23:17:15     13s] @(#)CDS: Innovus v20.14-s095_1 (64bit) 04/19/2021 14:41 (Linux 2.6.32-431.11.2.el6.x86_64)
+[09/26 23:17:15     13s] @(#)CDS: NanoRoute 20.14-s095_1 NR210411-1939/20_14-UB (database version 18.20.547) {superthreading v2.13}
+[09/26 23:17:15     13s] @(#)CDS: AAE 20.14-s018 (64bit) 04/19/2021 (Linux 2.6.32-431.11.2.el6.x86_64)
+[09/26 23:17:15     13s] @(#)CDS: CTE 20.14-s027_1 () Apr 13 2021 21:29:07 ( )
+[09/26 23:17:15     13s] @(#)CDS: SYNTECH 20.14-s017_1 () Mar 25 2021 13:07:27 ( )
+[09/26 23:17:15     13s] @(#)CDS: CPE v20.14-s080
+[09/26 23:17:15     13s] @(#)CDS: IQuantus/TQuantus 20.1.1-s460 (64bit) Fri Mar 5 18:46:16 PST 2021 (Linux 2.6.32-431.11.2.el6.x86_64)
+[09/26 23:17:15     13s] @(#)CDS: OA 22.60-p052 Thu Feb 25 10:35:13 2021
+[09/26 23:17:15     13s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[09/26 23:17:15     13s] @(#)CDS: RCDB 11.15.0
+[09/26 23:17:15     13s] @(#)CDS: STYLUS 20.10-p026_1 (03/12/2021 08:04 PST)
+[09/26 23:17:15     13s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_8084_nsdcs.iiti.ac.in_Chandrahaas_ojXkQ9.
+
+[09/26 23:17:15     13s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[09/26 23:17:17     15s] 
+[09/26 23:17:17     15s] **INFO:  MMMC transition support version v31-84 
+[09/26 23:17:17     15s] 
+[09/26 23:17:17     15s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[09/26 23:17:17     15s] <CMD> suppressMessage ENCEXT-2799
+[09/26 23:17:17     15s] <CMD> win
+[09/26 23:18:34     28s] <CMD> set init_gnd_net {VSS_CORE VSSO_CORE}
+[09/26 23:18:34     28s] <CMD> set init_lef_file {FloorPlanning/rca_fp_filler.enc.dat/libs/lef/scl18fs120_std.lef FloorPlanning/rca_fp_filler.enc.dat/libs/lef/scl18fs120_tech.lef FloorPlanning/rca_fp_filler.enc.dat/libs/lef/tsl18cio150_4lm.lef}
+[09/26 23:18:34     28s] <CMD> set init_design_settop 0
+[09/26 23:18:34     28s] <CMD> set init_verilog FloorPlanning/rca_fp_filler.enc.dat/rca.v.bin
+[09/26 23:18:34     28s] <CMD> set init_mmmc_file rca.view
+[09/26 23:18:34     28s] <CMD> set init_io_file rca.io
+[09/26 23:18:34     28s] <CMD> set init_pwr_net {VDD_CORE VDDO_CORE}
+[09/26 23:18:34     28s] <CMD> init_design
+[09/26 23:18:34     28s] #% Begin Load MMMC data ... (date=09/26 23:18:34, mem=664.1M)
+[09/26 23:18:34     28s] #% End Load MMMC data ... (date=09/26 23:18:34, total cpu=0:00:00.0, real=0:00:00.0, peak res=664.5M, current mem=664.5M)
+[09/26 23:18:34     28s] 
+[09/26 23:18:34     28s] Loading LEF file FloorPlanning/rca_fp_filler.enc.dat/libs/lef/scl18fs120_std.lef ...
+[09/26 23:18:34     28s] **ERROR: (IMPLF-328):	The layer 'M1' specified in macro pin 'xr03da.A1' does not exist
+**ERROR: (IMPLF-53):	The layer 'M1' referenced in pin 'A1' in macro 'xr03da' is not found in the database. A layer must be defined in the LEF technology LAYER section before it can be referenced from a macro. Review the LEF files specified in the init_lef_file variable to see if the layer does not exist or is specified after the one that defines the macro.
+Type 'man IMPLF-53' for more detail.
+[09/26 23:18:34     28s] **ERROR: (IMPLF-3):	Error found when processing LEF file 'FloorPlanning/rca_fp_filler.enc.dat/libs/lef/scl18fs120_std.lef'. The subsequent file content is ignored. Refer to error messages above for details. Fix the errors, and restart 'Innovus' again.
+Type 'man IMPLF-3' for more detail.
+[09/26 23:18:34     28s] **ERROR: (IMPLF-26):	No technology information is defined in the first LEF file.
+Please rearrange the LEF file order and make sure the technology LEF file is the
+first one, exit and restart Innovus.
+**ERROR: (IMPLF-26):	No technology information is defined in the first LEF file.
+Please rearrange the LEF file order and make sure the technology LEF file is the
+first one, exit and restart Innovus.
+**ERROR: (IMPSYT-16013):	Loading LEF file(s) failed, and has aborted. Refer to error messages above for details. Please exit the tools and fix the errors first, then re-load design again.
+[09/26 23:19:15     39s] <CMD> set init_gnd_net {VSS_CORE VSSO_CORE}
+[09/26 23:19:15     39s] <CMD> set init_lef_file {FloorPlanning/rca_fp_filler.enc.dat/libs/lef/scl18fs120_tech.lef FloorPlanning/rca_fp_filler.enc.dat/libs/lef/scl18fs120_std.lef FloorPlanning/rca_fp_filler.enc.dat/libs/lef/tsl18cio150_4lm.lef}
+[09/26 23:19:15     39s] <CMD> set init_design_settop 0
+[09/26 23:19:15     39s] <CMD> set init_verilog FloorPlanning/rca_fp_filler.enc.dat/rca.v.bin
+[09/26 23:19:15     39s] <CMD> set init_mmmc_file rca.view
+[09/26 23:19:15     39s] <CMD> set init_io_file rca.io
+[09/26 23:19:15     39s] <CMD> set init_pwr_net {VDD_CORE VDDO_CORE}
+[09/26 23:19:15     39s] <CMD> init_design
+[09/26 23:19:15     39s] report_message: '-start_cmd/-end_cmd' can not be nested. Interior calls do nothing. Ignore.
+[09/26 23:19:15     39s] #% Begin Load MMMC data ... (date=09/26 23:19:15, mem=671.4M)
+[09/26 23:19:15     39s] Extraction setup Started 
+[09/26 23:19:15     39s] Extraction setup Started 
+[09/26 23:19:15     39s] Extraction setup Started 
+[09/26 23:19:15     39s] Extraction setup Started 
+[09/26 23:19:15     39s] The existing analysis_view 'worst' has been replaced with new attributes.
+[09/26 23:19:15     39s] The existing analysis_view 'best' has been replaced with new attributes.
+[09/26 23:19:15     39s] INFO: New setup and hold views overwrite old settings during design initialization
+[09/26 23:19:15     39s] #% End Load MMMC data ... (date=09/26 23:19:15, total cpu=0:00:00.0, real=0:00:00.0, peak res=671.6M, current mem=671.6M)
+[09/26 23:19:15     39s] 
+[09/26 23:19:15     39s] Loading LEF file FloorPlanning/rca_fp_filler.enc.dat/libs/lef/scl18fs120_tech.lef ...
+[09/26 23:19:15     39s] 
+[09/26 23:19:15     39s] Loading LEF file FloorPlanning/rca_fp_filler.enc.dat/libs/lef/scl18fs120_std.lef ...
+[09/26 23:19:15     39s] **WARN: (IMPLF-58):	MACRO 'xr03da' has been found in the database. Its content except DENSITY and PIN ANTENNA* data, and certain properties, will be ignored.
+[09/26 23:19:15     39s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[09/26 23:19:15     39s] Type 'man IMPLF-58' for more detail.
+[09/26 23:19:15     39s] **WARN: (IMPLF-209):	Cell 'xr03da' has been found in db, no extra pin 'A2' can be added for existing macro.
+[09/26 23:19:15     39s] **WARN: (IMPLF-209):	Cell 'xr03da' has been found in db, no extra pin 'A3' can be added for existing macro.
+[09/26 23:19:15     39s] **WARN: (IMPLF-209):	Cell 'xr03da' has been found in db, no extra pin 'Z' can be added for existing macro.
+[09/26 23:19:15     39s] **WARN: (IMPLF-209):	Cell 'xr03da' has been found in db, no extra pin 'VDD' can be added for existing macro.
+[09/26 23:19:15     39s] **WARN: (IMPLF-209):	Cell 'xr03da' has been found in db, no extra pin 'VSS' can be added for existing macro.
+[09/26 23:19:16     39s] 
+[09/26 23:19:16     39s] Loading LEF file FloorPlanning/rca_fp_filler.enc.dat/libs/lef/tsl18cio150_4lm.lef ...
+[09/26 23:19:16     39s] **WARN: (IMPLF-61):	1 duplicated MACRO definitions have been found in the LEF file(s). Their content except DENSITY and PIN ANTENNA* data, and certain properties, have been ignored.
+[09/26 23:19:16     39s] Review the LEF files specified in the init_lef_file variable and remove redundant definitions.
+[09/26 23:19:16     39s] Type 'man IMPLF-61' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'apc3d01' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03ed' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b21eu' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b25eu' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3d00' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/26 23:19:16     39s] Type 'man IMPLF-200' for more detail.
+[09/26 23:19:16     39s] **WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+[09/26 23:19:16     39s] To increase the message display limit, refer to the product command reference manual.
+[09/26 23:19:16     39s] 
+[09/26 23:19:16     39s] viaInitial starts at Fri Sep 26 23:19:16 2025
+viaInitial ends at Fri Sep 26 23:19:16 2025
+
+##  Check design process and node:  
+##  Both design process and tech node are not set.
+
+[09/26 23:19:16     39s] Loading view definition file from rca.view
+[09/26 23:19:16     39s] Reading max_timing timing library '/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.lib' ...
+[09/26 23:19:16     40s] Both ff/latch and statetable are present in cell 'lanht4'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.lib)
+[09/26 23:19:16     40s] Both ff/latch and statetable are present in cell 'lanht2'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.lib)
+[09/26 23:19:16     40s] Both ff/latch and statetable are present in cell 'lanht1'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ss/tsl18fs120_scl_ss.lib)
+[09/26 23:19:16     40s] Read 534 cells in library 'tsl18fs120_scl_ss' 
+[09/26 23:19:16     40s] Reading max_timing timing library '/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/liberty/tsl18cio150_max.lib' ...
+[09/26 23:19:16     40s] Read 93 cells in library 'tsl18cio150_max' 
+[09/26 23:19:16     40s] Reading min_timing timing library '/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ff/tsl18fs120_scl_ff.lib' ...
+[09/26 23:19:17     40s] Both ff/latch and statetable are present in cell 'lanht4'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ff/tsl18fs120_scl_ff.lib)
+[09/26 23:19:17     41s] Both ff/latch and statetable are present in cell 'lanht2'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ff/tsl18fs120_scl_ff.lib)
+[09/26 23:19:17     41s] Both ff/latch and statetable are present in cell 'lanht1'. Only ff/latch will be used to model sequential cell behavior and statetable will be ignored (File /opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/liberty/lib_flow_ff/tsl18fs120_scl_ff.lib)
+[09/26 23:19:17     41s] Read 534 cells in library 'tsl18fs120_scl_ff' 
+[09/26 23:19:17     41s] Reading min_timing timing library '/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/liberty/tsl18cio150_min.lib' ...
+[09/26 23:19:17     41s] Read 93 cells in library 'tsl18cio150_min' 
+[09/26 23:19:17     41s] Starting consistency checks on late and early library sets of delay corner 'max_delay'
+[09/26 23:19:17     41s] late library set: max_timing
+[09/26 23:19:17     41s] early library set: min_timing
+[09/26 23:19:17     41s] Completed consistency checks. Status: Successful
+[09/26 23:19:17     41s] Starting consistency checks on late and early library sets of delay corner 'min_delay'
+[09/26 23:19:17     41s] late library set: max_timing
+[09/26 23:19:17     41s] early library set: min_timing
+[09/26 23:19:17     41s] Completed consistency checks. Status: Successful
+[09/26 23:19:17     41s] Ending "PreSetAnalysisView" (total cpu=0:00:01.6, real=0:00:01.0, peak res=753.5M, current mem=687.1M)
+[09/26 23:19:17     41s] *** End library_loading (cpu=0.03min, real=0.02min, mem=22.3M, fe_cpu=0.69min, fe_real=2.28min, fe_mem=832.0M) ***
+[09/26 23:19:17     41s] #% Begin Load netlist data ... (date=09/26 23:19:17, mem=687.1M)
+[09/26 23:19:17     41s] *** Begin netlist parsing (mem=832.0M) ***
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'aoim22d1' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'aoim22d1' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'or04d2' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'or04d2' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'an02d1' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'an02d1' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'nd02da' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'nd02da' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'dl03d2' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'dl03d2' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'invtd7' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'invtd7' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'slnht2' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'slnht2' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'aoim22d2' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'aoim22d2' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'mffnrb2' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'mffnrb2' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'nr03d7' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'nr03d7' is defined in LEF but not in the timing library.
+[09/26 23:19:17     41s] Type 'man IMPVL-159' for more detail.
+[09/26 23:19:17     41s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[09/26 23:19:17     41s] To increase the message display limit, refer to the product command reference manual.
+[09/26 23:19:17     41s] Pin 'VDD' of cell 'pvdi' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[09/26 23:19:17     41s] Pin 'VDDC' of cell 'pvdc' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[09/26 23:19:17     41s] Pin 'VDDO' of cell 'pvda' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[09/26 23:19:17     41s] Pin 'VSS' of cell 'pv0i' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[09/26 23:19:17     41s] Pin 'VSS' of cell 'pv0f' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[09/26 23:19:17     41s] Pin 'VSSC' of cell 'pv0c' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[09/26 23:19:17     41s] Pin 'VSSO' of cell 'pv0a' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[09/26 23:19:17     41s] Pin 'AVDD' of cell 'apvdi' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[09/26 23:19:17     41s] Pin 'AVDDO' of cell 'apvda' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[09/26 23:19:17     41s] Pin 'AVSS' of cell 'apv0i' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[09/26 23:19:17     41s] Pin 'AVSSO' of cell 'apv0a' is declared as power/ground in LEF but as signal in timing library.  Treat it as power/ground.
+[09/26 23:19:17     41s] Created 627 new cells from 4 timing libraries.
+[09/26 23:19:17     41s] Reading netlist ...
+[09/26 23:19:17     41s] Backslashed names will retain backslash and a trailing blank character.
+[09/26 23:19:17     41s] Reading verilogBinary netlist 'FloorPlanning/rca_fp_filler.enc.dat/rca.v.bin'
+[09/26 23:19:17     41s] Reading binary database version 2 in 1-threaded mode
+[09/26 23:19:17     41s] 
+[09/26 23:19:17     41s] *** Memory Usage v#1 (Current mem = 838.016M, initial mem = 284.301M) ***
+[09/26 23:19:17     41s] *** End netlist parsing (cpu=0:00:00.0, real=0:00:00.0, mem=838.0M) ***
+[09/26 23:19:17     41s] #% End Load netlist data ... (date=09/26 23:19:17, total cpu=0:00:00.0, real=0:00:00.0, peak res=698.9M, current mem=698.9M)
+[09/26 23:19:17     41s] Top level cell is rca.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3t03u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3t03d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3t03' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3t02u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3t02d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3t02' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3t01u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3t01d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3t01' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3o03' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3o02' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pt3o01' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pc3t05u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pc3t05d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pc3t05' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pc3t04u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pc3t04d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pc3t04' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pc3t03u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPTS-282):	Cell 'pc3t03d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/26 23:19:17     41s] Type 'man IMPTS-282' for more detail.
+[09/26 23:19:17     41s] **WARN: (EMS-27):	Message (IMPTS-282) has exceeded the current message display limit of 20.
+[09/26 23:19:17     41s] To increase the message display limit, refer to the product command reference manual.
+[09/26 23:19:17     41s] Starting consistency checks on late and early library sets of delay corner 'max_delay'
+[09/26 23:19:17     41s] late library set: max_timing
+[09/26 23:19:17     41s] early library set: min_timing
+[09/26 23:19:17     41s] Completed consistency checks. Status: Successful
+[09/26 23:19:17     41s] Starting consistency checks on late and early library sets of delay corner 'min_delay'
+[09/26 23:19:17     41s] late library set: max_timing
+[09/26 23:19:17     41s] early library set: min_timing
+[09/26 23:19:17     41s] Completed consistency checks. Status: Successful
+[09/26 23:19:17     41s] Hooked 1254 DB cells to tlib cells.
+[09/26 23:19:17     41s] Ending "BindLib:" (total cpu=0:00:00.1, real=0:00:00.0, peak res=711.0M, current mem=711.0M)
+[09/26 23:19:17     41s] Starting recursive module instantiation check.
+[09/26 23:19:17     41s] No recursion found.
+[09/26 23:19:17     41s] Building hierarchical netlist for Cell rca ...
+[09/26 23:19:17     41s] *** Netlist is unique.
+[09/26 23:19:17     41s] Set DBUPerIGU to techSite CoreSite width 560.
+[09/26 23:19:17     41s] Setting Std. cell height to 5600 DBU (smallest netlist inst).
+[09/26 23:19:17     41s] ** info: there are 1293 modules.
+[09/26 23:19:17     41s] ** info: there are 17 stdCell insts.
+[09/26 23:19:17     41s] ** info: there are 45 Pad insts.
+[09/26 23:19:17     41s] 
+[09/26 23:19:17     41s] *** Memory Usage v#1 (Current mem = 868.441M, initial mem = 284.301M) ***
+[09/26 23:19:17     41s] Reading IO assignment file "rca.io" ...
+[09/26 23:19:17     41s] **WARN: (IMPFP-3961):	The techSite 'CO_MSTR_c' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[09/26 23:19:17     41s] Type 'man IMPFP-3961' for more detail.
+[09/26 23:19:17     41s] **WARN: (IMPFP-3961):	The techSite 'IOSite_c' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[09/26 23:19:17     41s] Type 'man IMPFP-3961' for more detail.
+[09/26 23:19:17     41s] Set Default Net Delay as 1000 ps.
+[09/26 23:19:17     41s] Set Default Net Load as 0.5 pF. 
+[09/26 23:19:17     41s] Set Default Input Pin Transition as 0.1 ps.
+[09/26 23:19:17     41s] Pre-connect netlist-defined P/G connections...
+[09/26 23:19:17     41s]   Updated 16 instances.
+[09/26 23:19:18     41s] Extraction setup Started 
+[09/26 23:19:18     41s] Innovus terminated by internal (SEGV) error/signal...
+[09/26 23:19:18     41s] *** Stack trace:
+*** Stack trace:
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus[0x145e625d]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(syStackTrace+0xc7)[0x145e66f0]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus[0x5087bb3]
+/lib64/libpthread.so.0(+0xf62f)[0x7fcf93bc062f]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_ZN14peEngineClient10getViaListERSt6vectorI11eeEngineViaSaIS1_EEi+0xa1)[0xdbe42b1]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_ZN21eeExtEngineDesignData12setLayerInfoEv+0x688)[0x569cde8]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus[0xdb08a38]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_Z10dbMCRCInitv+0x9)[0xdb0f9d9]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_Z28peiInitializeExtractionSetUpb+0x27)[0xdb0fc67]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus[0x10efaf32]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_ZN6TAMmmc24setCurrentSetupHoldViewsEP12TALinkedListS1_S1_P18TAMmmcAnalysisViewS3_S3_S1_+0x1214)[0x1485fd84]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_ZN6TAMmmc17syncSetupHoldListEv+0x4f)[0x148601df]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_Z28TaCmd_set_analysis_view_procPvP10Tcl_InterpiPPcP6tcmCmd+0x63e)[0x15add74e]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_ZN10tcmBaseCmd7executeEP10Tcl_InterpiPPc+0x2d3)[0x16a40613]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_ZN6tcmMgr9cmdParserEPvP10Tcl_InterpiPPc+0x693)[0x16a33ad3]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(TclInvokeStringCommand+0x7f)[0x228fc6df]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(TclNRRunCallbacks+0x46)[0x22901056]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus[0x22903527]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus[0x229cc321]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus[0x22903134]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(Tcl_EvalEx+0x15)[0x22903e55]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(Tcl_Eval+0x14)[0x22903e74]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_Z10qtfTclEvalPcbb+0xa4)[0x12c59d04]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_ZN8qtfsItem10fUpdateVarEv+0x245)[0x12c00095]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5(_ZN11QMetaObject8activateEP7QObjectiiPPv+0x5de)[0x7fcf977f7ebe]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN15QAbstractButton7clickedEb+0x31)[0x7fcf971df041]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(+0x349253)[0x7fcf971df253]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(+0x34a541)[0x7fcf971e0541]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN15QAbstractButton17mouseReleaseEventEP11QMouseEvent+0xcb)[0x7fcf971e06eb]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN7QWidget5eventEP6QEvent+0x1e7)[0x7fcf9706c947]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN19QApplicationPrivate13notify_helperEP7QObjectP6QEvent+0x9b)[0x7fcf9702e05b]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN12QApplication6notifyEP7QObjectP6QEvent+0xf6b)[0x7fcf9703603b]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5(_ZN16QCoreApplication15notifyInternal2EP7QObjectP6QEvent+0x107)[0x7fcf977cca87]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN19QApplicationPrivate14sendMouseEventEP7QWidgetP11QMouseEventS1_S1_PS1_R8QPointerIS0_Eb+0x1cc)[0x7fcf970348fc]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(+0x1eff2d)[0x7fcf97085f2d]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(+0x1f281a)[0x7fcf9708881a]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN19QApplicationPrivate13notify_helperEP7QObjectP6QEvent+0x9b)[0x7fcf9702e05b]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5(_ZN12QApplication6notifyEP7QObjectP6QEvent+0x229)[0x7fcf970352f9]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5(_ZN16QCoreApplication15notifyInternal2EP7QObjectP6QEvent+0x107)[0x7fcf977cca87]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5(_ZN22QGuiApplicationPrivate17processMouseEventEPN29QWindowSystemInterfacePrivate10MouseEventE+0x6f2)[0x7fcf97c3f7b2]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5(_ZN22QGuiApplicationPrivate24processWindowSystemEventEPN29QWindowSystemInterfacePrivate17WindowSystemEventE+0x104)[0x7fcf97c41224]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5(_ZN22QWindowSystemInterface22sendWindowSystemEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEE+0xba)[0x7fcf97c1d25a]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_ZN23QUnixEventDispatcherQPA13processEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEE+0x15)[0x22570df5]
+/opt/cadence/INNOVUS201/tools.lnx86/lib/64bit/libtq.so(_ZN17TqEventDispatcher13processEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEE+0x119)[0x7fcf986222e9]
+/opt/cadence/INNOVUS201/tools.lnx86/lib/64bit/libtq.so(+0x180ed)[0x7fcf9861f0ed]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(Tcl_DoOneEvent+0xbf)[0x229c5d1f]
+/opt/cadence/INNOVUS201/tools.lnx86/lib/64bit/libtq.so(_ZN17TqEventDispatcher13processEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEE+0x69)[0x7fcf98622239]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5(_ZN10QEventLoop4execE6QFlagsINS_17ProcessEventsFlagEE+0xe9)[0x7fcf977cb0c9]
+/opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5(_ZN16QCoreApplication4execEv+0x83)[0x7fcf977d3953]
+/opt/cadence/INNOVUS201/tools.lnx86/lib/64bit/libtq.so(_ZN13TqApplication4execEv+0x176)[0x7fcf98621896]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(_Z12edi_app_initP10Tcl_Interp+0x2a8)[0x513b848]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(Tcl_MainEx+0x176)[0x229c05c6]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus[0x52ceea2]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus(main+0x10a)[0x460508a]
+/lib64/libc.so.6(__libc_start_main+0xf4)[0x7fcf92fd8554]
+/opt/cadence/INNOVUS201/tools.lnx86/innovus/bin/64bit/innovus[0x5084a10]
+========================================
+               pstack
+========================================
+Thread 13 (Thread 0x7fcf88df7700 (LWP 8167)):
+#0  0x00007fcf93bbf9dd in accept () from /lib64/libpthread.so.0
+#1  0x000000002108624e in ProcessInfo::handleConnection(void*) ()
+#2  0x00000000053c072a in create_head(void*) ()
+#3  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#4  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 12 (Thread 0x7fcf885f6700 (LWP 8168)):
+#0  0x00007fcf930abb43 in select () from /lib64/libc.so.6
+#1  0x000000002107e42b in ProcessInfo::sampleUsage(void*) ()
+#2  0x00000000053c072a in create_head(void*) ()
+#3  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#4  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 11 (Thread 0x7fcf87df5700 (LWP 8171)):
+#0  0x00007fcf93bbfe9d in nanosleep () from /lib64/libpthread.so.0
+#1  0x000000000694667d in rdaiLicRecheck(void*) ()
+#2  0x00000000053c072a in create_head(void*) ()
+#3  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#4  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 10 (Thread 0x7fcf85d38700 (LWP 8175)):
+#0  0x00007fcf9307b9fd in nanosleep () from /lib64/libc.so.6
+#1  0x00007fcf9307b894 in sleep () from /lib64/libc.so.6
+#2  0x0000000014600655 in syiPeakMem(void*) ()
+#3  0x00000000053c072a in create_head(void*) ()
+#4  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#5  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 9 (Thread 0x7fcf85224700 (LWP 8212)):
+#0  0x00007fcf930a9ddd in poll () from /lib64/libc.so.6
+#1  0x00007fcf94ab4022 in _xcb_conn_wait () from /lib64/libxcb.so.1
+#2  0x00007fcf94ab5c6f in xcb_wait_for_event () from /lib64/libxcb.so.1
+#3  0x00007fcf85279a59 in ?? () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5XcbQpa.so.5
+#4  0x00007fcf975ee17a in ?? () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#5  0x00000000053c072a in create_head(void*) ()
+#6  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#7  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 8 (Thread 0x7fcf7e94a700 (LWP 8213)):
+#0  0x00007fcf93bbca35 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libpthread.so.0
+#1  0x00007fcf8227a0b3 in thread_function () from /usr/lib64/dri/swrast_dri.so
+#2  0x00007fcf82279c27 in impl_thrd_routine () from /usr/lib64/dri/swrast_dri.so
+#3  0x00000000053c072a in create_head(void*) ()
+#4  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#5  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 7 (Thread 0x7fcf7e149700 (LWP 8214)):
+#0  0x00007fcf93bbca35 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libpthread.so.0
+#1  0x00007fcf8227a0b3 in thread_function () from /usr/lib64/dri/swrast_dri.so
+#2  0x00007fcf82279c27 in impl_thrd_routine () from /usr/lib64/dri/swrast_dri.so
+#3  0x00000000053c072a in create_head(void*) ()
+#4  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#5  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 6 (Thread 0x7fcf7d948700 (LWP 8215)):
+#0  0x00007fcf93bbca35 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libpthread.so.0
+#1  0x00007fcf8227a0b3 in thread_function () from /usr/lib64/dri/swrast_dri.so
+#2  0x00007fcf82279c27 in impl_thrd_routine () from /usr/lib64/dri/swrast_dri.so
+#3  0x00000000053c072a in create_head(void*) ()
+#4  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#5  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 5 (Thread 0x7fcf7d147700 (LWP 8216)):
+#0  0x00007fcf93bbca35 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libpthread.so.0
+#1  0x00007fcf8227a0b3 in thread_function () from /usr/lib64/dri/swrast_dri.so
+#2  0x00007fcf82279c27 in impl_thrd_routine () from /usr/lib64/dri/swrast_dri.so
+#3  0x00000000053c072a in create_head(void*) ()
+#4  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#5  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 4 (Thread 0x7fcf7c643700 (LWP 8217)):
+#0  0x00007fcf930abb43 in select () from /lib64/libc.so.6
+#1  0x0000000022a03d37 in NotifierThreadProc ()
+#2  0x00000000053c072a in create_head(void*) ()
+#3  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#4  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 3 (Thread 0x7fcf7b6c3700 (LWP 8254)):
+#0  0x00007fcf93bc03c1 in sigwait () from /lib64/libpthread.so.0
+#1  0x00000000050853bf in ctrlCHandle(void*) ()
+#2  0x00000000053c072a in create_head(void*) ()
+#3  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#4  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 2 (Thread 0x7fcf5f133700 (LWP 8286)):
+#0  0x00007fcf93bbca35 in pthread_cond_wait@@GLIBC_2.3.2 () from /lib64/libpthread.so.0
+#1  0x00007fcf975eefbb in QWaitCondition::wait(QMutex*, unsigned long) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#2  0x00007fcf9723ae22 in ?? () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#3  0x00007fcf975ee17a in ?? () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#4  0x00000000053c072a in create_head(void*) ()
+#5  0x00007fcf93bb8ea5 in start_thread () from /lib64/libpthread.so.0
+#6  0x00007fcf930b4b0d in clone () from /lib64/libc.so.6
+Thread 1 (Thread 0x7fcf8fca8fc0 (LWP 8084)):
+#0  0x00007fcf9307b659 in waitpid () from /lib64/libc.so.6
+#1  0x00007fcf92ff8f62 in do_system () from /lib64/libc.so.6
+#2  0x00007fcf92ff9311 in system () from /lib64/libc.so.6
+#3  0x00000000145e6288 in syStackTraceDump(_IO_FILE*, bool) ()
+#4  0x00000000145e66f1 in syStackTrace ()
+#5  0x0000000005087bb4 in rdaiErrorHandler(int, siginfo*, void*) ()
+#6  <signal handler called>
+#7  0x000000000dbe42b1 in peEngineClient::getViaList(std::vector<eeEngineVia, std::allocator<eeEngineVia> >&, int) ()
+#8  0x000000000569cde9 in eeExtEngineDesignData::setLayerInfo() ()
+#9  0x000000000db08a39 in eeExtEngineDesignData::resetDesignData() [clone .constprop.461] ()
+#10 0x000000000db0f9da in dbMCRCInit() ()
+#11 0x000000000db0fc68 in peiInitializeExtractionSetUp(bool) ()
+#12 0x0000000010efaf33 in toiCteSetAnalysisViewPostCallback(TALinkedList*, TALinkedList*) ()
+#13 0x000000001485fd85 in TAMmmc::setCurrentSetupHoldViews(TALinkedList*, TALinkedList*, TALinkedList*, TAMmmcAnalysisView*, TAMmmcAnalysisView*, TAMmmcAnalysisView*, TALinkedList*) ()
+#14 0x00000000148601e0 in TAMmmc::syncSetupHoldList() ()
+#15 0x0000000015add74f in TaCmd_set_analysis_view_proc(void*, Tcl_Interp*, int, char**, tcmCmd*) ()
+#16 0x0000000016a40614 in tcmBaseCmd::execute(Tcl_Interp*, int, char**) ()
+#17 0x0000000016a33ad4 in tcmMgr::cmdParser(void*, Tcl_Interp*, int, char**) ()
+#18 0x00000000228fc6e0 in TclInvokeStringCommand ()
+#19 0x0000000022901057 in TclNRRunCallbacks ()
+#20 0x0000000022903528 in TclEvalEx ()
+#21 0x00000000229cc322 in TclSubstTokens ()
+#22 0x0000000022903135 in TclEvalEx ()
+#23 0x0000000022903e56 in Tcl_EvalEx ()
+#24 0x0000000022903e75 in Tcl_Eval ()
+#25 0x0000000012c59d05 in qtfTclEval(char*, bool, bool) ()
+#26 0x0000000012c00096 in qtfsItem::fUpdateVar() ()
+#27 0x00007fcf977f7ebf in QMetaObject::activate(QObject*, int, int, void**) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#28 0x00007fcf971df042 in QAbstractButton::clicked(bool) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#29 0x00007fcf971df254 in ?? () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#30 0x00007fcf971e0542 in ?? () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#31 0x00007fcf971e06ec in QAbstractButton::mouseReleaseEvent(QMouseEvent*) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#32 0x00007fcf9706c948 in QWidget::event(QEvent*) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#33 0x00007fcf9702e05c in QApplicationPrivate::notify_helper(QObject*, QEvent*) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#34 0x00007fcf9703603c in QApplication::notify(QObject*, QEvent*) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#35 0x00007fcf977cca88 in QCoreApplication::notifyInternal2(QObject*, QEvent*) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#36 0x00007fcf970348fd in QApplicationPrivate::sendMouseEvent(QWidget*, QMouseEvent*, QWidget*, QWidget*, QWidget**, QPointer<QWidget>&, bool) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#37 0x00007fcf97085f2e in ?? () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#38 0x00007fcf9708881b in ?? () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#39 0x00007fcf9702e05c in QApplicationPrivate::notify_helper(QObject*, QEvent*) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#40 0x00007fcf970352fa in QApplication::notify(QObject*, QEvent*) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Widgets.so.5
+#41 0x00007fcf977cca88 in QCoreApplication::notifyInternal2(QObject*, QEvent*) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#42 0x00007fcf97c3f7b3 in QGuiApplicationPrivate::processMouseEvent(QWindowSystemInterfacePrivate::MouseEvent*) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5
+#43 0x00007fcf97c41225 in QGuiApplicationPrivate::processWindowSystemEvent(QWindowSystemInterfacePrivate::WindowSystemEvent*) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5
+#44 0x00007fcf97c1d25b in QWindowSystemInterface::sendWindowSystemEvents(QFlags<QEventLoop::ProcessEventsFlag>) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Gui.so.5
+#45 0x0000000022570df6 in QUnixEventDispatcherQPA::processEvents(QFlags<QEventLoop::ProcessEventsFlag>) ()
+#46 0x00007fcf986222ea in TqEventDispatcher::processEvents(QFlags<QEventLoop::ProcessEventsFlag>) () from /opt/cadence/INNOVUS201/tools.lnx86/lib/64bit/libtq.so
+#47 0x00007fcf9861f0ee in tcl_dispatch_qt () from /opt/cadence/INNOVUS201/tools.lnx86/lib/64bit/libtq.so
+#48 0x00000000229c5d20 in Tcl_DoOneEvent ()
+#49 0x00007fcf9862223a in TqEventDispatcher::processEvents(QFlags<QEventLoop::ProcessEventsFlag>) () from /opt/cadence/INNOVUS201/tools.lnx86/lib/64bit/libtq.so
+#50 0x00007fcf977cb0ca in QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>) () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#51 0x00007fcf977d3954 in QCoreApplication::exec() () from /opt/cadence/INNOVUS201/tools.lnx86/Qt/v5//64bit/lib/libcdsQt5Core.so.5
+#52 0x00007fcf98621897 in TqApplication::exec() () from /opt/cadence/INNOVUS201/tools.lnx86/lib/64bit/libtq.so
+#53 0x000000000513b849 in edi_app_init(Tcl_Interp*) ()
+#54 0x00000000229c05c7 in Tcl_MainEx ()
+#55 0x00000000052ceea3 in child_main(int, char**) ()
+#56 0x000000000460508b in main ()
+========================================
+                gdb
+========================================
+Using: gdb
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+[New LWP 8286]
+[New LWP 8254]
+[New LWP 8217]
+[New LWP 8216]
+[New LWP 8215]
+[New LWP 8214]
+[New LWP 8213]
+[New LWP 8212]
+[New LWP 8175]
+[New LWP 8171]
+[New LWP 8168]
+[New LWP 8167]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled at compile time
+
+warning: Cannot parse .gnu_debugdata section; LZMA support was disabled
+*** INTERRUPTED *** [signal 1]

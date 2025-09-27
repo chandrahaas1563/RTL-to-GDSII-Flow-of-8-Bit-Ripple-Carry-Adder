@@ -1,0 +1,9 @@
+/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v
+/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3c01.v
+/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3o05.v
+/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3d01.v
+
+
+
+/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl
+/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl

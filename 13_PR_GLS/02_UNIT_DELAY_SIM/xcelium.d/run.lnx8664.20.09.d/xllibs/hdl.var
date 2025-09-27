@@ -1,0 +1,12 @@
+define LIB_MAP ( $LIB_MAP \
+, ../../../../../../../pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3o05.v => pc3o05 \
+, ../../../../../../../pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3d01.v => pc3d01 \
+, ../../../../../../../pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3c01.v => pc3c01 \
+, ../../../../../../../pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v => tsl18fs120_scl \
+)
+define LIB_MAP ( $LIB_MAP \
+, ../../../../../../../pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3o05.v => pc3o05 \
+, ../../../../../../../pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3d01.v => pc3d01 \
+, ../../../../../../../pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3c01.v => pc3c01 \
+, ../../../../../../../pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v => tsl18fs120_scl \
+)

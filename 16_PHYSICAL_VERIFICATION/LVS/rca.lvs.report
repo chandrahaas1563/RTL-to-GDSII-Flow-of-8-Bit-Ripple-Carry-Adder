@@ -1,0 +1,518 @@
+
+LVS Netlist Compiler - Errors and Warnings for "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Warning: Duplicate subckt definition "dl02d1" at line 7 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 3391 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"
+Warning: Duplicate subckt definition "buffd1" at line 10 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 1881 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"
+Warning: Duplicate subckt definition "bufbd3" at line 13 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 1828 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"
+Warning: Duplicate subckt definition "dl01d1" at line 16 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 3380 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"
+Warning: Duplicate subckt definition "ad01d1" at line 19 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 40 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"
+Warning: Duplicate subckt definition "pc3c01" at line 22 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 2636 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"
+Warning: Duplicate subckt definition "pc3d01" at line 25 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 2892 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"
+Warning: Duplicate subckt definition "pc3o05" at line 28 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 4383 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"
+Warning: Duplicate subckt definition "dfcrq1" at line 31 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 2941 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"
+Warning: Duplicate subckt definition "pvdi" at line 34 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 9530 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"
+Warning: Duplicate subckt definition "pv0i" at line 37 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 9398 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"
+Warning: Duplicate subckt definition "pvda" at line 40 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 9438 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"
+Warning: Duplicate subckt definition "pv0a" at line 43 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"
+         previously defined at line 9272 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"
+
+
+
+
+                  ##################################################
+                  ##                                              ##
+                  ##         C A L I B R E    S Y S T E M         ##
+                  ##                                              ##
+                  ##             L V S   R E P O R T              ##
+                  ##                                              ##
+                  ##################################################
+
+
+
+REPORT FILE NAME:         rca.lvs.report
+LAYOUT NAME:              rca.sp ('rca')
+SOURCE NAME:              /opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp ('rca')
+RULE FILE:                _LVS.header_
+CREATION TIME:            Sat Sep 27 01:21:12 2025
+CURRENT DIRECTORY:        /opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/16_PHYSICAL_VERIFICATION/LVS
+USER NAME:                Chandrahaas
+CALIBRE VERSION:          v2022.4_37.20    Fri Dec 2 17:41:13 PST 2022
+
+
+
+                               OVERALL COMPARISON RESULTS
+
+
+
+                         #       ###################       _   _   
+                        #        #                 #       *   *   
+                   #   #         #     CORRECT     #         |     
+                    # #          #                 #       \___/  
+                     #           ###################               
+
+
+  Warning:  Ambiguity points were found and resolved arbitrarily.
+
+
+**************************************************************************************************************
+                                      CELL  SUMMARY
+**************************************************************************************************************
+
+  Result         Layout                        Source
+  -----------    -----------                   --------------
+  CORRECT        rca                           rca
+
+
+
+**************************************************************************************************************
+                                      LVS PARAMETERS
+**************************************************************************************************************
+
+
+o LVS Setup:
+
+   // LVS COMPONENT TYPE PROPERTY
+   // LVS COMPONENT SUBTYPE PROPERTY
+   // LVS PIN NAME PROPERTY
+   LVS POWER NAME                         "VDD_CORE" "VDDO_CORE"
+   LVS GROUND NAME                        "VSS_CORE" "VSSO_CORE"
+   LVS CELL SUPPLY                        NO
+   LVS RECOGNIZE GATES                    ALL
+   // LVS HCELL REPORT
+   LVS IGNORE PORTS                       YES
+   LVS CHECK PORT NAMES                   YES
+   LVS IGNORE TRIVIAL NAMED PORTS         NO
+   LVS BUILTIN DEVICE PIN SWAP            YES
+   LVS ALL CAPACITOR PINS SWAPPABLE       NO
+   LVS DISCARD PINS BY DEVICE             NO
+   LVS SOFT SUBSTRATE PINS                NO
+   LVS INJECT LOGIC                       YES
+   LVS EXPAND UNBALANCED CELLS            YES
+   LVS FLATTEN INSIDE CELL                NO
+   LVS EXPAND SEED PROMOTIONS             NO
+   LVS PRESERVE PARAMETERIZED CELLS       NO
+   LVS GLOBALS ARE PORTS                  YES
+   LVS RELAX INITIAL CPOINTS              NONE
+   LVS REVERSE WL                         NO
+   // LVS NETLIST FILTER DEVICES          NO
+   // LVS PRESERVE BOX PORTS              NO
+   LVS SPICE PREFER PINS                  NO
+   LVS SPICE SLASH IS SPACE               YES
+   LVS SPICE ALLOW FLOATING PINS          YES
+   // LVS SPICE ALLOW INLINE PARAMETERS     
+   LVS SPICE ALLOW UNQUOTED STRINGS       NO
+   LVS SPICE CONDITIONAL LDD              NO
+   LVS SPICE CULL PRIMITIVE SUBCIRCUITS   NO
+   // LVS SPICE EXCLUDE CELL SOURCE
+   // LVS SPICE EXCLUDE CELL LAYOUT
+   LVS SPICE IMPLIED MOS AREA             NO
+   // LVS SPICE MULTIPLIER NAME
+   LVS SPICE OVERRIDE GLOBALS             NO
+   LVS SPICE REDEFINE PARAM               NO
+   LVS SPICE REPLICATE DEVICES            YES
+   LVS SPICE SCALE X PARAMETERS           NO
+   LVS SPICE STRICT WL                    NO
+   // LVS SPICE OPTION
+   LVS STRICT SUBTYPES                    NO
+   LVS EXACT SUBTYPES                     NO
+   LAYOUT CASE                            YES
+   SOURCE CASE                            YES
+   LVS COMPARE CASE                       NO
+   LVS COMPARE CASE STRICT                NO
+   LVS DOWNCASE DEVICE                    NO
+   LVS REPORT MAXIMUM                     ALL
+   LVS PROPERTY RESOLUTION MAXIMUM        32
+   // LVS SIGNATURE MAXIMUM
+   LVS FILTER UNUSED OPTION               AB RC RE RG
+   LVS REPORT OPTION                      A B C D FX G S V
+   LVS REPORT UNITS                       YES
+   LVS SWAPPABLE HCELL PINS               GENERAL
+   // LVS NON USER NAME PORT
+   // LVS NON USER NAME NET
+   // LVS NON USER NAME INSTANCE
+   // LVS IGNORE DEVICE PIN
+   // LVS PREFER NETS FILTER SOURCE
+   // LVS PREFER NETS FILTER LAYOUT
+   LVS PREFER PORT NETS                   NO
+   LVS EXPAND ON ERROR                    NO
+   LVS EXPAND AMBIGUOUSLY HIGH SHORTED HCELLS NO
+
+   // Reduction
+
+   LVS REDUCE SERIES MOS                  NO
+   LVS REDUCE PARALLEL MOS                YES
+   LVS REDUCE SEMI SERIES MOS             NO
+   LVS REDUCE SPLIT GATES                 YES
+   LVS REDUCE PARALLEL BIPOLAR            YES
+   LVS REDUCE SERIES CAPACITORS           NO
+   LVS REDUCE PARALLEL CAPACITORS         NO
+   LVS REDUCE SERIES RESISTORS            YES
+   LVS REDUCE PARALLEL RESISTORS          YES
+   LVS REDUCE PARALLEL DIODES             YES
+
+   LVS REDUCE  Q(VD)  PARALLEL
+   LVS REDUCE  Q(VD5)  PARALLEL
+   LVS REDUCE  Q(VD10)  PARALLEL
+   LVS REDUCE  Q(VH)  PARALLEL
+   LVS REDUCE  Q(VH5)  PARALLEL
+   LVS REDUCE  Q(VH10)  PARALLEL
+   LVS REDUCE  Q(VDN5)  PARALLEL
+   LVS REDUCE  C(CL)  PARALLEL
+   LVS REDUCE  C(CH)  PARALLEL
+   LVS REDUCE  C(CH3)  PARALLEL
+   LVS REDUCE  C(ch53t)  PARALLEL
+   LVS REDUCE  C(CL3)  PARALLEL
+   LVS REDUCE  C(CB)  PARALLEL
+   LVS REDUCE  C(cmim_hc)  PARALLEL
+   LVS REDUCE  C(cmim_uhd)  PARALLEL
+   LVS REDUCE  C(cmim_stk)  PARALLEL
+   LVS REDUCE  C(cmim_uhdstk)  PARALLEL
+   LVS REDUCE  D(W3)  PARALLEL NO
+   LVS REDUCE  D(DW)  PARALLEL NO
+   LVS REDUCE  MN(NH)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MN(N5)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MN(N)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MN(n18hvt)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MN(n18lvt)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MP(P)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MP(p18hvt)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MP(p18lvt)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MP(PH)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCE  MP(P5)  PARALLEL [ TOLERANCE rf_flag 0 ]
+   LVS REDUCTION PRIORITY                 PARALLEL
+   
+   LVS SHORT EQUIVALENT NODES             NO
+
+   // Filter
+
+   LVS FILTER  D(dwn2psub)  OPEN
+
+   // Trace Property
+
+   TRACE PROPERTY  mp  w w 3
+   TRACE PROPERTY  mp  l l 3
+   TRACE PROPERTY  mn  w w 3
+   TRACE PROPERTY  mn  l l 3
+   TRACE PROPERTY  c(cl)  w w 3
+   TRACE PROPERTY  c(cl)  l l 3
+   TRACE PROPERTY  c(cl3)  w w 3
+   TRACE PROPERTY  c(cl3)  l l 3
+   TRACE PROPERTY  c(ch)  w w 3
+   TRACE PROPERTY  c(ch)  l l 3
+   TRACE PROPERTY  c(ch3)  w w 3
+   TRACE PROPERTY  c(ch3)  l l 3
+   TRACE PROPERTY  c(ch53t)  w w 3
+   TRACE PROPERTY  c(ch53t)  l l 3
+   TRACE PROPERTY  r(rl)  r r 10
+   TRACE PROPERTY  r(rt)  r r 10
+   TRACE PROPERTY  r(rt3)  r r 10
+   TRACE PROPERTY  r(ra)  r r 10
+   TRACE PROPERTY  r(rb)  r r 10
+   TRACE PROPERTY  r(rc)  r r 10
+   TRACE PROPERTY  r(rd)  r r 10
+   TRACE PROPERTY  r(re)  r r 10
+   TRACE PROPERTY  r(rg)  r r 10
+   TRACE PROPERTY  r(rh)  r r 10
+   TRACE PROPERTY  r(rw)  r r 10
+   TRACE PROPERTY  r(rf)  r r 10
+   TRACE PROPERTY  r(rk)  r r 10
+   TRACE PROPERTY  r(rm)  r r 10
+   TRACE PROPERTY  r(r1)  r r 10
+   TRACE PROPERTY  r(r2)  r r 10
+   TRACE PROPERTY  r(rb3)  r r 10
+   TRACE PROPERTY  r(ra3)  r r 10
+   TRACE PROPERTY  r(rc3)  r r 10
+   TRACE PROPERTY  r(mr2)  r r 10
+   TRACE PROPERTY  r(mr22t)  r r 10
+   TRACE PROPERTY  r(mr33t)  r r 10
+   TRACE PROPERTY  r(rd3)  r r 10
+   TRACE PROPERTY  r(r2d3)  r r 10
+   TRACE PROPERTY  r(re3)  r r 10
+   TRACE PROPERTY  r(rg3)  r r 10
+   TRACE PROPERTY  r(rh3)  r r 10
+   TRACE PROPERTY  r(rw3)  r r 10
+   TRACE PROPERTY  r(rf3)  r r 10
+   TRACE PROPERTY  r(rk3)  r r 10
+   TRACE PROPERTY  r(rm3)  r r 10
+   TRACE PROPERTY  r(r3)  r r 10
+   TRACE PROPERTY  c(cb)  c c 6
+   TRACE PROPERTY  c(cmim_hc)  c c 6
+   TRACE PROPERTY  c(cmim_uhd)  c c 6
+   TRACE PROPERTY  c(cmim_stk)  c c 6
+   TRACE PROPERTY  c(cmim_uhdstk)  c c 6
+   TRACE PROPERTY  c(cm32t)  l l 3
+   TRACE PROPERTY  c(cm32t)  nf nf 0
+   TRACE PROPERTY  c(cm33t)  l l 3
+   TRACE PROPERTY  c(cm33t)  nf nf 0
+   TRACE PROPERTY  c(usgcm32t)  l l 3
+   TRACE PROPERTY  c(usgcm32t)  nf nf 0
+   TRACE PROPERTY  c(usgcm33t)  l l 3
+   TRACE PROPERTY  c(usgcm33t)  nf nf 0
+   TRACE PROPERTY  d(ns)  a a 10
+   TRACE PROPERTY  d(dn)  a a 10
+   TRACE PROPERTY  d(n3)  a a 10
+   TRACE PROPERTY  d(dn50)  a a 10
+   TRACE PROPERTY  d(ps)  a a 10
+   TRACE PROPERTY  d(dp)  a a 10
+   TRACE PROPERTY  d(p3)  a a 10
+   TRACE PROPERTY  d(dp50)  a a 10
+   TRACE PROPERTY  d(nwldio_nc)  a a 10
+   TRACE PROPERTY  d(ns)  p p 10
+   TRACE PROPERTY  d(dn)  p p 10
+   TRACE PROPERTY  d(n3)  p p 10
+   TRACE PROPERTY  d(dn50)  p p 10
+   TRACE PROPERTY  d(ps)  p p 10
+   TRACE PROPERTY  d(dp)  p p 10
+   TRACE PROPERTY  d(p3)  p p 10
+   TRACE PROPERTY  d(dp50)  p p 10
+   TRACE PROPERTY  d(nwldio_nc)  p p 10
+   TRACE PROPERTY  q(vd)  m m 0
+   TRACE PROPERTY  q(vd5)  m m 0
+   TRACE PROPERTY  q(vd10)  m m 0
+   TRACE PROPERTY  q(vh)  m m 0
+   TRACE PROPERTY  q(vh5)  m m 0
+   TRACE PROPERTY  q(vh10)  m m 0
+   TRACE PROPERTY  q(vdn5)  m m 0
+   TRACE PROPERTY  q(vpnp18_s)  a a 10
+   TRACE PROPERTY  q(vpnp33_s)  a a 10
+   TRACE PROPERTY  q(vnpn18_s)  a a 10
+   TRACE PROPERTY  q(vpnp18_s)  p p 10
+   TRACE PROPERTY  q(vpnp33_s)  p p 10
+   TRACE PROPERTY  q(vnpn18_s)  p p 10
+   TRACE PROPERTY  mn(nh)  w w 3
+   TRACE PROPERTY  mn(nh)  l l 3
+   TRACE PROPERTY  mn(n5)  w w 3
+   TRACE PROPERTY  mn(n5)  l l 3
+   TRACE PROPERTY  mn(n)  w w 3
+   TRACE PROPERTY  mn(n)  l l 3
+   TRACE PROPERTY  mn(n18hvt)  w w 3
+   TRACE PROPERTY  mn(n18hvt)  l l 3
+   TRACE PROPERTY  mn(n18lvt)  w w 3
+   TRACE PROPERTY  mn(n18lvt)  l l 3
+   TRACE PROPERTY  mp(p)  w w 3
+   TRACE PROPERTY  mp(p)  l l 3
+   TRACE PROPERTY  mp(p18hvt)  w w 3
+   TRACE PROPERTY  mp(p18hvt)  l l 3
+   TRACE PROPERTY  mp(p18lvt)  w w 3
+   TRACE PROPERTY  mp(p18lvt)  l l 3
+   TRACE PROPERTY  mp(ph)  w w 3
+   TRACE PROPERTY  mp(ph)  l l 3
+   TRACE PROPERTY  mp(p5)  w w 3
+   TRACE PROPERTY  mp(p5)  l l 3
+   TRACE PROPERTY  d(dnpwcpl18)  a a 10
+   TRACE PROPERTY  d(dnpwcpl18)  p p 10
+   TRACE PROPERTY  d(dnpwcpl5)  a a 10
+   TRACE PROPERTY  d(dnpwcpl5)  p p 10
+   TRACE PROPERTY  d(dpnwcpl18)  a a 10
+   TRACE PROPERTY  d(dpnwcpl18)  p p 10
+   TRACE PROPERTY  d(dpnwcpl5)  a a 10
+   TRACE PROPERTY  d(dpnwcpl5)  p p 10
+
+
+
+                   CELL COMPARISON RESULTS ( TOP LEVEL )
+
+
+
+                         #       ###################       _   _   
+                        #        #                 #       *   *   
+                   #   #         #     CORRECT     #         |     
+                    # #          #                 #       \___/  
+                     #           ###################               
+
+
+  Warning:  Ambiguity points were found and resolved arbitrarily.
+
+LAYOUT CELL NAME:         rca
+SOURCE CELL NAME:         rca
+
+--------------------------------------------------------------------------------------------------------------
+
+INITIAL NUMBERS OF OBJECTS
+--------------------------
+
+                Layout    Source         Component Type
+                ------    ------         --------------
+ Nets:             776       760    *
+
+ Instances:       1120      1018    *    MN (4 pins)
+                  1170      1030    *    MP (4 pins)
+                    16        16         C (2 pins)
+                   289       289         R (2 pins)
+                   298        42    *    D (2 pins)
+                ------    ------
+ Total Inst:      2893      2395
+
+
+NUMBERS OF OBJECTS AFTER TRANSFORMATION
+---------------------------------------
+
+                Layout    Source         Component Type
+                ------    ------         --------------
+ Nets:             534       534
+
+ Instances:        148       148         MN (4 pins)
+                   128       128         MP (4 pins)
+                    16        16         C (2 pins)
+                   229       229         R (2 pins)
+                    12        12         D (2 pins)
+                     8         8         SPDW_2_1 (4 pins)
+                     8         8         SPDW_3_1 (5 pins)
+                     8         8         SPUP_2_1 (4 pins)
+                     8         8         SPUP_3_1 (5 pins)
+                    54        54         _invb (6 pins)
+                    98        98         _invv (4 pins)
+                    13        13         _invx2v (4 pins)
+                     9         9         _invx4v (4 pins)
+                    18        18         _nand2v (5 pins)
+                     9         9         _nor2b (7 pins)
+                     1         1         _pdw4b (7 pins)
+                    10        10         _pdw4v (6 pins)
+                     9         9         _pup2v (4 pins)
+                     8         8         _sdw2v (4 pins)
+                     8         8         _smn3v (5 pins)
+                     8         8         _smp3v (5 pins)
+                    27        27         _sup2v (4 pins)
+                ------    ------
+ Total Inst:       837       837
+
+
+       * = Number of objects in layout different from number in source.
+
+
+
+**************************************************************************************************************
+                               INFORMATION AND WARNINGS
+**************************************************************************************************************
+
+
+                  Matched    Matched    Unmatched    Unmatched    Component
+                   Layout     Source       Layout       Source    Type
+                  -------    -------    ---------    ---------    ---------
+   Nets:              534        534            0            0
+
+   Instances:         148        148            0            0    MN(NH)
+                        8          8            0            0    MP(P)
+                      120        120            0            0    MP(PH)
+                       16         16            0            0    C(CH)
+                      132        132            0            0    R(RD)
+                       28         28            0            0    R(RE)
+                       69         69            0            0    R(RW)
+                       10         10            0            0    D(DN)
+                        2          2            0            0    D(P3)
+                        8          8            0            0    SPDW_2_1
+                        8          8            0            0    SPDW_3_1
+                        8          8            0            0    SPUP_2_1
+                        8          8            0            0    SPUP_3_1
+                       54         54            0            0    _invb
+                       98         98            0            0    _invv
+                       13         13            0            0    _invx2v
+                        9          9            0            0    _invx4v
+                       18         18            0            0    _nand2v
+                        9          9            0            0    _nor2b
+                        1          1            0            0    _pdw4b
+                       10         10            0            0    _pdw4v
+                        9          9            0            0    _pup2v
+                        8          8            0            0    _sdw2v
+                        8          8            0            0    _smn3v
+                        8          8            0            0    _smp3v
+                       27         27            0            0    _sup2v
+                  -------    -------    ---------    ---------
+   Total Inst:        837        837            0            0
+
+
+o Statistics:
+
+   16 isolated layout nets were deleted.
+
+   1456 layout mos transistors were reduced to 270.
+     1186 mos transistors were deleted by parallel reduction.
+   1075 source mos transistors were reduced to 131.
+     944 mos transistors were deleted by parallel reduction.
+
+   120 series layout resistors were reduced to 60.  60 connecting nets were deleted.
+   120 series source resistors were reduced to 60.  60 connecting nets were deleted.
+
+   288 parallel layout diodes were reduced to 2.
+   32 parallel source diodes were reduced to 2.
+
+   27 nets were matched arbitrarily.
+
+
+o Initial Correspondence Points:
+
+   Nets:         VDD_CORE VDDO_CORE VSS_CORE VSSO_CORE clk sum_temp[3] B[0] B[3] B[4] c_temp[2]
+                 c_temp[3] c_temp[4] B[5] c_temp[5] B[6] A[6] c_temp[6] A[7] B[7] c_temp[7] rst
+                 FE_PHN0_rst Sum[7] sum_temp[2] Sum[6] c_temp[1] sum_temp[4] sum_temp[5]
+                 sum_temp[1] FE_PHN8_sum_temp_5 FE_PHN11_rst FE_PHN4_sum_temp_1 sum_temp[0]
+                 FE_PHN9_sum_temp_4 Sum[1] FE_PHN3_sum_temp_0 FE_PHN10_sum_temp_3 Sum[0] Cout
+                 Sum[3] Sum[4] FE_PHN5_sum_temp_2 c_temp[0] Sum[2] Cin A[2] Sum[5] FE_OFN6_Sum_1
+                 FE_OFN5_Sum_2 FE_OFN3_Sum_4 FE_OFN2_Sum_5 FE_OFN8_Cout FE_OFN1_Sum_6
+                 FE_OFN0_Sum_7 FE_OFN4_Sum_3 FE_OFN7_Sum_0 A[3] A[4] A[5] sum_temp[6] B[2] B[1]
+                 A[1] A[0] sum_temp[7] clk_int Cout_pad Sum_pad[0] Sum_pad[1] Sum_pad[2]
+                 Sum_pad[3] Sum_pad[4] Sum_pad[5] Sum_pad[6] Sum_pad[7] A_pad[3] A_pad[4]
+                 A_pad[5] A_pad[6] A_pad[7] B_pad[0] B_pad[1] B_pad[2] B_pad[3] clk_pad B_pad[4]
+                 B_pad[5] B_pad[6] B_pad[7] rst_pad Cin_pad A_pad[0] A_pad[1] A_pad[2]
+
+
+o Ambiguity Resolution Points:
+
+      (Each one of the following objects belongs to a group of indistinguishable objects.
+       The listed objects were matched arbitrarily by the Ambiguity Resolution feature of LVS.
+       Arbitrary matching may be prevented by assigning names to these objects or to adjacent nets).
+
+       Layout                                                    Source
+       ------                                                    ------
+
+                                     Nets
+                                     ----
+
+       X16/6                                                     Xpv0i_VSS_CORE_2/U31_U18_r1
+       X15/6                                                     Xpv0i_VSS_CORE_4/U31_U18_r1
+       X17/6                                                     Xpv0i_VSS_CORE_3/U31_U18_r1
+       X21/6                                                     Xpvdi_VDD_CORE_2/U31_U18_r1
+       X22/6                                                     Xpvdi_VDD_CORE_1/U31_U18_r1
+       X20/6                                                     Xpvdi_VDD_CORE_3/U31_U18_r1
+       X96/6                                                     Xpvda_VDDO_CORE_4/U19_U22$11_gate
+       X95/6                                                     Xpv0a_VSSO_CORE_2/U19_U22$11_gate
+       X94/6                                                     Xpvda_VDDO_CORE_3/U19_U22$11_gate
+       X93/6                                                     Xpvda_VDDO_CORE_1/U19_U22$11_gate
+       X92/7                                                     Xpv0a_VSSO_CORE_1/U19_U22$11_gate
+       X91/7                                                     Xpv0a_VSSO_CORE_4/U19_U22$11_gate
+       X90/7                                                     Xpv0a_VSSO_CORE_3/U19_U22$11_gate
+       X15/7                                                     Xpv0i_VSS_CORE_4/U33_U31_r2
+       X16/7                                                     Xpvdi_VDD_CORE_4/U32_U31_r2
+       X17/7                                                     Xpv0i_VSS_CORE_3/U33_U31_r2
+       X18/7                                                     Xpvdi_VDD_CORE_3/U32_U31_r2
+       X19/5                                                     Xpv0i_VSS_CORE_2/U33_U31_r2
+       X20/5                                                     Xpvdi_VDD_CORE_2/U32_U31_r2
+       X21/5                                                     Xpv0i_VSS_CORE_1/U33_U31_r2
+       X96/5                                                     Xpvda_VDDO_CORE_1/U30_U29_c2
+       X95/5                                                     Xpv0a_VSSO_CORE_1/U31_U29_c2
+       X94/5                                                     Xpvda_VDDO_CORE_2/U30_U29_c2
+       X93/5                                                     Xpv0a_VSSO_CORE_2/U31_U29_c2
+       X92/6                                                     Xpvda_VDDO_CORE_3/U30_U29_c2
+       X91/6                                                     Xpv0a_VSSO_CORE_4/U31_U29_c2
+       X90/6                                                     Xpvda_VDDO_CORE_4/U30_U29_c2
+
+
+
+**************************************************************************************************************
+                                         SUMMARY
+**************************************************************************************************************
+
+Total CPU Time:      0 sec
+Total Elapsed Time:  0 sec

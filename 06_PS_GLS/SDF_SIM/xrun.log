@@ -1,0 +1,58 @@
+xrun(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s012: Started on Sep 20, 2025 at 05:00:12 IST
+xrun
+	-f sdf_simulation.f
+		-gui
+		/opt/chandrahaas/TEST/04_SYNTHESIS/output_files/rca_incremental.v
+		/opt/chandrahaas/TEST/06_PS_GLS/SDF_SIM/rca_tb_with_pad.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3c01.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3d01.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3o05.v
+		-relax
+		-sdf_verbose
+		-timescale 1ns/10ps
+		-sdfstats stats.txt
+		-mess
+		-access +rwc
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /opt/cadence/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm rca_tb_with_pad.A_pad rca_tb_with_pad.B_pad rca_tb_with_pad.Cin_pad rca_tb_with_pad.Cout_pad rca_tb_with_pad.Sum_pad rca_tb_with_pad.clk_pad rca_tb_with_pad.rst_pad
+Created probe 1
+xcelium> run
+Time	clk_pad	rst_pad	A_pad	B_pad	Cin_pad	|	Sum_pad	Cout_pad
+-------------------------------------------------------------------------------
+10000	0	1	01	01	0	|	00	0
+15000	1	1	01	01	0	|	00	0
+20000	0	1	55	aa	0	|	00	0
+21000	0	1	55	aa	0	|	02	0
+25000	1	1	55	aa	0	|	02	0
+30000	0	1	ff	01	0	|	02	0
+31000	0	1	ff	01	0	|	ff	0
+35000	1	1	ff	01	0	|	ff	0
+40000	0	1	ff	ff	1	|	ff	0
+40000	0	1	ff	ff	1	|	00	0
+41000	0	1	ff	ff	1	|	00	1
+45000	1	1	ff	ff	1	|	00	1
+50000	0	1	3c	c3	0	|	00	1
+51000	0	1	3c	c3	0	|	ff	1
+55000	1	1	3c	c3	0	|	ff	1
+60000	0	0	3c	c3	0	|	ff	1
+60000	0	0	3c	c3	0	|	ff	0
+65000	0	0	3c	c3	0	|	00	0
+65000	1	0	3c	c3	0	|	00	0
+70000	0	1	3c	c3	0	|	00	0
+75000	1	1	3c	c3	0	|	00	0
+80000	0	1	0f	f0	1	|	00	0
+81000	0	1	0f	f0	1	|	ff	0
+85000	1	1	0f	f0	1	|	ff	0
+Simulation complete via $finish(1) at time 90 NS + 0
+./rca_tb_with_pad.v:55         $finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	20.09-s012: Exiting on Sep 20, 2025 at 05:01:12 IST  (total: 00:01:00)

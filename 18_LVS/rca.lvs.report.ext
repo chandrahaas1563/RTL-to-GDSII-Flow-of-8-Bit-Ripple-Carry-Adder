@@ -1,0 +1,24 @@
+
+
+       #############################################################
+       ##                                                         ##
+       ##               C A L I B R E    S Y S T E M              ##
+       ##                                                         ##
+       ##    C I R C U I T   E X T R A C T I O N   R E P O R T    ##
+       ##                                                         ##
+       #############################################################
+
+
+REPORT FILE NAME:         rca.lvs.report.ext
+LAYOUT NAME:              rca.gds ('rca')
+CREATION TIME:            Sat Sep 27 16:24:27 2025
+CURRENT DIRECTORY:        /opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/18_SPICE_SIM/LVS
+USER NAME:                Chandrahaas
+CALIBRE VERSION:          v2022.4_37.20    Fri Dec 2 17:41:13 PST 2022
+
+
+
+WARNING: Top level port name "fa6/FE_PHN6_A_6" at location (821.48,776.96) on net 17 not valid for netlisting; net id used instead.
+WARNING: Top level port name "fa6/FE_PHN7_B_6" at location (818.12,781.44) on net 18 not valid for netlisting; net id used instead.
+WARNING: Top level port name "fa7/FE_PHN1_A_7" at location (973.24,788.16) on net 22 not valid for netlisting; net id used instead.
+WARNING: Top level port name "fa7/FE_PHN2_B_7" at location (969.88,792.64) on net 23 not valid for netlisting; net id used instead.

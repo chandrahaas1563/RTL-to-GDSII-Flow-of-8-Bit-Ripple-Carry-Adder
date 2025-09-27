@@ -1,0 +1,1 @@
+s1(17Sep2025:23:22:53):  irun rca.v rca_tb.v -access +rwc -gui 

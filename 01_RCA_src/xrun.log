@@ -1,0 +1,74 @@
+xrun(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s012: Started on Sep 17, 2025 at 23:22:53 IST
+irun
+	rca.v
+	rca_tb.v
+	-access +rwc
+	-gui
+xrun: *W,NCEXDEP: Executable (irun) is deprecated. Use (xrun) instead.
+file: rca.v
+	module worklib.full_adder:v
+		errors: 0, warnings: 0
+	module worklib.rca:v
+		errors: 0, warnings: 0
+file: rca_tb.v
+	module worklib.rca_tb:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		rca_tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.rca:v <0x087ebfc5>
+			streams:   3, words:   971
+		worklib.rca_tb:v <0x6920fe4b>
+			streams:   9, words: 11985
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                  Instances  Unique
+		Modules:                 10       3
+		Primitives:              48       3
+		Registers:                7       7
+		Scalar wires:             4       -
+		Expanded wires:          16       2
+		Vectored wires:           1       -
+		Always blocks:            2       2
+		Initial blocks:           2       2
+		Pseudo assignments:       5       5
+		Simulation timescale:  10ps
+	Writing initial simulation snapshot: worklib.rca_tb:v
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /opt/cadence/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm rca_tb.A rca_tb.B rca_tb.Cin rca_tb.Cout rca_tb.Sum rca_tb.clk rca_tb.rst
+Created probe 1
+xcelium> run
+Time	clk	rst	A	B	Cin	|	Sum	Cout
+---------------------------------------------------------------------
+1000	0	1	01	01	0	|	00	0
+1500	1	1	01	01	0	|	02	0
+2000	0	1	55	aa	0	|	02	0
+2500	1	1	55	aa	0	|	ff	0
+3000	0	1	ff	01	0	|	ff	0
+3500	1	1	ff	01	0	|	00	1
+4000	0	1	ff	ff	1	|	00	1
+4500	1	1	ff	ff	1	|	ff	1
+5000	0	1	3c	c3	0	|	ff	1
+5500	1	1	3c	c3	0	|	ff	0
+6000	0	0	3c	c3	0	|	00	0
+6500	1	0	3c	c3	0	|	00	0
+7000	0	1	3c	c3	0	|	00	0
+7500	1	1	3c	c3	0	|	ff	0
+8000	0	1	0f	f0	1	|	ff	0
+8500	1	1	0f	f0	1	|	00	1
+Simulation complete via $finish(1) at time 90 NS + 0
+./rca_tb.v:55         $finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	20.09-s012: Exiting on Sep 17, 2025 at 23:25:58 IST  (total: 00:03:05)

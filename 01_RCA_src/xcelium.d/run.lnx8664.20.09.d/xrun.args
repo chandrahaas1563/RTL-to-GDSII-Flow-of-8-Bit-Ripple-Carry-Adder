@@ -1,0 +1,9 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+rca.v
+rca_tb.v
+-access
++rwc
+-gui

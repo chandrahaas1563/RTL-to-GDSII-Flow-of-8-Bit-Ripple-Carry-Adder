@@ -1,0 +1,709 @@
+(DELAYFILE
+  (SDFVERSION  "OVI 2.1")
+  (DESIGN      "rca")
+  (DATE        "Wed Sep 17 23:36:01 IST 2025")
+  (VENDOR      "Cadence, Inc.")
+  (PROGRAM     "Genus(TM) Synthesis Solution")
+  (VERSION     "20.11-s111_1")
+  (DIVIDER     .)
+  (VOLTAGE     ::1.62)
+  (PROCESS     "::1.2")
+  (TEMPERATURE ::125.0)
+  (TIMESCALE   1ps)
+  (CELL
+     (CELLTYPE "ad01d1")
+     (INSTANCE fa0.g55__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.0))
+          (IOPATH CI CO (::323) (::527))
+          (IOPATH A CO (::317) (::703))
+          (IOPATH B CO (::325) (::696))
+          (COND B===1'b1&&CI===1'b0 (IOPATH A S (::681) (::456)))
+          (COND A===1'b1&&CI===1'b0 (IOPATH B S (::760) (::443)))
+          (COND B===1'b1&&CI===1'b1 (IOPATH A S (::304) (::488)))
+          (COND A===1'b1&&CI===1'b1 (IOPATH B S (::304) (::602)))
+          (COND B===1'b0&&CI===1'b0 (IOPATH A S (::253) (::613)))
+          (COND A===1'b0&&CI===1'b0 (IOPATH B S (::257) (::636)))
+          (COND A===1'b0&&B===1'b0 (IOPATH CI S (::240) (::574)))
+          (COND A===1'b0&&B===1'b1 (IOPATH CI S (::662) (::494)))
+          (COND B===1'b0&&CI===1'b1 (IOPATH A S (::810) (::576)))
+          (COND A===1'b0&&CI===1'b1 (IOPATH B S (::806) (::505)))
+          (COND A===1'b1&&B===1'b0 (IOPATH CI S (::705) (::574)))
+          (COND A===1'b1&&B===1'b1 (IOPATH CI S (::306) (::350)))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ad01d1")
+     (INSTANCE fa1.g55__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.1))
+          (IOPATH CI CO (::320) (::475))
+          (IOPATH A CO (::317) (::703))
+          (IOPATH B CO (::325) (::696))
+          (COND B===1'b1&&CI===1'b0 (IOPATH A S (::681) (::456)))
+          (COND A===1'b1&&CI===1'b0 (IOPATH B S (::760) (::443)))
+          (COND B===1'b1&&CI===1'b1 (IOPATH A S (::304) (::488)))
+          (COND A===1'b1&&CI===1'b1 (IOPATH B S (::304) (::602)))
+          (COND B===1'b0&&CI===1'b0 (IOPATH A S (::253) (::613)))
+          (COND A===1'b0&&CI===1'b0 (IOPATH B S (::257) (::636)))
+          (COND A===1'b0&&B===1'b0 (IOPATH CI S (::239) (::526)))
+          (COND A===1'b0&&B===1'b1 (IOPATH CI S (::609) (::492)))
+          (COND B===1'b0&&CI===1'b1 (IOPATH A S (::810) (::576)))
+          (COND A===1'b0&&CI===1'b1 (IOPATH B S (::806) (::505)))
+          (COND A===1'b1&&B===1'b0 (IOPATH CI S (::653) (::572)))
+          (COND A===1'b1&&B===1'b1 (IOPATH CI S (::303) (::323)))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ad01d1")
+     (INSTANCE fa2.g55__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.1))
+          (IOPATH CI CO (::320) (::475))
+          (IOPATH A CO (::317) (::703))
+          (IOPATH B CO (::325) (::696))
+          (COND B===1'b1&&CI===1'b0 (IOPATH A S (::681) (::456)))
+          (COND A===1'b1&&CI===1'b0 (IOPATH B S (::760) (::443)))
+          (COND B===1'b1&&CI===1'b1 (IOPATH A S (::304) (::488)))
+          (COND A===1'b1&&CI===1'b1 (IOPATH B S (::304) (::602)))
+          (COND B===1'b0&&CI===1'b0 (IOPATH A S (::253) (::613)))
+          (COND A===1'b0&&CI===1'b0 (IOPATH B S (::257) (::636)))
+          (COND A===1'b0&&B===1'b0 (IOPATH CI S (::239) (::526)))
+          (COND A===1'b0&&B===1'b1 (IOPATH CI S (::609) (::492)))
+          (COND B===1'b0&&CI===1'b1 (IOPATH A S (::810) (::576)))
+          (COND A===1'b0&&CI===1'b1 (IOPATH B S (::806) (::505)))
+          (COND A===1'b1&&B===1'b0 (IOPATH CI S (::653) (::572)))
+          (COND A===1'b1&&B===1'b1 (IOPATH CI S (::303) (::323)))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ad01d1")
+     (INSTANCE fa3.g55__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.1))
+          (IOPATH CI CO (::320) (::475))
+          (IOPATH A CO (::317) (::703))
+          (IOPATH B CO (::325) (::696))
+          (COND B===1'b1&&CI===1'b0 (IOPATH A S (::681) (::456)))
+          (COND A===1'b1&&CI===1'b0 (IOPATH B S (::760) (::443)))
+          (COND B===1'b1&&CI===1'b1 (IOPATH A S (::304) (::488)))
+          (COND A===1'b1&&CI===1'b1 (IOPATH B S (::304) (::602)))
+          (COND B===1'b0&&CI===1'b0 (IOPATH A S (::253) (::613)))
+          (COND A===1'b0&&CI===1'b0 (IOPATH B S (::257) (::636)))
+          (COND A===1'b0&&B===1'b0 (IOPATH CI S (::239) (::526)))
+          (COND A===1'b0&&B===1'b1 (IOPATH CI S (::609) (::492)))
+          (COND B===1'b0&&CI===1'b1 (IOPATH A S (::810) (::576)))
+          (COND A===1'b0&&CI===1'b1 (IOPATH B S (::806) (::505)))
+          (COND A===1'b1&&B===1'b0 (IOPATH CI S (::653) (::572)))
+          (COND A===1'b1&&B===1'b1 (IOPATH CI S (::303) (::323)))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ad01d1")
+     (INSTANCE fa4.g55__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.1))
+          (IOPATH CI CO (::320) (::475))
+          (IOPATH A CO (::317) (::703))
+          (IOPATH B CO (::325) (::696))
+          (COND B===1'b1&&CI===1'b0 (IOPATH A S (::681) (::456)))
+          (COND A===1'b1&&CI===1'b0 (IOPATH B S (::760) (::443)))
+          (COND B===1'b1&&CI===1'b1 (IOPATH A S (::304) (::488)))
+          (COND A===1'b1&&CI===1'b1 (IOPATH B S (::304) (::602)))
+          (COND B===1'b0&&CI===1'b0 (IOPATH A S (::253) (::613)))
+          (COND A===1'b0&&CI===1'b0 (IOPATH B S (::257) (::636)))
+          (COND A===1'b0&&B===1'b0 (IOPATH CI S (::239) (::526)))
+          (COND A===1'b0&&B===1'b1 (IOPATH CI S (::609) (::492)))
+          (COND B===1'b0&&CI===1'b1 (IOPATH A S (::810) (::576)))
+          (COND A===1'b0&&CI===1'b1 (IOPATH B S (::806) (::505)))
+          (COND A===1'b1&&B===1'b0 (IOPATH CI S (::653) (::572)))
+          (COND A===1'b1&&B===1'b1 (IOPATH CI S (::303) (::323)))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ad01d1")
+     (INSTANCE fa5.g55__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.1))
+          (IOPATH CI CO (::320) (::475))
+          (IOPATH A CO (::317) (::703))
+          (IOPATH B CO (::325) (::696))
+          (COND B===1'b1&&CI===1'b0 (IOPATH A S (::681) (::456)))
+          (COND A===1'b1&&CI===1'b0 (IOPATH B S (::760) (::443)))
+          (COND B===1'b1&&CI===1'b1 (IOPATH A S (::304) (::488)))
+          (COND A===1'b1&&CI===1'b1 (IOPATH B S (::304) (::602)))
+          (COND B===1'b0&&CI===1'b0 (IOPATH A S (::253) (::613)))
+          (COND A===1'b0&&CI===1'b0 (IOPATH B S (::257) (::636)))
+          (COND A===1'b0&&B===1'b0 (IOPATH CI S (::239) (::526)))
+          (COND A===1'b0&&B===1'b1 (IOPATH CI S (::609) (::492)))
+          (COND B===1'b0&&CI===1'b1 (IOPATH A S (::810) (::576)))
+          (COND A===1'b0&&CI===1'b1 (IOPATH B S (::806) (::505)))
+          (COND A===1'b1&&B===1'b0 (IOPATH CI S (::653) (::572)))
+          (COND A===1'b1&&B===1'b1 (IOPATH CI S (::303) (::323)))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ad01d1")
+     (INSTANCE fa6.g55__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.1))
+          (IOPATH CI CO (::320) (::475))
+          (IOPATH A CO (::317) (::703))
+          (IOPATH B CO (::325) (::696))
+          (COND B===1'b1&&CI===1'b0 (IOPATH A S (::681) (::456)))
+          (COND A===1'b1&&CI===1'b0 (IOPATH B S (::760) (::443)))
+          (COND B===1'b1&&CI===1'b1 (IOPATH A S (::304) (::488)))
+          (COND A===1'b1&&CI===1'b1 (IOPATH B S (::304) (::602)))
+          (COND B===1'b0&&CI===1'b0 (IOPATH A S (::253) (::613)))
+          (COND A===1'b0&&CI===1'b0 (IOPATH B S (::257) (::636)))
+          (COND A===1'b0&&B===1'b0 (IOPATH CI S (::239) (::526)))
+          (COND A===1'b0&&B===1'b1 (IOPATH CI S (::609) (::492)))
+          (COND B===1'b0&&CI===1'b1 (IOPATH A S (::810) (::576)))
+          (COND A===1'b0&&CI===1'b1 (IOPATH B S (::806) (::505)))
+          (COND A===1'b1&&B===1'b0 (IOPATH CI S (::653) (::572)))
+          (COND A===1'b1&&B===1'b1 (IOPATH CI S (::303) (::323)))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "ad01d1")
+     (INSTANCE fa7.g55__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::0.0))
+          (PORT B (::0.0))
+          (PORT CI (::0.1))
+          (IOPATH CI CO (::258) (::409))
+          (IOPATH A CO (::254) (::636))
+          (IOPATH B CO (::264) (::629))
+          (COND B===1'b1&&CI===1'b0 (IOPATH A S (::681) (::456)))
+          (COND A===1'b1&&CI===1'b0 (IOPATH B S (::760) (::443)))
+          (COND B===1'b1&&CI===1'b1 (IOPATH A S (::304) (::488)))
+          (COND A===1'b1&&CI===1'b1 (IOPATH B S (::304) (::602)))
+          (COND B===1'b0&&CI===1'b0 (IOPATH A S (::253) (::613)))
+          (COND A===1'b0&&CI===1'b0 (IOPATH B S (::257) (::636)))
+          (COND A===1'b0&&B===1'b0 (IOPATH CI S (::239) (::526)))
+          (COND A===1'b0&&B===1'b1 (IOPATH CI S (::609) (::492)))
+          (COND B===1'b0&&CI===1'b1 (IOPATH A S (::810) (::576)))
+          (COND A===1'b0&&CI===1'b1 (IOPATH B S (::806) (::505)))
+          (COND A===1'b1&&B===1'b0 (IOPATH CI S (::653) (::572)))
+          (COND A===1'b1&&B===1'b1 (IOPATH CI S (::303) (::323)))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3c01")
+     (INSTANCE pc3c01_1)
+     (DELAY
+        (ABSOLUTE
+          (PORT CCLK (::0.0))
+          (IOPATH CCLK CP (::403) (::602))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_1)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::828) (::1410))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_2)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::657) (::1112))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_3)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::672) (::1141))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_4)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::675) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_5)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::675) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_6)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::675) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_7)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::675) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_8)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::675) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_9)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::675) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_10)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::675) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_11)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::675) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_12)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::676) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_13)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::676) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_14)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::676) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_15)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::676) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_16)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::676) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_17)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::676) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_18)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::676) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3d01")
+     (INSTANCE pc3d01_19)
+     (DELAY
+        (ABSOLUTE
+          (PORT PAD (::0.0))
+          (IOPATH PAD CIN (::676) (::1149))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3o05")
+     (INSTANCE pc3o05_1)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::1.1))
+          (IOPATH I PAD (::3583) (::2738))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3o05")
+     (INSTANCE pc3o05_2)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::1.1))
+          (IOPATH I PAD (::3583) (::2738))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3o05")
+     (INSTANCE pc3o05_3)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::1.1))
+          (IOPATH I PAD (::3583) (::2738))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3o05")
+     (INSTANCE pc3o05_4)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::1.1))
+          (IOPATH I PAD (::3583) (::2738))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3o05")
+     (INSTANCE pc3o05_5)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::1.1))
+          (IOPATH I PAD (::3583) (::2738))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3o05")
+     (INSTANCE pc3o05_6)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::1.1))
+          (IOPATH I PAD (::3583) (::2738))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3o05")
+     (INSTANCE pc3o05_7)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::1.1))
+          (IOPATH I PAD (::3583) (::2738))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3o05")
+     (INSTANCE pc3o05_8)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::1.1))
+          (IOPATH I PAD (::3583) (::2738))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "pc3o05")
+     (INSTANCE pc3o05_9)
+     (DELAY
+        (ABSOLUTE
+          (PORT I (::1.1))
+          (IOPATH I PAD (::3583) (::2738))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "dfcrq1")
+     (INSTANCE Cout_reg)
+     (DELAY
+        (ABSOLUTE
+          (PORT CDN (::0.0))
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CDN Q () (::656))
+          (IOPATH CP Q (::1434) (::1056))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (posedge CDN) (posedge CP) (::273))
+        (RECOVERY (posedge CDN) (posedge CP) (::-224))
+        (SETUPHOLD (negedge D) (posedge CP) (::226) (::-101))
+        (SETUPHOLD (posedge D) (posedge CP) (::188) (::-109))
+        (WIDTH (negedge CDN) (::202.6))
+        (WIDTH (posedge CP) (::237.7))
+        (WIDTH (negedge CP) (::360.8))
+     )
+  )
+  (CELL
+     (CELLTYPE "dfcrq1")
+     (INSTANCE Sum_reg\[7\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CDN (::0.0))
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CDN Q () (::656))
+          (IOPATH CP Q (::1434) (::1056))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (posedge CDN) (posedge CP) (::273))
+        (RECOVERY (posedge CDN) (posedge CP) (::-224))
+        (SETUPHOLD (negedge D) (posedge CP) (::224) (::-99))
+        (SETUPHOLD (posedge D) (posedge CP) (::192) (::-113))
+        (WIDTH (negedge CDN) (::202.6))
+        (WIDTH (posedge CP) (::237.7))
+        (WIDTH (negedge CP) (::360.8))
+     )
+  )
+  (CELL
+     (CELLTYPE "dfcrq1")
+     (INSTANCE Sum_reg\[6\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CDN (::0.0))
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CDN Q () (::656))
+          (IOPATH CP Q (::1434) (::1056))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (posedge CDN) (posedge CP) (::273))
+        (RECOVERY (posedge CDN) (posedge CP) (::-224))
+        (SETUPHOLD (negedge D) (posedge CP) (::224) (::-99))
+        (SETUPHOLD (posedge D) (posedge CP) (::192) (::-113))
+        (WIDTH (negedge CDN) (::202.6))
+        (WIDTH (posedge CP) (::237.7))
+        (WIDTH (negedge CP) (::360.8))
+     )
+  )
+  (CELL
+     (CELLTYPE "dfcrq1")
+     (INSTANCE Sum_reg\[5\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CDN (::0.0))
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CDN Q () (::656))
+          (IOPATH CP Q (::1434) (::1056))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (posedge CDN) (posedge CP) (::273))
+        (RECOVERY (posedge CDN) (posedge CP) (::-224))
+        (SETUPHOLD (negedge D) (posedge CP) (::224) (::-99))
+        (SETUPHOLD (posedge D) (posedge CP) (::192) (::-113))
+        (WIDTH (negedge CDN) (::202.6))
+        (WIDTH (posedge CP) (::237.7))
+        (WIDTH (negedge CP) (::360.8))
+     )
+  )
+  (CELL
+     (CELLTYPE "dfcrq1")
+     (INSTANCE Sum_reg\[4\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CDN (::0.0))
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CDN Q () (::656))
+          (IOPATH CP Q (::1434) (::1056))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (posedge CDN) (posedge CP) (::273))
+        (RECOVERY (posedge CDN) (posedge CP) (::-224))
+        (SETUPHOLD (negedge D) (posedge CP) (::224) (::-99))
+        (SETUPHOLD (posedge D) (posedge CP) (::192) (::-113))
+        (WIDTH (negedge CDN) (::202.6))
+        (WIDTH (posedge CP) (::237.7))
+        (WIDTH (negedge CP) (::360.8))
+     )
+  )
+  (CELL
+     (CELLTYPE "dfcrq1")
+     (INSTANCE Sum_reg\[3\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CDN (::0.0))
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CDN Q () (::656))
+          (IOPATH CP Q (::1434) (::1056))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (posedge CDN) (posedge CP) (::273))
+        (RECOVERY (posedge CDN) (posedge CP) (::-224))
+        (SETUPHOLD (negedge D) (posedge CP) (::224) (::-99))
+        (SETUPHOLD (posedge D) (posedge CP) (::192) (::-113))
+        (WIDTH (negedge CDN) (::202.6))
+        (WIDTH (posedge CP) (::237.7))
+        (WIDTH (negedge CP) (::360.8))
+     )
+  )
+  (CELL
+     (CELLTYPE "dfcrq1")
+     (INSTANCE Sum_reg\[2\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CDN (::0.0))
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CDN Q () (::656))
+          (IOPATH CP Q (::1434) (::1056))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (posedge CDN) (posedge CP) (::273))
+        (RECOVERY (posedge CDN) (posedge CP) (::-224))
+        (SETUPHOLD (negedge D) (posedge CP) (::224) (::-99))
+        (SETUPHOLD (posedge D) (posedge CP) (::192) (::-113))
+        (WIDTH (negedge CDN) (::202.6))
+        (WIDTH (posedge CP) (::237.7))
+        (WIDTH (negedge CP) (::360.8))
+     )
+  )
+  (CELL
+     (CELLTYPE "dfcrq1")
+     (INSTANCE Sum_reg\[1\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CDN (::0.0))
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CDN Q () (::656))
+          (IOPATH CP Q (::1434) (::1056))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (posedge CDN) (posedge CP) (::273))
+        (RECOVERY (posedge CDN) (posedge CP) (::-224))
+        (SETUPHOLD (negedge D) (posedge CP) (::224) (::-99))
+        (SETUPHOLD (posedge D) (posedge CP) (::192) (::-113))
+        (WIDTH (negedge CDN) (::202.6))
+        (WIDTH (posedge CP) (::237.7))
+        (WIDTH (negedge CP) (::360.8))
+     )
+  )
+  (CELL
+     (CELLTYPE "dfcrq1")
+     (INSTANCE Sum_reg\[0\])
+     (DELAY
+        (ABSOLUTE
+          (PORT CDN (::0.0))
+          (PORT CP (::0.0))
+          (PORT D (::0.0))
+          (IOPATH CDN Q () (::656))
+          (IOPATH CP Q (::1434) (::1056))
+        )
+     )
+     (TIMINGCHECK
+        (HOLD (posedge CDN) (posedge CP) (::273))
+        (RECOVERY (posedge CDN) (posedge CP) (::-224))
+        (SETUPHOLD (negedge D) (posedge CP) (::224) (::-99))
+        (SETUPHOLD (posedge D) (posedge CP) (::192) (::-113))
+        (WIDTH (negedge CDN) (::202.6))
+        (WIDTH (posedge CP) (::237.7))
+        (WIDTH (negedge CP) (::360.8))
+     )
+  )
+)

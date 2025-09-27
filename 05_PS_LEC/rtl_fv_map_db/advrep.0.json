@@ -1,0 +1,4 @@
+[{"object": {"name": "lec_run"}, "lec": "20.20-s200 (01-Feb-2021) (64 bit executable)", "pid": "15040"},
+{"Total_DesignSize": "176", "Inout_count": "0", "Output_count": "18", "object": {"OBJID": "0", "NAME": "rca", "DESIGN": "golden"}, "DESFILE": "1", "LIBFILE": "2", "Input_count": "38", "Root_name": "rca", "Total_Hierachies": "2", "Design_search_path": ["/opt/chandrahaas/TEST/04_SYNTHESIS"]},
+{"Total_DesignSize": "87", "Inout_count": "0", "Output_count": "9", "object": {"OBJID": "1", "NAME": "rca", "DESIGN": "revised"}, "DESFILE": "1", "LIBFILE": "0", "Input_count": "19", "Root_name": "rca", "Total_Hierachies": "3", "Design_search_path": ["."]},
+{"freemem": "8606.71", "object": {"order": "27", "name": "License check"}, "ncpu": "4", "cpu": "0.22", "elapse": "65.00", "mem": "137.67", "peakmem": "137.67", "load": "0.18", "outdisk": "0.02"}]

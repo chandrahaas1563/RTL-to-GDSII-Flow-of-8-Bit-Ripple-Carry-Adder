@@ -1,0 +1,268 @@
+#----------------------------------------
+# JasperGold Version Info
+# tool      : JasperGold 2019.09
+# platform  : Linux 3.10.0-1160.119.1.el7.x86_64
+# version   : 2019.09p002 64 bits
+# build date: 2019.11.26 18:17:27 PST
+#----------------------------------------
+# started Wed Sep 17 23:31:35 IST 2025
+# hostname  : nsdcs.iiti.ac.in
+# pid       : 12973
+# arguments : '-label' 'session_0' '-console' '//127.0.0.1:45388' '-style' 'windows' '-data' 'AQAAADx/////AAAAAAAAA3oBAAAAEABMAE0AUgBFAE0ATwBWAEU=' '-proj' '/opt/chandrahaas/TEST/03_CDC_RDC/jgproject/sessionLogs/session_0' '-init' '-hidden' '/opt/chandrahaas/TEST/03_CDC_RDC/jgproject/.tmp/.initCmds.tcl' 'script_cdc.tcl'
+
+Any disclosure about the Cadence Design Systems software or its use
+model to any third party violates the written Non-Disclosure Agreement
+between Cadence Design Systems, Inc. and the customer.
+
+THIS SOFTWARE CONTAINS CONFIDENTIAL INFORMATION AND TRADE SECRETS OF
+CADENCE DESIGN SYSTEMS, INC. USE, DISCLOSURE, OR REPRODUCTION IS
+PROHIBITED WITHOUT THE PRIOR EXPRESS WRITTEN PERMISSION OF CADENCE
+DESIGN SYSTEMS, INC.
+
+Copyright (C) 2000-2019 Cadence Design Systems, Inc. All Rights
+Reserved.  Unpublished -- rights reserved under the copyright laws of
+the United States.
+
+This product includes software developed by others and redistributed
+according to license agreement. See doc/third_party_readme.txt for
+further details.
+
+RESTRICTED RIGHTS LEGEND
+
+Use, duplication, or disclosure by the Government is subject to
+restrictions as set forth in subparagraph (c) (1) (ii) of the Rights in
+Technical Data and Computer Software clause at DFARS 252.227-7013 or
+subparagraphs (c) (1) and (2) of Commercial Computer Software -- Restricted
+Rights at 48 CFR 52.227-19, as applicable.
+
+
+                          Cadence Design Systems, Inc. 
+                          2655 Seely Avenue
+                          San Jose, CA 95134
+                          Phone: 408.943.1234
+
+For technical assistance visit http://support.cadence.com.
+
+JasperGold Apps Analysis Session - /opt/chandrahaas/TEST/03_CDC_RDC/jgproject/sessionLogs/session_0
+
+/opt/chandrahaas/TEST/03_CDC_RDC/jgproject/jg.log
+INFO: successfully checked out licenses "jasper_interactive" and "jasper_dao".
+INFO: reading configuration file "/home/Chandrahaas/.config/jasper/jaspergold.conf".
+% clear -all
+INFO (IPF121): Cleared environment completely for new design analysis.
+% 
+% #to analyzing all modules
+% analyze -verilog {/opt/chandrahaas/TEST/01_RCA_src/rca.v} ; 
+[-- (VERI-1482)] Analyzing Verilog file '/opt/chandrahaas/TEST/01_RCA_src/rca.v'
+% 
+% 
+% #for elaborating top module
+% elaborate -top {rca}
+INFO (ISW003): Top module name is "rca".
+[INFO (HIER-8002)] /opt/chandrahaas/TEST/01_RCA_src/rca.v(57): Disabling old hierarchical reference handler
+[INFO (VERI-1018)] /opt/chandrahaas/TEST/01_RCA_src/rca.v(23): compiling module 'rca'
+[INFO (VERI-1018)] /opt/chandrahaas/TEST/01_RCA_src/rca.v(3): compiling module 'full_adder'
+rca
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % #to declare clk with phase and factor
+[<embedded>] % clock clk {clk} 1 1
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % #to declare reset active low
+[<embedded>] % reset -clear;
+INFO (IPM031): Clearing proof results of all properties.
+[<embedded>] % reset -expression ~rst
+INFO (IPM031): Clearing proof results of all properties.
+INFO (IRS006): Current reset condition is "rst".
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % #to set clk for different ports or defining signal configuration
+[<embedded>] % check_cdc -clock_domain -port Sum -clock_signal clk
+[<embedded>] % check_cdc -clock_domain -port Cout -clock_signal clk
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % #for finding different clock domains
+[<embedded>] % check_cdc -clock_domain -find
+INFO (IRS029): Starting reset analysis: phase 1 of 4.
+INFO (IRS030): Running reset analysis: phase 2 of 4.
+INFO (IRS031): Running reset analysis: phase 3 of 4.
+INFO (IRS020): Starting the reset analysis simulation with a limit of 100 iterations (phase 4 of 4).
+INFO (IRS024): Reset iterations 0 to 3 analyzed.
+INFO (IRS018): Reset analysis simulation executed for 2 iterations. Assigned values for 9 of 9 design flops, 0 of 0 design latches, 0 of 0 internal elements.
+INFO (IRS039): Reset analysis complete.
+INFO (ICDC019): 23:31:49 Getting information from clock API (step 1 of 1).
+INFO (IGPH001): Creating Graph (10% completed).
+INFO (IGPH001): Creating Graph (30% completed).
+INFO (IGPH001): Creating Graph (40% completed).
+INFO (IGPH001): Creating Graph (60% completed).
+INFO (IGPH001): Creating Graph (70% completed).
+INFO (IGPH001): Creating Graph (80% completed).
+INFO (IGPH001): Creating Graph (90% completed).
+INFO (IGPH001): Creating Graph (100% completed).
+INFO (IGPH001): Filtering Graph (100% completed).
+INFO (ICDC019): 23:31:49 Latch neighbors analysis (step 1 of 1).
+INFO (ICDC019): 23:31:49 Finding design clocks (step 1 of 1).
+INFO (ICDC019): 23:31:49 Add flop units (step 1 of 1).
+INFO (ICDC019): 23:31:49 Apply clock sense (step 1 of 1).
+INFO (ICDC019): 23:31:49 Creating clock domains (step 1 of 1).
+INFO (ICDC019): 23:31:49 Handle muxed clocks (step 1 of 1).
+INFO (ICDC019): 23:31:49 Update units status (step 1 of 1).
+INFO (ICDC019): 23:31:49 Update Clock domains status (step 1 of 1).
+INFO (ICDC019): 23:31:49 Adding parent relationships for abstracted clocks (step 1 of 1).
+INFO (ICDC019): 23:31:49 Aggressive Analysis (step 1 of 1).
+INFO (ICDC019): 23:31:49 Add clock related violations (step 1 of 1).
+INFO (ICDC019): 23:31:49 Add integration violations (step 1 of 1).
+INFO (ICDC019): 23:31:49 Add reset signals (step 1 of 1).
+INFO (ICDC019): 23:31:49 Add latch units (step 1 of 1).
+INFO (ICDC019): 23:31:49 Map unit to ampa signal (step 1 of 1).
+INFO (ICDC019): 23:31:49 Adding Hierarchy Waiver (step 1 of 1).
+Clock Domains Found: 1
+1
+[<embedded>] % 
+[<embedded>] % #to synchronize asynchronous signal
+[<embedded>] % check_cdc -clock_domain -sync_all_unclocked
+1
+[<embedded>] % 
+[<embedded>] % #to find CDC Pair
+[<embedded>] % check_cdc -pair -find
+INFO (ICDC020): 23:31:49 CDC Pairs Detection (10% completed).
+INFO (ICDC020): 23:31:49 CDC Pairs Detection (20% completed).
+INFO (ICDC020): 23:31:49 CDC Pairs Detection (30% completed).
+INFO (ICDC020): 23:31:49 CDC Pairs Detection (40% completed).
+CDC Pairs Found: 0
+0
+[<embedded>] % 
+[<embedded>] % #for finding schemes
+[<embedded>] % check_cdc -scheme -find
+INFO (IRS029): Starting reset analysis: phase 1 of 4.
+INFO (IRS030): Running reset analysis: phase 2 of 4.
+INFO (IRS031): Running reset analysis: phase 3 of 4.
+INFO (IRS020): Starting the reset analysis simulation with a limit of 100 iterations (phase 4 of 4).
+INFO (IRS024): Reset iterations 0 to 3 analyzed.
+INFO (IRS018): Reset analysis simulation executed for 2 iterations. Assigned values for 9 of 9 design flops, 0 of 0 design latches, 0 of 0 internal elements.
+INFO (IRS039): Reset analysis complete.
+INFO (ICDC019): 23:31:49 Finding user-defined schemes (step 1 of 3).
+INFO (ICDC019): 23:31:49 Finding external synchronizers (step 2 of 3).
+INFO (ICDC019): 23:31:49 Finding automatic schemes (step 3 of 3).
+INFO (ICDC019): 23:31:49   Finding FIFO schemes (step 1 of 7).
+INFO (ICDC019): 23:31:49   Finding Pulse And Edge schemes (step 2 of 7).
+INFO (ICDC019): 23:31:49     Pulse and Edge schemes detection (step 1 of 2).
+INFO (ICDC019): 23:31:49     Pulse and Edge schemes detection (step 2 of 2).
+INFO (ICDC019): 23:31:49   Finding NDFF with 'allow control neighbor' false and 'allow fanout' false (step 3 of 7).
+INFO (ICDC019): 23:31:49   Finding Composite schemes (step 4 of 7).
+INFO (ICDC019): 23:31:49     Finding Handshake schemes (step 1 of 5).
+INFO (ICDC019): 23:31:49     Finding Glitch Protector schemes (step 2 of 5).
+INFO (ICDC019): 23:31:49     Finding Composite Mux schemes (step 3 of 5).
+INFO (ICDC019): 23:31:49     Finding Sync Enabler schemes (step 4 of 5).
+INFO (ICDC019): 23:31:49     Finding Aggressive Control Sync schemes (step 5 of 5).
+INFO (ICDC019): 23:31:49   Finding NDFF with 'allow control neighbor' false and 'allow fanout' true (step 5 of 7).
+INFO (ICDC019): 23:31:49   Finding Composite schemes (step 6 of 7).
+INFO (ICDC019): 23:31:49     Finding Handshake schemes (step 1 of 5).
+INFO (ICDC019): 23:31:49     Finding Glitch Protector schemes (step 2 of 5).
+INFO (ICDC019): 23:31:49     Finding Composite Mux schemes (step 3 of 5).
+INFO (ICDC019): 23:31:49     Finding Sync Enabler schemes (step 4 of 5).
+INFO (ICDC019): 23:31:49     Finding Aggressive Control Sync schemes (step 5 of 5).
+INFO (ICDC019): 23:31:49   Finding NDFF with 'allow control neighbor' true and 'allow fanout' true (step 7 of 7).
+CDC Schemes Found: 0
+0
+[<embedded>] % 
+[<embedded>] % #to find CDC group
+[<embedded>] % check_cdc -group -find
+INFO (ICDC019): 23:31:49 Finding glitches (step 1 of 3).
+INFO (ICDC019): 23:31:49 Finding reconvergences (step 2 of 3).
+INFO (ICDC019): 23:31:49 Finding mux convergences (step 3 of 3).
+0
+[<embedded>] % 
+[<embedded>] % #to generate protocol checks
+[<embedded>] % check_cdc -protocol_check -generate
+[<embedded>] % 
+[<embedded>] % #to inject metastability
+[<embedded>] % check_cdc -metastability -inject
+[<embedded>] % 
+[<embedded>] % #to find reset signals
+[<embedded>] % check_cdc -reset -find
+INFO (ICDC019): 23:31:49 Verifying Reset Ordering (step 1 of 1).
+INFO (ICDC019): 23:31:49 Finding reset integration violations (step 1 of 1).
+INFO (ICDC019): 23:31:49 Creating auto waivers (step 1 of 1).
+CDC Reset Schemes Found: 0
+0
+[<embedded>] % 
+[<embedded>] % #to prove signal configuration
+[<embedded>] % check_cdc -signal_config -prove
+WARNING (WCDC025): You have not declared any CDC static values yet; nothing to prove.
+    Run "check_cdc -signal_config -add_static" to declare static values.
+[<embedded>] % 
+[<embedded>] % #to prove protocol check
+[<embedded>] % check_cdc -protocol_check -prove
+{unprocessed 0} {passed 0} {failed 0} {}
+[<embedded>] % 
+[<embedded>] % #to export filtered checks
+[<embedded>] % check_cdc -protocol_check -export -file export_file_cdc.txt -force
+WARNING (WG002): "check_cdc -protocol_check -export" is included as an initial release to gather feedback from early adopters and finalize implementation for an upcoming release.
+[<embedded>] % 
+[<embedded>] % #to export Metastability checks
+[<embedded>] % check_cdc -metastability -export -dir /opt/chandrahaas/TEST/03_CDC_RDC -force -time_window 1000
+WARNING (WCDC007): No candidates for metastability injection could be exported to simulation.
+    Files for metastability injection in simulation were not generated.
+WARNING (WG002): "check_cdc -metastability -export" is included as an initial release to gather feedback from early adopters and finalize implementation for an upcoming release.
+{} {}
+[<embedded>] % 
+[<embedded>] % #to generate report
+[<embedded>] % check_cdc -report -violation -order category -file rca_cdc_report.txt -force -detailed
+[<embedded>] % check_cdc -report -violation -order category -detailed
+========================
+  VIOLATIONS SUMMARY  
+========================
+
+---[ <Domain: All Domains> ]-----------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+ Num  | Category                          | Number of Messages | Info | Warnings | Errors | Waived 
+---------------------------------------------------------------------------------------------------
+[1]     CDC_CONFIGURATION                   0                    0      0          0        0      
+[2]     CDC_SYNCHRONIZATION                 0                    0      0          0        0      
+[3]     CDC_CONVERGENCE                     0                    0      0          0        0      
+[4]     CDC_FUNCTIONAL                      0                    0      0          0        0      
+[5]     CDC_METASTABILITY                   0                    0      0          0        0      
+[6]     RDC_SYNCHRONIZATION                 0                    0      0          0        0      
+[7]     ELABORATE                           0                    0      0          0        0      
+[8]     NAMING                              0                    0      0          0        0      
+[9]     FILEFORMAT                          0                    0      0          0        0      
+[10]    CODINGSTYLE                         0                    0      0          0        0      
+[11]    SIM_SYNTH                           0                    0      0          0        0      
+[12]    SYNTHESIS                           0                    0      0          0        0      
+[13]    STRUCTURAL                          0                    0      0          0        0      
+[14]    RACES                               0                    0      0          0        0      
+[15]    CONNECTIVITY                        0                    0      0          0        0      
+[16]    BLACKBOX                            0                    0      0          0        0      
+[17]    DFT_FUNCTIONAL                      0                    0      0          0        0      
+[18]    DFT_SHIFT_CAPTURE                   0                    0      0          0        0      
+[19]    INTEGRATION                         0                    0      0          0        0      
+[20]    AUTO_FORMAL_ARITHMETIC_OVERFLOW     0                    0      0          0        0      
+[21]    AUTO_FORMAL_BUS                     0                    0      0          0        0      
+[22]    AUTO_FORMAL_CASE                    0                    0      0          0        0      
+[23]    AUTO_FORMAL_COMBO_LOOP              0                    0      0          0        0      
+[24]    AUTO_FORMAL_DEAD_CODE               0                    0      0          0        0      
+[25]    AUTO_FORMAL_FSM                     0                    0      0          0        0      
+[26]    AUTO_FORMAL_OUT_OF_BOUND_INDEXING   0                    0      0          0        0      
+[27]    AUTO_FORMAL_SIGNALS                 0                    0      0          0        0      
+[28]    AUTO_FORMAL_X_ASSIGNMENT            0                    0      0          0        0      
+[29]    ANALYZE                             0                    0      0          0        0      
+[30]    BBOX                                0                    0      0          0        0      
+
+
+[<embedded>] % 
+[<embedded>] % #to add waiver
+[<embedded>] % check_cdc -waiver -add -filter [check_cdc -filter -add -regexp -check reconvergence_check] -comment {Empty and Full flags involve synchronized read/write pointers that normally converge into comparators for Empty and Full flag calculation}
+WARNING (WCDC079): Waiver "(check=reconvergence_check)" was not applied due to unmatched "check" criteria.
+2
+[<embedded>] % check_cdc -waiver -add -filter [check_cdc -filter -add -regexp -check convergence_check] -comment {o_rd_data is assigned asynchronously}
+WARNING (WCDC079): Waiver "(check=convergence_check)" was not applied due to unmatched "check" criteria.
+3
+[<embedded>] % check_cdc -waiver -add -filter [check_cdc -filter -add -regexp -check data_stable] -comment {output of sync_ptr_clx module have NDFF Scheme}
+WARNING (WCDC079): Waiver "(check=data_stable)" was not applied due to unmatched "check" criteria.
+4
+[<embedded>] % 
+INFO (IPL005): Received request to exit from the console.
+INFO: Waiting for proof threads to stop...
+INFO: Proof threads stopped.

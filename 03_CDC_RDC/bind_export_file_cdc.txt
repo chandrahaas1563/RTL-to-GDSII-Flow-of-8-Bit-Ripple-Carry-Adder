@@ -1,0 +1,4 @@
+bind rca rca_cdc_protocol_checks i_rca_cdc_protocol_checks(
+
+);
+

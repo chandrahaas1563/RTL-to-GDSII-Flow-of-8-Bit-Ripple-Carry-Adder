@@ -1,0 +1,55 @@
+2025-09-17 23:30:52.561770 (12919) main____ INFO    ----------------------------------------
+2025-09-17 23:30:52.561877 (12919) main____ INFO    JasperGold version info
+2025-09-17 23:30:52.561891 (12919) main____ INFO      tool      : JasperGold 2019.09
+2025-09-17 23:30:52.561902 (12919) main____ INFO      version   : 2019.09p002 64 bits
+2025-09-17 23:30:52.561909 (12919) main____ INFO      build date: 2019.11.26 18:17:27 PST
+2025-09-17 23:30:52.561914 (12919) main____ INFO    ----------------------------------------
+2025-09-17 23:30:52.561919 (12919) main____ INFO    Runtime info:
+2025-09-17 23:30:52.561926 (12919) main____ INFO      platform  : Linux 3.10.0-1160.119.1.el7.x86_64 x86_64
+2025-09-17 23:30:52.561935 (12919) main____ INFO      hostname  : nsdcs.iiti.ac.in
+2025-09-17 23:30:52.561941 (12919) main____ INFO      pid       : 12919
+2025-09-17 23:30:52.561946 (12919) main____ INFO      arguments : '-style' 'windows' '-cdc' 'script_cdc.tcl'
+2025-09-17 23:30:52.561951 (12919) main____ INFO    ----------------------------------------
+2025-09-17 23:30:52.561956 (12919) main____ INFO    System resource limits info:
+2025-09-17 23:30:52.561962 (12919) main____ INFO      virtual memory: unlimited
+2025-09-17 23:30:52.561968 (12919) main____ INFO      cpu time      : unlimited
+2025-09-17 23:30:52.561984 (12919) main____ INFO      stack size    : 8388608 B
+2025-09-17 23:30:52.561993 (12919) main____ INFO      core file size: 0 B
+2025-09-17 23:30:52.562005 (12919) main____ INFO      open files    : 1024
+2025-09-17 23:30:52.562012 (12919) main____ INFO      file size     : unlimited
+2025-09-17 23:30:52.562017 (12919) main____ INFO    ----------------------------------------
+2025-09-17 23:30:52.562021 (12919) main____ INFO    Memory statistics:
+2025-09-17 23:30:52.562027 (12919) main____ INFO      total physical memory  : 32685724 kB
+2025-09-17 23:30:52.562032 (12919) main____ INFO      free physical memory   : 9024532 kB
+2025-09-17 23:30:52.562036 (12919) main____ INFO      committed address space: 41470272 kB
+2025-09-17 23:30:52.562041 (12919) main____ INFO    ----------------------------------------
+2025-09-17 23:30:52.562074 (12919) main____ INFO    Important environment variables:
+2025-09-17 23:30:52.562088 (12919) main____ INFO      CDS_LIC_FILE   : '5280@14.139.1.126'
+2025-09-17 23:30:52.562096 (12919) main____ INFO      DISPLAY        : ':11.0'
+2025-09-17 23:30:52.562104 (12919) main____ INFO      EDITOR         : 'gedit'
+2025-09-17 23:30:52.562111 (12919) main____ INFO      LM_LICENSE_FILE: '1717@14.139.1.126'
+2025-09-17 23:30:52.562116 (12919) main____ INFO    ----------------------------------------
+2025-09-17 23:30:52.562605 (12919) lic_core INFO    Initializing license system ...
+2025-09-17 23:30:52.563124 (12919) lic_core INFO    ... license system initialized.
+2025-09-17 23:30:52.564542 (12919) lic__man INFO    Claim 'main' for <ui>.
+2025-09-17 23:30:52.564594 (12919) lic_core INFO    (1) checking out 'jasper_interactive' ...
+2025-09-17 23:31:03.089822 (12919) lic_core INFO    ... (1) checkout succeeded
+2025-09-17 23:31:03.089982 (12919) lic__man INFO    Claim 'cdc' for <ui>.
+2025-09-17 23:31:03.090032 (12919) lic_core INFO    (2) checking out 'jasper_cdc' ...
+2025-09-17 23:31:13.639845 (12919) lic_core INFO    ... (2) checkout failed (error: -5) ("FLEXnet ERROR(-5, 0, 0): No such feature exists.")
+2025-09-17 23:31:13.639930 (12919) lic_core INFO    (3) checking out 'jasper_dao' ...
+2025-09-17 23:31:24.178734 (12919) lic_core INFO    ... (3) checkout succeeded
+2025-09-17 23:31:24.815311 (12919) lic__man INFO    Claim 'cdc' for <ui>.
+2025-09-17 23:31:25.169299 (12919) lic__man INFO    Unclaim 'cdc' for <ui>.
+2025-09-17 23:31:25.169354 (12919) lic__man INFO    Claim 'cdc' for <ui>.
+2025-09-17 23:31:25.173882 (12919) session_ INFO    Starting analysis session with session id 'session_0' (launcher: <local>) ...
+2025-09-17 23:31:25.175554 (12919) session_ INFO    Analysis session with session id 'session_0' started (pid: 12973)
+2025-09-17 23:31:48.411534 (12919) session_ INFO    Analysis session 'session_0' connected to the console (host: 127.0.0.1:45024)
+2025-09-17 23:31:49.149440 (12919) lic__man INFO    Unclaim everything for 'session_0'.
+2025-09-17 23:31:49.282776 (12919) lic__man INFO    Unclaim everything for 'session_0'.
+2025-09-17 23:31:49.449857 (12919) lic__man INFO    Claim 'cdc' for 'session_0'.
+2025-09-17 23:31:49.576834 (12919) lic__man INFO    Claim 'cdc' for 'session_0/prove-0'.
+2025-09-17 23:31:49.621812 (12919) lic__man INFO    Unclaim everything for 'session_0/prove-0'.
+2025-09-17 23:34:19.405425 (12919) main____ INFO    About to exit: requested from GUI
+2025-09-17 23:34:19.821220 (12919) session_ INFO    Analysis session 'session_0' disconnected.
+2025-09-17 23:34:19.826306 (12919) main____ INFO    Exiting with status 0.

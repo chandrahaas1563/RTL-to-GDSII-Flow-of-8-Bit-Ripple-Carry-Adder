@@ -1,0 +1,287 @@
+xrun(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s012: Started on Sep 25, 2025 at 17:50:05 IST
+xrun
+	-f sdf_simulation_postroute.f
+		-gui
+		/opt/chandrahaas/TEST/13_PR_GLS/01_ZERO_DELAY_SIM/rca_postRoute_withoutPG.v
+		/opt/chandrahaas/TEST/13_PR_GLS/03_SDF_SIM/rca_tb_with_pad.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3c01.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3d01.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3o05.v
+		-relax
+		-sdf_verbose
+		-timescale 1ns/10ps
+		-sdfstats stats.txt
+		-mess
+		-access +rwc
+Recompiling... reason: file '/opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf' is newer than expected.
+	expected: Fri Sep 19 00:36:26 2025
+	actual:   Tue Sep 23 19:54:00 2025
+file: /opt/chandrahaas/TEST/13_PR_GLS/01_ZERO_DELAY_SIM/rca_postRoute_withoutPG.v
+	module worklib.full_adder_9:v
+		errors: 0, warnings: 0
+	module worklib.full_adder_8:v
+		errors: 0, warnings: 0
+	module worklib.rca:v
+		errors: 0, warnings: 0
+file: /opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v
+	module tsl18fs120_scl.bufbd3:v
+		errors: 0, warnings: 0
+	module tsl18fs120_scl.dl01d1:v
+		errors: 0, warnings: 0
+		Caching library 'pc3c01' ....... Done
+		Caching library 'pc3d01' ....... Done
+		Caching library 'pc3o05' ....... Done
+		Caching library 'tsl18fs120_scl' ....... Done
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		rca_tb_with_pad
+	Reading SDF file from location "/opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf"
+	Compiled SDF file "rca_postRoute_with_pad_delay.sdf.X" older than source SDF file "/opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf".
+	Recompiling.
+	Writing compiled SDF file to "rca_postRoute_with_pad_delay.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     rca_postRoute_with_pad_delay.sdf.X
+		Log file:              sdf.log
+		Backannotation scope:  rca_tb_with_pad.uut
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 309>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 310>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 311>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 312>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 314>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 315>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 316>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 317>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 319>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 320>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 321>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa0.g55__2398 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 322>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 333>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 334>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 335>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 336>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 338>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 339>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 340>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 341>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 343>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 344>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 345>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa1.g55__5107 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 346>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 357>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 358>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 359>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 360>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 362>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 363>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 364>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 365>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 367>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 368>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 369>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa2.g55__6260 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 370>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 381>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 382>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 383>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 384>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 386>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 387>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 388>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 389>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 391>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 392>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 393>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa3.g55__4319 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 394>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 405>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 406>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 407>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 408>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 410>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 411>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 412>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 413>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 415>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 416>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 417>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa4.g55__8428 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 418>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 429>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 430>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 431>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 432>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 434>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 435>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 436>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 437>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 439>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 440>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 441>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa5.g55__5526 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 442>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 473>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 474>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 475>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 476>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 478>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 479>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 480>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 481>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 483>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 484>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 485>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa6.g55__6783 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 486>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 517>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 518>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===0)&&(CI===0)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 519>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((B===1)&&(CI===1)) (IOPATH A S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 520>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 522>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 523>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(CI===0)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 524>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(CI===1)) (IOPATH B S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 525>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 527>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 528>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===0)&&(B===0)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 529>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (COND ((A===1)&&(B===1)) (IOPATH CI S)) of instance rca_tb_with_pad.uut.fa7.g55__3680 of module ad01d1 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 530>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (SETUPHOLD D (posedge CP) (0.228) (-0.011)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 836>.
+ $recovery (posedge CDN,posedge CP,tsu_cdn_h_cp,notifier);
+         |
+xmelab: *W,SDFNL1 (/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v,11855|9): Attempt to annotate a negative value to a 1 limit timing check in instance (rca_tb_with_pad.uut.Cout_reg), setting to 0 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 839>.
+ $recovery (posedge CDN,posedge CP,tsu_cdn_h_cp,notifier);
+         |
+xmelab: *W,SDFNL1 (/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v,11855|9): Attempt to annotate a negative value to a 1 limit timing check in instance (rca_tb_with_pad.uut.\Sum_reg[7] ), setting to 0 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 857>.
+xmelab: *W,SDFNG2: An SDF 2 limit timing check request (SETUPHOLD D (posedge CP) (0.22) (-0.006)) contains a negative limit and was matched to 2 single limit timing checks.  Negative limit will be set to 0 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 872>.
+ $recovery (posedge CDN,posedge CP,tsu_cdn_h_cp,notifier);
+         |
+xmelab: *W,SDFNL1 (/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v,11855|9): Attempt to annotate a negative value to a 1 limit timing check in instance (rca_tb_with_pad.uut.\Sum_reg[6] ), setting to 0 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 875>.
+ $recovery (posedge CDN,posedge CP,tsu_cdn_h_cp,notifier);
+         |
+xmelab: *W,SDFNL1 (/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v,11855|9): Attempt to annotate a negative value to a 1 limit timing check in instance (rca_tb_with_pad.uut.\Sum_reg[5] ), setting to 0 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 893>.
+ $recovery (posedge CDN,posedge CP,tsu_cdn_h_cp,notifier);
+         |
+xmelab: *W,SDFNL1 (/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v,11855|9): Attempt to annotate a negative value to a 1 limit timing check in instance (rca_tb_with_pad.uut.\Sum_reg[4] ), setting to 0 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 911>.
+ $recovery (posedge CDN,posedge CP,tsu_cdn_h_cp,notifier);
+         |
+xmelab: *W,SDFNL1 (/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v,11855|9): Attempt to annotate a negative value to a 1 limit timing check in instance (rca_tb_with_pad.uut.\Sum_reg[3] ), setting to 0 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 929>.
+ $recovery (posedge CDN,posedge CP,tsu_cdn_h_cp,notifier);
+         |
+xmelab: *W,SDFNL1 (/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v,11855|9): Attempt to annotate a negative value to a 1 limit timing check in instance (rca_tb_with_pad.uut.\Sum_reg[2] ), setting to 0 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 947>.
+ $recovery (posedge CDN,posedge CP,tsu_cdn_h_cp,notifier);
+         |
+xmelab: *W,SDFNL1 (/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v,11855|9): Attempt to annotate a negative value to a 1 limit timing check in instance (rca_tb_with_pad.uut.\Sum_reg[1] ), setting to 0 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 965>.
+ $recovery (posedge CDN,posedge CP,tsu_cdn_h_cp,notifier);
+         |
+xmelab: *W,SDFNL1 (/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v,11855|9): Attempt to annotate a negative value to a 1 limit timing check in instance (rca_tb_with_pad.uut.\Sum_reg[0] ), setting to 0 </opt/chandrahaas/TEST/11_ROUTING/Routing/rca_postRoute_with_pad_delay.sdf, line 983>.
+	Annotation completed with 0 Errors and 107 Warnings
+	SDF statistics: 
+		 No. of Pathdelays = 212     	 No. of Disabled Pathdelays = 0        Annotated = 43.40% (92/212) 
+		 No. of Tchecks    = 81      	 No. of Disabled Tchecks    = 0        Annotated = 88.89% (72/81) 
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+		 Path Delays	           212	             0	                92	                 43.40
+		      $setup	            18	             0	                18	                100.00
+		       $hold	            27	             0	                18	                 66.67
+		      $width	            27	             0	                27	                100.00
+		   $recovery	             9	             0	                 9	                100.00
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		tsl18fs120_scl.ad01d1:v <0x50181a0f>
+			streams:   0, words:     0
+		tsl18fs120_scl.ad01d1:v <0x1ae0ff8e>
+			streams:   0, words:     0
+	Building instance specific data structures.
+        0   (0x)    x         ?          :   0   :   0;  
+        |
+xmelab: *W,UDPRDT (/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v,21517|8): UDP table entry is redundant.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                77      19
+		UDPs:                   25       3
+		Primitives:             50       1
+		Timing outputs:         75       7
+		Registers:              14       7
+		Scalar wires:           91       -
+		Expanded wires:         16       2
+		Always blocks:           1       1
+		Initial blocks:          3       3
+		Pseudo assignments:      5       5
+		Timing checks:          81      22
+		Interconnect:          110      53
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.rca_tb_with_pad:v
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /opt/cadence/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm rca_tb_with_pad.A_pad rca_tb_with_pad.B_pad rca_tb_with_pad.Cin_pad rca_tb_with_pad.Cout_pad rca_tb_with_pad.Sum_pad rca_tb_with_pad.clk_pad rca_tb_with_pad.rst_pad
+Created probe 1
+xcelium> run
+Time	clk_pad	rst_pad	A_pad	B_pad	Cin_pad	|	Sum_pad	Cout_pad
+-------------------------------------------------------------------------------
+10000	0	1	01	01	0	|	00	0
+15000	1	1	01	01	0	|	00	0
+20000	0	1	55	aa	0	|	00	0
+22000	0	1	55	aa	0	|	02	0
+25000	1	1	55	aa	0	|	02	0
+30000	0	1	ff	01	0	|	02	0
+32000	0	1	ff	01	0	|	06	0
+32000	0	1	ff	01	0	|	0e	0
+32000	0	1	ff	01	0	|	0f	0
+32000	0	1	ff	01	0	|	1f	0
+32000	0	1	ff	01	0	|	3f	0
+32000	0	1	ff	01	0	|	7f	0
+32000	0	1	ff	01	0	|	ff	0
+35000	1	1	ff	01	0	|	ff	0
+40000	0	1	ff	ff	1	|	ff	0
+41000	0	1	ff	ff	1	|	fb	0
+41000	0	1	ff	ff	1	|	f9	0
+41000	0	1	ff	ff	1	|	f1	0
+41000	0	1	ff	ff	1	|	f0	0
+41000	0	1	ff	ff	1	|	e0	0
+41000	0	1	ff	ff	1	|	c0	0
+41000	0	1	ff	ff	1	|	80	0
+41000	0	1	ff	ff	1	|	00	0
+42000	0	1	ff	ff	1	|	00	1
+45000	1	1	ff	ff	1	|	00	1
+50000	0	1	3c	c3	0	|	00	1
+52000	0	1	3c	c3	0	|	04	1
+52000	0	1	3c	c3	0	|	0e	1
+52000	0	1	3c	c3	0	|	0f	1
+52000	0	1	3c	c3	0	|	1f	1
+52000	0	1	3c	c3	0	|	3f	1
+52000	0	1	3c	c3	0	|	7f	1
+52000	0	1	3c	c3	0	|	ff	1
+55000	1	1	3c	c3	0	|	ff	1
+60000	0	0	3c	c3	0	|	ff	1
+61000	0	0	3c	c3	0	|	ff	0
+65000	1	0	3c	c3	0	|	ff	0
+67000	1	0	3c	c3	0	|	fd	0
+67000	1	0	3c	c3	0	|	fc	0
+67000	1	0	3c	c3	0	|	f8	0
+67000	1	0	3c	c3	0	|	f0	0
+67000	1	0	3c	c3	0	|	e0	0
+67000	1	0	3c	c3	0	|	c0	0
+68000	1	0	3c	c3	0	|	80	0
+68000	1	0	3c	c3	0	|	00	0
+70000	0	1	3c	c3	0	|	00	0
+75000	1	1	3c	c3	0	|	00	0
+80000	0	1	0f	f0	1	|	00	0
+82000	0	1	0f	f0	1	|	04	0
+82000	0	1	0f	f0	1	|	0e	0
+82000	0	1	0f	f0	1	|	0f	0
+82000	0	1	0f	f0	1	|	1f	0
+82000	0	1	0f	f0	1	|	3f	0
+82000	0	1	0f	f0	1	|	7f	0
+82000	0	1	0f	f0	1	|	ff	0
+85000	1	1	0f	f0	1	|	ff	0
+Simulation complete via $finish(1) at time 90 NS + 0
+./rca_tb_with_pad.v:55         $finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	20.09-s012: Exiting on Sep 25, 2025 at 17:53:25 IST  (total: 00:03:20)

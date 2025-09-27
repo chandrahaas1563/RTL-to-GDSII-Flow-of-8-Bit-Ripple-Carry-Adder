@@ -1,0 +1,59 @@
+# CALIBRE-LVS DISCREPANCY VIEWER TCL FILE 
+# FILE: svdb/rca.dv
+dv_start matched                                  
+dv_global
+dv_discrep 1 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "dl02d1" at line 7 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 3391 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"}
+dv_discrep_line {}
+dv_discrep 2 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "buffd1" at line 10 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 1881 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"}
+dv_discrep_line {}
+dv_discrep 3 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "bufbd3" at line 13 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 1828 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"}
+dv_discrep_line {}
+dv_discrep 4 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "dl01d1" at line 16 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 3380 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"}
+dv_discrep_line {}
+dv_discrep 5 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "ad01d1" at line 19 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 40 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"}
+dv_discrep_line {}
+dv_discrep 6 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "pc3c01" at line 22 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 2636 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"}
+dv_discrep_line {}
+dv_discrep 7 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "pc3d01" at line 25 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 2892 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"}
+dv_discrep_line {}
+dv_discrep 8 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "pc3o05" at line 28 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 4383 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"}
+dv_discrep_line {}
+dv_discrep 9 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "dfcrq1" at line 31 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 2941 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/cdl/scl18fs120_supply_pins.cdl"}
+dv_discrep_line {}
+dv_discrep 10 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "pvdi" at line 34 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 9530 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"}
+dv_discrep_line {}
+dv_discrep 11 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "pv0i" at line 37 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 9398 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"}
+dv_discrep_line {}
+dv_discrep 12 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "pvda" at line 40 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 9438 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"}
+dv_discrep_line {}
+dv_discrep 13 {Warning: Duplicate subckt}
+dv_discrep_line {Duplicate subckt definition "pv0a" at line 43 in file "/opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp"}
+dv_discrep_line {         previously defined at line 9272 in file "/opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/cdl/tsl18cio150.cdl"}
+dv_discrep_line {}
+dv_cell {rca} {rca} matched
+dv_obj_count -transformed_nets {534 534} -transformed_inst {837 837} -transformed_port {0 0}
+dv_end

@@ -1,0 +1,15 @@
+# Automagically generated file: Please do not edit!
+lvs_LvsOutFile RUNDIR /opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/16_PHYSICAL_VERIFICATION/LVS
+lvs_LvsfVersion 4
+lvs_LvsInputSummary {0 13 0}
+lvs_LvsComparisonSummary {3 1 0 0}
+lvs_SourceCase YES
+lvs_LayoutCase YES
+lvs_PowerName VDD_CORE
+lvs_PowerName VDDO_CORE
+lvs_GroundName VSS_CORE
+lvs_GroundName VSSO_CORE
+lvs_LvsOutFile LVS_REPORT rca.lvs.report
+lvs_LvsOutFile SOURCE_NETLIST /opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/rca_signoff_withPG.v.v2lvs.sp
+lvs_LvsOutFile RULES_FILE _LVS.header_
+lvs_LvsRunTimes 1758916272 1758916272

@@ -1,0 +1,9 @@
+# Automagically generated file: Please do not edit!
+lvs_ExtfVersion 3
+lvs_ExtRunTimes 1758916265 1758916271
+lvs_ExtOutFile RUNDIR /opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/16_PHYSICAL_VERIFICATION/LVS
+lvs_ExtOutFile RULES_FILE _LVS.header_
+lvs_ExtInfoExtSummary {0 0 0 0 0 0 0 0 0 0 0}
+lvs_ExtInfoDfmSummary {0}
+lvs_ExtOutFile LAYOUT_NETLIST rca.sp
+lvs_ExtOutFile EXTRACTION_REPORT rca.lvs.report.ext

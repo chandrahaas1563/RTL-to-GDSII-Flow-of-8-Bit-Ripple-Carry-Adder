@@ -1,0 +1,3 @@
+SOFTINCLUDE /opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/cds.lib
+DEFINE rca_with_dummy /opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/17_SEALRING_DUMMYFILL/DUMMY_FILL/rca_with_dummy
+DEFINE rca_with_dummy /opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/17_SEALRING_DUMMYFILL/DUMMY_FILL/rca_with_dummy

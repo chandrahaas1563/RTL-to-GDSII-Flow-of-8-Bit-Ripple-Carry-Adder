@@ -1,0 +1,97 @@
+
+
+==================================================================================
+=== CALIBRE::DRC-H SUMMARY REPORT
+===
+Execution Date/Time:       Sat Sep 27 15:56:09 2025
+Calibre Version:           v2022.4_37.20    Fri Dec 2 17:41:13 PST 2022
+Rule File Pathname:        _DRC.rules_
+Rule File Title:           SCL Antenna Check ver.00_00_01
+Layout System:             GDS
+Layout Path(s):            rca_seal_si_dummy_final.gds
+Layout Primary Cell:       rca_seal_si_dummy_final
+Current Directory:         /opt/chandrahaas/pdk_test_virtuoso_work/For_4ML/work_libs/Chandrahaas/cds/17_SEALRING_DUMMYFILL/DUMMY_FILL/RCA_WITH_DUMMY
+User Name:                 Chandrahaas
+Maximum Results/RuleCheck: 1000
+Maximum Result Vertices:   4096
+DRC Results Database:      rca_seal_si_dummy_final_antenna.drc.results (ASCII)
+Layout Depth:              ALL
+Text Depth:                PRIMARY
+Summary Report File:       rca_seal_si_dummy_final.drc.summary (REPLACE)
+Geometry Flagging:         ACUTE = YES  SKEW = YES  ANGLED = NO  OFFGRID = YES
+                           NONSIMPLE POLYGON = NO  NONSIMPLE PATH = NO
+Excluded Cells:           
+CheckText Mapping:         COMMENT TEXT + RULE FILE INFORMATION
+Layers:                    MEMORY-BASED
+Keep Empty Checks:         NO
+----------------------------------------------------------------------------------
+--- RUNTIME WARNINGS
+---
+ACUTE angle on layer M2 at location (64.11,0.99) in cell subil_pngatebuff.
+ACUTE angle on layer M2 at location (64.11,0.99) in cell subil_pngatebuff_ESD122.
+ACUTE angle on layer M2 at location (64.11,0.99) in cell subil_pngatebuff_ESD1.
+ACUTE angle on layer AA at location (28.73,325.56) in cell subil_midconer2.
+ACUTE angle on layer AA at location (34.43,317.94) in cell subil_midconer2.
+ACUTE angle on layer AA at location (36.86,315.64) in cell subil_midconer2.
+ACUTE angle on layer M3 at location (35.88,332.87) in cell subil_midconer2.
+ACUTE angle on layer MT at location (10.58,346.34) in cell subil_midconer2.
+ACUTE angle on layer MT at location (26.42,324.48) in cell subil_midconer2.
+ACUTE angle on layer M1 at location (9.29,8.6) in cell char_l0.
+SKEW edge on layer M1 from location (4.37,4.1) to location (8.855,7.37) in cell char_l0.
+SKEW edge on layer M1 from location (9.29,8.6) to location (4.81,5.34) in cell char_l0.
+ACUTE angle on layer M2 at location (9.29,8.6) in cell char_l0.
+SKEW edge on layer M2 from location (4.37,4.1) to location (8.855,7.37) in cell char_l0.
+SKEW edge on layer M2 from location (9.29,8.6) to location (4.81,5.34) in cell char_l0.
+ACUTE angle on layer M3 at location (9.29,8.6) in cell char_l0.
+SKEW edge on layer M3 from location (4.37,4.1) to location (8.855,7.37) in cell char_l0.
+SKEW edge on layer M3 from location (9.29,8.6) to location (4.81,5.34) in cell char_l0.
+ACUTE angle on layer MT at location (9.29,8.6) in cell char_l0.
+SKEW edge on layer MT from location (4.37,4.1) to location (8.855,7.37) in cell char_l0.
+SKEW edge on layer MT from location (9.29,8.6) to location (4.81,5.34) in cell char_l0.
+----------------------------------------------------------------------------------
+--- ORIGINAL LAYER STATISTICS
+---
+LAYER SPC_stack ... TOTAL Original Geometry Count = 0     (0)
+LAYER CE .......... TOTAL Original Geometry Count = 0     (0)
+LAYER V3i ......... TOTAL Original Geometry Count = 14931 (402002)
+LAYER M4mim ....... TOTAL Original Geometry Count = 0     (0)
+LAYER VTi ......... TOTAL Original Geometry Count = 36122 (488033)
+LAYER AA .......... TOTAL Original Geometry Count = 223   (108631)
+LAYER GC .......... TOTAL Original Geometry Count = 108   (52441)
+LAYER CS .......... TOTAL Original Geometry Count = 20322 (974998)
+LAYER HV .......... TOTAL Original Geometry Count = 59    (2070)
+LAYER M1 .......... TOTAL Original Geometry Count = 1254  (165647)
+LAYER V2 .......... TOTAL Original Geometry Count = 9948  (453948)
+LAYER M2 .......... TOTAL Original Geometry Count = 585   (8822)
+LAYER M3 .......... TOTAL Original Geometry Count = 327   (4869)
+LAYER MT .......... TOTAL Original Geometry Count = 144   (3288)
+----------------------------------------------------------------------------------
+--- RULECHECK RESULTS STATISTICS
+---
+RULECHECK AN.GC.1 ....... TOTAL Result Count = 0 (0)
+RULECHECK AN.CS.1 ....... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.1.M1 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.2.M1 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.1.V2 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.2.V2 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.1.M2 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.2.M2 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.1.V3 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.2.V3 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.1.M3 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.2.M3 ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.1.VT ... TOTAL Result Count = 0 (0)
+RULECHECK AN.VIA.2.VT ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.1.MT ... TOTAL Result Count = 0 (0)
+RULECHECK AN.MTL.2.MT ... TOTAL Result Count = 0 (0)
+----------------------------------------------------------------------------------
+--- RULECHECK RESULTS STATISTICS (BY CELL)
+---
+----------------------------------------------------------------------------------
+--- SUMMARY
+---
+TOTAL CPU Time:                  2
+TOTAL REAL Time:                 106
+TOTAL Original Layer Geometries: 84023 (2664749)
+TOTAL DRC RuleChecks Executed:   16
+TOTAL DRC Results Generated:     0 (0)

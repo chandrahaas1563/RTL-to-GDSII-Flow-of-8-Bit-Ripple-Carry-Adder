@@ -1,0 +1,517 @@
+[09/20 05:14:52      0s] 
+[09/20 05:14:52      0s] Cadence Innovus(TM) Implementation System.
+[09/20 05:14:52      0s] Copyright 2020 Cadence Design Systems, Inc. All rights reserved worldwide.
+[09/20 05:14:52      0s] 
+[09/20 05:14:52      0s] Version:	v20.14-s095_1, built Mon Apr 19 14:41:42 PDT 2021
+[09/20 05:14:52      0s] Options:	
+[09/20 05:14:52      0s] Date:		Sat Sep 20 05:14:52 2025
+[09/20 05:14:52      0s] Host:		nsdcs.iiti.ac.in (x86_64 w/Linux 3.10.0-1160.119.1.el7.x86_64) (4cores*4cpus*Intel(R) Xeon(R) CPU E5-1607 v3 @ 3.10GHz 10240KB)
+[09/20 05:14:52      0s] OS:		CentOS Linux release 7.9.2009 (Core)
+[09/20 05:14:52      0s] 
+[09/20 05:14:52      0s] License:
+[09/20 05:14:52      0s] 		invs	Innovus Implementation System	20.1	checkout succeeded
+[09/20 05:14:52      0s] 		8 CPU jobs allowed with the current license(s). Use setMultiCpuUsage to set your required CPU count.
+[09/20 05:15:06     14s] @(#)CDS: Innovus v20.14-s095_1 (64bit) 04/19/2021 14:41 (Linux 2.6.32-431.11.2.el6.x86_64)
+[09/20 05:15:06     14s] @(#)CDS: NanoRoute 20.14-s095_1 NR210411-1939/20_14-UB (database version 18.20.547) {superthreading v2.13}
+[09/20 05:15:06     14s] @(#)CDS: AAE 20.14-s018 (64bit) 04/19/2021 (Linux 2.6.32-431.11.2.el6.x86_64)
+[09/20 05:15:06     14s] @(#)CDS: CTE 20.14-s027_1 () Apr 13 2021 21:29:07 ( )
+[09/20 05:15:06     14s] @(#)CDS: SYNTECH 20.14-s017_1 () Mar 25 2021 13:07:27 ( )
+[09/20 05:15:06     14s] @(#)CDS: CPE v20.14-s080
+[09/20 05:15:06     14s] @(#)CDS: IQuantus/TQuantus 20.1.1-s460 (64bit) Fri Mar 5 18:46:16 PST 2021 (Linux 2.6.32-431.11.2.el6.x86_64)
+[09/20 05:15:06     14s] @(#)CDS: OA 22.60-p052 Thu Feb 25 10:35:13 2021
+[09/20 05:15:06     14s] @(#)CDS: SGN 20.10-d001 (01-Jun-2020) (64 bit executable, Qt5.9.0)
+[09/20 05:15:06     14s] @(#)CDS: RCDB 11.15.0
+[09/20 05:15:06     14s] @(#)CDS: STYLUS 20.10-p026_1 (03/12/2021 08:04 PST)
+[09/20 05:15:06     14s] Create and set the environment variable TMPDIR to /tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW.
+
+[09/20 05:15:06     14s] Change the soft stacksize limit to 0.2%RAM (63 mbytes). Set global soft_stack_size_limit to change the value.
+[09/20 05:15:08     15s] 
+[09/20 05:15:08     15s] **INFO:  MMMC transition support version v31-84 
+[09/20 05:15:08     15s] 
+[09/20 05:15:08     15s] <CMD> set_global _enable_mmmc_by_default_flow      $CTE::mmmc_default
+[09/20 05:15:08     15s] <CMD> suppressMessage ENCEXT-2799
+[09/20 05:15:08     15s] <CMD> win
+[09/20 05:15:28     19s] <CMD> encMessage warning 0
+[09/20 05:15:28     19s] Suppress "**WARN ..." messages.
+[09/20 05:15:28     19s] <CMD> encMessage debug 0
+[09/20 05:15:28     19s] <CMD> encMessage info 0
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'apc3d01' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b01u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b02u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03ed' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b03u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b04u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05d' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b05u' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b21eu' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3b25eu' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (IMPLF-200):	Pin 'PAD' in macro 'pc3d00' has no ANTENNAGATEAREA value defined. The library data is incomplete and some process antenna rules will not be checked correctly.
+[09/20 05:15:28     20s] **WARN: (EMS-27):	Message (IMPLF-200) has exceeded the current message display limit of 20.
+[09/20 05:15:28     20s] To increase the message display limit, refer to the product command reference manual.
+[09/20 05:15:28     20s] Loading view definition file from /opt/chandrahaas/TEST/11_ROUTING/Routing/rca_detailedRoute.enc.dat/viewDefinition.tcl
+[09/20 05:15:30     21s] *** End library_loading (cpu=0.03min, real=0.03min, mem=17.3M, fe_cpu=0.36min, fe_real=0.63min, fe_mem=831.0M) ***
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'aoim22d1' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'aoim22d1' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'or04d2' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'or04d2' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'an02d1' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'an02d1' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'nd02da' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'nd02da' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'dl03d2' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'dl03d2' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'invtd7' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'invtd7' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'slnht2' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'slnht2' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'aoim22d2' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'aoim22d2' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'mffnrb2' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'mffnrb2' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VDD' of cell 'nr03d7' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (IMPVL-159):	Pin 'VSS' of cell 'nr03d7' is defined in LEF but not in the timing library.
+[09/20 05:15:30     21s] **WARN: (EMS-27):	Message (IMPVL-159) has exceeded the current message display limit of 20.
+[09/20 05:15:30     21s] To increase the message display limit, refer to the product command reference manual.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3t03u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3t03d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3t03' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3t02u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3t02d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3t02' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3t01u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3t01d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3t01' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3o03' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3o02' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pt3o01' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pc3t05u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pc3t05d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pc3t05' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pc3t04u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pc3t04d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pc3t04' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pc3t03u' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (IMPTS-282):	Cell 'pc3t03d' is not a level shifter cell but has 'input_signal_level' and 'output_signal_level' specified on pins, or it has different related_power_pin specified on input and output pins. To mark this cell as level shifter, use 'is_level_shifter' attribute.
+[09/20 05:15:30     21s] **WARN: (EMS-27):	Message (IMPTS-282) has exceeded the current message display limit of 20.
+[09/20 05:15:30     21s] To increase the message display limit, refer to the product command reference manual.
+[09/20 05:15:30     22s] *** Netlist is unique.
+[09/20 05:15:30     22s] **WARN: (IMPFP-3961):	The techSite 'CO_MSTR_c' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[09/20 05:15:30     22s] **WARN: (IMPFP-3961):	The techSite 'IOSite_c' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[09/20 05:15:30     22s] Loading preference file /opt/chandrahaas/TEST/11_ROUTING/Routing/rca_detailedRoute.enc.dat/gui.pref.tcl ...
+[09/20 05:15:30     22s] **WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMaxRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -topRoutingLayer' instead.
+[09/20 05:15:30     22s] **WARN: (IMPPSP-1003):	Found use of 'setRouteMode -earlyGlobalMinRouteLayer'. This will continue to work in this release; however, it is recommended to use 'setDesignMode -bottomRoutingLayer' instead.
+[09/20 05:15:30     22s] 
+[09/20 05:15:30     22s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[09/20 05:15:30     22s] 
+[09/20 05:15:30     22s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[09/20 05:15:31     22s] 
+[09/20 05:15:31     22s] TimeStamp Deleting Cell Server Begin ...
+[09/20 05:15:31     22s] 
+[09/20 05:15:31     22s] TimeStamp Deleting Cell Server End ...
+[09/20 05:15:31     22s] 
+[09/20 05:15:31     22s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign Begin ...
+[09/20 05:15:31     22s] 
+[09/20 05:15:31     22s] TimeStamp Creating Cell Server ...(0, 0, 0, 0) in restoreDesign End ...
+[09/20 05:15:31     22s] **WARN: (IMPFP-3961):	The techSite 'CO_MSTR_c' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[09/20 05:15:31     22s] **WARN: (IMPFP-3961):	The techSite 'IOSite_c' has no related standard cells in LEF/OA library. Cannot make calculations for this site type unless standard cell models of this type exist in the LEF/OA library. If the SITE is not used by the library you can ignore this warning or remove the SITE definition from the LEF/OA to avoid this message.
+[09/20 05:15:36     22s] Loading place ...
+[09/20 05:15:37     23s] **WARN: (IMPEXT-2662):	Cap table /opt/chandrahaas/TEST/11_ROUTING/Routing/rca_detailedRoute.enc.dat/libs/mmmc/SCL_NEW_26092019_basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
+[09/20 05:15:37     23s] **WARN: (IMPEXT-2662):	Cap table /opt/chandrahaas/TEST/11_ROUTING/Routing/rca_detailedRoute.enc.dat/libs/mmmc/SCL_NEW_26092019_basic.CapTbl does not have the EXTENDED section. It will use only BASIC cap table section for RC extraction.
+[09/20 05:15:38     23s] **WARN: (IMPESI-3505):	setDelayCalMode -eng_copyNetPropToNewNet true (default=false) will be obsoleted along with its sgs2set equivalent.  This parameter will continue to be supported in the current release, but will be removed in the next major release of the software.
+[09/20 05:15:38     23s] 
+[09/20 05:15:38     23s] TimeStamp Deleting Cell Server Begin ...
+[09/20 05:15:38     23s] 
+[09/20 05:15:38     23s] TimeStamp Deleting Cell Server End ...
+[09/20 05:15:38     23s] 
+[09/20 05:15:38     23s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign Begin ...
+[09/20 05:15:38     23s] 
+[09/20 05:15:38     23s] TimeStamp Creating Cell Server ...(0, 1, 1, 1) in restoreDesign End ...
+[09/20 05:15:38     23s] 
+[09/20 05:15:38     23s] TimeStamp Deleting Cell Server Begin ...
+[09/20 05:15:38     23s] 
+[09/20 05:15:38     23s] TimeStamp Deleting Cell Server End ...
+[09/20 05:15:38     23s] **WARN: (IMPCTE-107):	The following globals have been obsoleted since version 20.14-s095_1. They will be removed in the next release. 
+[09/20 05:15:38     23s] timing_enable_default_delay_arc
+[09/20 05:16:13     30s] <CMD> redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+[09/20 05:16:13     30s] <CMD> timeDesign -postRoute -pathReports -drvReports -slackReports -numPaths 500 -prefix rca_postRoute -outDir timingReports
+[09/20 05:16:13     30s] *** timeDesign #1 [begin] : totSession cpu/real = 0:00:30.2/0:01:19.6 (0.4), mem = 1204.8M
+[09/20 05:16:13     30s]  Reset EOS DB
+[09/20 05:16:13     30s] Ignoring AAE DB Resetting ...
+[09/20 05:16:13     30s] Extraction called for design 'rca' of instances=306 and nets=89 using extraction engine 'postRoute' at effort level 'low' .
+[09/20 05:16:13     30s] **WARN: (IMPEXT-3530):	The process node is not set. Use the command setDesignMode -process <process node> prior to extraction for maximum accuracy and optimal automatic threshold setting.
+[09/20 05:16:13     30s] Type 'man IMPEXT-3530' for more detail.
+[09/20 05:16:13     30s] PostRoute (effortLevel low) RC Extraction called for design rca.
+[09/20 05:16:13     30s] RC Extraction called in multi-corner(2) mode.
+[09/20 05:16:13     30s] **WARN: (IMPEXT-6166):	Capacitance table file(s) without the EXTENDED section is being used for RC extraction. This is not recommended because it results in lower accuracy for clock nets in preRoute extraction and for all nets in postRoute extraction using -effortLevel low. Regenerate capacitance table file(s) using the generateCapTbl command.
+[09/20 05:16:13     30s] Type 'man IMPEXT-6166' for more detail.
+[09/20 05:16:13     30s] Process corner(s) are loaded.
+[09/20 05:16:13     30s]  Corner: rc_worst
+[09/20 05:16:13     30s]  Corner: rc_best
+[09/20 05:16:13     30s] extractDetailRC Option : -outfile /tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d  -basic
+[09/20 05:16:13     30s] RC Mode: PostRoute -effortLevel low [Basic CapTable, RC Table Resistances]
+[09/20 05:16:13     30s]       RC Corner Indexes            0       1   
+[09/20 05:16:13     30s] Capacitance Scaling Factor   : 1.00000 1.00000 
+[09/20 05:16:13     30s] Coupling Cap. Scaling Factor : 1.00000 1.00000 
+[09/20 05:16:13     30s] Resistance Scaling Factor    : 1.00000 1.00000 
+[09/20 05:16:13     30s] Clock Cap. Scaling Factor    : 1.00000 1.00000 
+[09/20 05:16:13     30s] Clock Res. Scaling Factor    : 1.00000 1.00000 
+[09/20 05:16:13     30s] Shrink Factor                : 1.00000
+[09/20 05:16:13     30s] LayerId::1 widthSet size::4
+[09/20 05:16:13     30s] LayerId::2 widthSet size::4
+[09/20 05:16:13     30s] LayerId::3 widthSet size::4
+[09/20 05:16:13     30s] LayerId::4 widthSet size::3
+[09/20 05:16:13     30s] eee: pegSigSF::1.070000
+[09/20 05:16:13     30s] Initializing multi-corner resistance tables ...
+[09/20 05:16:13     30s] eee: l::1 avDens::0.101627 usedTrk::5706.023759 availTrk::56146.977133 sigTrk::5706.023759
+[09/20 05:16:13     30s] eee: l::2 avDens::0.014367 usedTrk::204.703214 availTrk::14248.333532 sigTrk::204.703214
+[09/20 05:16:13     30s] eee: l::3 avDens::0.011869 usedTrk::317.213928 availTrk::26726.011002 sigTrk::317.213928
+[09/20 05:16:13     30s] eee: l::4 avDens::0.029805 usedTrk::816.880000 availTrk::27407.565144 sigTrk::816.880000
+[09/20 05:16:13     30s] Preroute length aware model : n: 40 ; LLS: 2-2 ; HLS: 4-4 ; rDens: 0.000000 ; uaWl: 1.000000 ; uaWlH: 0.383189 ; aWlH: 0.000000 ; Pmax: 0.865300 ; wcR: 0.600000 ; newSi: 0.079200 ; pMod: 80 ; 
+[09/20 05:16:13     30s] Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 1226.9M)
+[09/20 05:16:13     30s] Creating parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d' for storing RC.
+[09/20 05:16:13     30s] Extracted 10.3376% (CPU Time= 0:00:00.0  MEM= 1290.9M)
+[09/20 05:16:13     30s] Extracted 20.2532% (CPU Time= 0:00:00.0  MEM= 1290.9M)
+[09/20 05:16:13     30s] Extracted 30.3797% (CPU Time= 0:00:00.0  MEM= 1290.9M)
+[09/20 05:16:13     30s] Extracted 40.2954% (CPU Time= 0:00:00.0  MEM= 1290.9M)
+[09/20 05:16:13     30s] Extracted 50.4219% (CPU Time= 0:00:00.0  MEM= 1290.9M)
+[09/20 05:16:13     30s] Extracted 60.3376% (CPU Time= 0:00:00.0  MEM= 1290.9M)
+[09/20 05:16:13     30s] Extracted 70.2532% (CPU Time= 0:00:00.0  MEM= 1290.9M)
+[09/20 05:16:13     30s] Extracted 80.3797% (CPU Time= 0:00:00.0  MEM= 1290.9M)
+[09/20 05:16:13     30s] Extracted 90.2954% (CPU Time= 0:00:00.0  MEM= 1290.9M)
+[09/20 05:16:13     30s] Extracted 100% (CPU Time= 0:00:00.0  MEM= 1290.9M)
+[09/20 05:16:13     30s] Number of Extracted Resistors     : 863
+[09/20 05:16:13     30s] Number of Extracted Ground Cap.   : 878
+[09/20 05:16:13     30s] Number of Extracted Coupling Cap. : 396
+[09/20 05:16:13     30s] Opening parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d' for reading (mem: 1274.867M)
+[09/20 05:16:13     30s] Filtering XCap in 'relativeOnly' mode using values relative_c_threshold=0.03 and total_c_threshold=5fF.
+[09/20 05:16:13     30s]  Corner: rc_worst
+[09/20 05:16:13     30s]  Corner: rc_best
+[09/20 05:16:13     30s] Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 1274.9M)
+[09/20 05:16:13     30s] Creating parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb_Filter.rcdb.d' for storing RC.
+[09/20 05:16:13     30s] Closing parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d': 85 access done (mem: 1278.867M)
+[09/20 05:16:13     30s] Lumped Parasitic Loading Started (total cpu=0:00:00.0, real=0:00:00.0, current mem=1278.867M)
+[09/20 05:16:13     30s] Opening parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d' for reading (mem: 1278.867M)
+[09/20 05:16:13     30s] processing rcdb (/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d) for hinst (top) of cell (rca);
+[09/20 05:16:14     30s] Closing parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d': 0 access done (mem: 1278.867M)
+[09/20 05:16:14     30s] Lumped Parasitic Loading Completed (total cpu=0:00:00.4, real=0:00:01.0, current mem=1278.867M)
+[09/20 05:16:14     30s] PostRoute (effortLevel low) RC Extraction DONE (CPU Time: 0:00:00.4  Real Time: 0:00:01.0  MEM: 1278.867M)
+[09/20 05:16:14     30s] Starting delay calculation for Setup views
+[09/20 05:16:14     30s] Starting SI iteration 1 using Infinite Timing Windows
+[09/20 05:16:14     30s] #################################################################################
+[09/20 05:16:14     30s] # Design Stage: PostRoute
+[09/20 05:16:14     30s] # Design Name: rca
+[09/20 05:16:14     30s] # Design Mode: 90nm
+[09/20 05:16:14     30s] # Analysis Mode: MMMC OCV 
+[09/20 05:16:14     30s] # Parasitics Mode: SPEF/RCDB 
+[09/20 05:16:14     30s] # Signoff Settings: SI On 
+[09/20 05:16:14     30s] #################################################################################
+[09/20 05:16:14     30s] AAE_INFO: 1 threads acquired from CTE.
+[09/20 05:16:14     30s] Setting infinite Tws ...
+[09/20 05:16:14     30s] First Iteration Infinite Tw... 
+[09/20 05:16:14     30s] Calculate early delays in OCV mode...
+[09/20 05:16:14     30s] Calculate late delays in OCV mode...
+[09/20 05:16:14     30s] Topological Sorting (REAL = 0:00:00.0, MEM = 1278.9M, InitMEM = 1278.9M)
+[09/20 05:16:14     30s] Start delay calculation (fullDC) (1 T). (MEM=1278.87)
+[09/20 05:16:14     30s] LayerId::1 widthSet size::4
+[09/20 05:16:14     30s] LayerId::2 widthSet size::4
+[09/20 05:16:14     30s] LayerId::3 widthSet size::4
+[09/20 05:16:14     30s] LayerId::4 widthSet size::3
+[09/20 05:16:14     30s] eee: pegSigSF::1.070000
+[09/20 05:16:14     30s] Initializing multi-corner resistance tables ...
+[09/20 05:16:14     30s] eee: l::1 avDens::0.101627 usedTrk::5706.023759 availTrk::56146.977133 sigTrk::5706.023759
+[09/20 05:16:14     30s] eee: l::2 avDens::0.014367 usedTrk::204.703214 availTrk::14248.333532 sigTrk::204.703214
+[09/20 05:16:14     30s] eee: l::3 avDens::0.011869 usedTrk::317.213928 availTrk::26726.011002 sigTrk::317.213928
+[09/20 05:16:14     30s] eee: l::4 avDens::0.029805 usedTrk::816.880000 availTrk::27407.565144 sigTrk::816.880000
+[09/20 05:16:14     30s] Preroute length aware model : n: 40 ; LLS: 2-2 ; HLS: 4-4 ; rDens: 0.000000 ; uaWl: 1.000000 ; uaWlH: 0.383189 ; aWlH: 0.000000 ; Pmax: 0.865300 ; wcR: 0.600000 ; newSi: 0.079200 ; pMod: 80 ; 
+[09/20 05:16:14     30s] Start AAE Lib Loading. (MEM=1290.48)
+[09/20 05:16:14     30s] End AAE Lib Loading. (MEM=1300.02 CPU=0:00:00.0 Real=0:00:00.0)
+[09/20 05:16:14     30s] End AAE Lib Interpolated Model. (MEM=1300.02 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[09/20 05:16:14     30s] Opening parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d' for reading (mem: 1309.555M)
+[09/20 05:16:14     30s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 1309.6M)
+[09/20 05:16:14     30s] Total number of fetched objects 85
+[09/20 05:16:14     30s] AAE_INFO-618: Total number of nets in the design is 89,  93.3 percent of the nets selected for SI analysis
+[09/20 05:16:14     30s] Total number of fetched objects 85
+[09/20 05:16:14     30s] AAE_INFO-618: Total number of nets in the design is 89,  93.3 percent of the nets selected for SI analysis
+[09/20 05:16:14     30s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[09/20 05:16:14     30s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[09/20 05:16:14     30s] End delay calculation. (MEM=1288.08 CPU=0:00:00.0 REAL=0:00:00.0)
+[09/20 05:16:14     30s] End delay calculation (fullDC). (MEM=1261 CPU=0:00:00.2 REAL=0:00:00.0)
+[09/20 05:16:14     30s] *** CDM Built up (cpu=0:00:00.2  real=0:00:00.0  mem= 1261.0M) ***
+[09/20 05:16:14     30s] Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1261.0M)
+[09/20 05:16:14     30s] Add other clocks and setupCteToAAEClockMapping during iter 1
+[09/20 05:16:14     30s] Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1261.0M)
+[09/20 05:16:14     30s] Starting SI iteration 2
+[09/20 05:16:14     31s] Calculate early delays in OCV mode...
+[09/20 05:16:14     31s] Calculate late delays in OCV mode...
+[09/20 05:16:14     31s] Start delay calculation (fullDC) (1 T). (MEM=1218.12)
+[09/20 05:16:14     31s] End AAE Lib Interpolated Model. (MEM=1218.12 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[09/20 05:16:14     31s] Glitch Analysis: View worst -- Total Number of Nets Skipped = 0. 
+[09/20 05:16:14     31s] Glitch Analysis: View worst -- Total Number of Nets Analyzed = 0. 
+[09/20 05:16:14     31s] Total number of fetched objects 85
+[09/20 05:16:14     31s] AAE_INFO-618: Total number of nets in the design is 89,  1.1 percent of the nets selected for SI analysis
+[09/20 05:16:14     31s] Total number of fetched objects 85
+[09/20 05:16:14     31s] AAE_INFO-618: Total number of nets in the design is 89,  1.1 percent of the nets selected for SI analysis
+[09/20 05:16:14     31s] End delay calculation. (MEM=1267.34 CPU=0:00:00.0 REAL=0:00:00.0)
+[09/20 05:16:14     31s] End delay calculation (fullDC). (MEM=1267.34 CPU=0:00:00.0 REAL=0:00:00.0)
+[09/20 05:16:14     31s] *** CDM Built up (cpu=0:00:00.0  real=0:00:00.0  mem= 1267.3M) ***
+[09/20 05:16:14     31s] *** Done Building Timing Graph (cpu=0:00:00.4 real=0:00:00.0 totSessionCpu=0:00:31.0 mem=1267.3M)
+[09/20 05:16:14     31s] Effort level <high> specified for reg2reg path_group
+[09/20 05:16:14     31s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1229.3M
+[09/20 05:16:14     31s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1229.3M
+[09/20 05:16:14     31s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1229.3M
+[09/20 05:16:14     31s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.010, REAL:0.004, MEM:1262.3M
+[09/20 05:16:14     31s] Use non-trimmed site array because memory saving is not enough.
+[09/20 05:16:14     31s] OPERPROF:     Starting RoutingBlockageFromWireViaStBox at level 3, MEM:1264.2M
+[09/20 05:16:14     31s] OPERPROF:     Finished RoutingBlockageFromWireViaStBox at level 3, CPU:0.000, REAL:0.000, MEM:1264.2M
+[09/20 05:16:14     31s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.030, REAL:0.025, MEM:1264.2M
+[09/20 05:16:14     31s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.040, REAL:0.027, MEM:1264.2M
+[09/20 05:16:14     31s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1264.2M
+[09/20 05:16:14     31s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1264.2M
+[09/20 05:16:26     31s] 
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Setup views included:
+ worst 
+
++--------------------+---------+---------+---------+
+|     Setup mode     |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  3.362  |   N/A   |  3.362  |
+|           TNS (ns):|  0.000  |   N/A   |  0.000  |
+|    Violating Paths:|    0    |   N/A   |    0    |
+|          All Paths:|   18    |   N/A   |   18    |
++--------------------+---------+---------+---------+
+
++----------------+-------------------------------+------------------+
+|                |              Real             |       Total      |
+|    DRVs        +------------------+------------+------------------|
+|                |  Nr nets(terms)  | Worst Vio  |  Nr nets(terms)  |
++----------------+------------------+------------+------------------+
+|   max_cap      |      0 (0)       |   0.000    |      0 (0)       |
+|   max_tran     |      0 (0)       |   0.000    |      0 (0)       |
+|   max_fanout   |      0 (0)       |     0      |      0 (0)       |
+|   max_length   |      0 (0)       |     0      |      0 (0)       |
++----------------+------------------+------------+------------------+
+
+Tech dependent Parameter, Build TLibAnalyzer for: HybridTechSiteEnabled
+[09/20 05:16:26     31s] Density: 0.087%
+Total number of glitch violations: 0
+------------------------------------------------------------------
+Reported timing to dir timingReports
+[09/20 05:16:26     31s] Total CPU time: 1.09 sec
+[09/20 05:16:26     31s] Total Real time: 13.0 sec
+[09/20 05:16:26     31s] Total Memory Usage: 1267.214844 Mbytes
+[09/20 05:16:26     31s] Info: pop threads available for lower-level modules during optimization.
+[09/20 05:16:26     31s] Reset AAE Options
+[09/20 05:16:26     31s] *** timeDesign #1 [finish] : cpu/real = 0:00:01.1/0:00:13.3 (0.1), totSession cpu/real = 0:00:31.3/0:01:32.9 (0.3), mem = 1267.2M
+[09/20 05:16:26     31s] 
+[09/20 05:16:26     31s] =============================================================================================
+[09/20 05:16:26     31s]  Final TAT Report for timeDesign #1                                             20.14-s095_1
+[09/20 05:16:26     31s] =============================================================================================
+[09/20 05:16:26     31s]  Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+[09/20 05:16:26     31s] ---------------------------------------------------------------------------------------------
+[09/20 05:16:26     31s] [ ViewPruning            ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[09/20 05:16:26     31s] [ ExtractRC              ]      1   0:00:00.9  (   6.5 % )     0:00:00.9 /  0:00:00.4    0.5
+[09/20 05:16:26     31s] [ TimingUpdate           ]      2   0:00:00.0  (   0.2 % )     0:00:00.4 /  0:00:00.4    1.0
+[09/20 05:16:26     31s] [ FullDelayCalc          ]      1   0:00:00.4  (   2.7 % )     0:00:00.4 /  0:00:00.3    1.0
+[09/20 05:16:26     31s] [ OptSummaryReport       ]      1   0:00:00.1  (   0.8 % )     0:00:12.0 /  0:00:00.2    0.0
+[09/20 05:16:26     31s] [ TimingReport           ]      1   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[09/20 05:16:26     31s] [ DrvReport              ]      1   0:00:11.9  (  89.0 % )     0:00:11.9 /  0:00:00.1    0.0
+[09/20 05:16:26     31s] [ GenerateReports        ]      1   0:00:00.0  (   0.2 % )     0:00:00.0 /  0:00:00.0    0.7
+[09/20 05:16:26     31s] [ MISC                   ]          0:00:00.1  (   0.6 % )     0:00:00.1 /  0:00:00.1    1.1
+[09/20 05:16:26     31s] ---------------------------------------------------------------------------------------------
+[09/20 05:16:26     31s]  timeDesign #1 TOTAL                0:00:13.3  ( 100.0 % )     0:00:13.3 /  0:00:01.1    0.1
+[09/20 05:16:26     31s] ---------------------------------------------------------------------------------------------
+[09/20 05:16:26     31s] 
+[09/20 05:17:02     37s] <CMD> redirect -quiet {set honorDomain [getAnalysisMode -honorClockDomains]} > /dev/null
+[09/20 05:17:02     37s] <CMD> timeDesign -postRoute -hold -pathReports -slackReports -numPaths 500 -prefix rca_postRoute -outDir timingReports
+[09/20 05:17:02     37s] *** timeDesign #2 [begin] : totSession cpu/real = 0:00:37.7/0:02:08.7 (0.3), mem = 1277.4M
+[09/20 05:17:02     37s]  Reset EOS DB
+[09/20 05:17:02     37s] Ignoring AAE DB Resetting ...
+[09/20 05:17:02     37s] Closing parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d': 85 access done (mem: 1277.418M)
+[09/20 05:17:02     37s] Extraction called for design 'rca' of instances=306 and nets=89 using extraction engine 'postRoute' at effort level 'low' .
+[09/20 05:17:02     37s] **WARN: (IMPEXT-3530):	The process node is not set. Use the command setDesignMode -process <process node> prior to extraction for maximum accuracy and optimal automatic threshold setting.
+[09/20 05:17:02     37s] Type 'man IMPEXT-3530' for more detail.
+[09/20 05:17:02     37s] PostRoute (effortLevel low) RC Extraction called for design rca.
+[09/20 05:17:02     37s] RC Extraction called in multi-corner(2) mode.
+[09/20 05:17:02     37s] **WARN: (IMPEXT-6166):	Capacitance table file(s) without the EXTENDED section is being used for RC extraction. This is not recommended because it results in lower accuracy for clock nets in preRoute extraction and for all nets in postRoute extraction using -effortLevel low. Regenerate capacitance table file(s) using the generateCapTbl command.
+[09/20 05:17:02     37s] Type 'man IMPEXT-6166' for more detail.
+[09/20 05:17:02     37s] Process corner(s) are loaded.
+[09/20 05:17:02     37s]  Corner: rc_worst
+[09/20 05:17:02     37s]  Corner: rc_best
+[09/20 05:17:02     37s] extractDetailRC Option : -outfile /tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d -maxResLength 200  -basic
+[09/20 05:17:02     37s] RC Mode: PostRoute -effortLevel low [Basic CapTable, RC Table Resistances]
+[09/20 05:17:02     37s]       RC Corner Indexes            0       1   
+[09/20 05:17:02     37s] Capacitance Scaling Factor   : 1.00000 1.00000 
+[09/20 05:17:02     37s] Coupling Cap. Scaling Factor : 1.00000 1.00000 
+[09/20 05:17:02     37s] Resistance Scaling Factor    : 1.00000 1.00000 
+[09/20 05:17:02     37s] Clock Cap. Scaling Factor    : 1.00000 1.00000 
+[09/20 05:17:02     37s] Clock Res. Scaling Factor    : 1.00000 1.00000 
+[09/20 05:17:02     37s] Shrink Factor                : 1.00000
+[09/20 05:17:02     37s] LayerId::1 widthSet size::4
+[09/20 05:17:02     37s] LayerId::2 widthSet size::4
+[09/20 05:17:02     37s] LayerId::3 widthSet size::4
+[09/20 05:17:02     37s] LayerId::4 widthSet size::3
+[09/20 05:17:02     37s] eee: pegSigSF::1.070000
+[09/20 05:17:02     37s] Initializing multi-corner resistance tables ...
+[09/20 05:17:02     37s] eee: l::1 avDens::0.101627 usedTrk::5706.023759 availTrk::56146.977133 sigTrk::5706.023759
+[09/20 05:17:02     37s] eee: l::2 avDens::0.014367 usedTrk::204.703214 availTrk::14248.333532 sigTrk::204.703214
+[09/20 05:17:02     37s] eee: l::3 avDens::0.011869 usedTrk::317.213928 availTrk::26726.011002 sigTrk::317.213928
+[09/20 05:17:02     37s] eee: l::4 avDens::0.029805 usedTrk::816.880000 availTrk::27407.565144 sigTrk::816.880000
+[09/20 05:17:02     37s] Preroute length aware model : n: 40 ; LLS: 2-2 ; HLS: 4-4 ; rDens: 0.000000 ; uaWl: 1.000000 ; uaWlH: 0.383189 ; aWlH: 0.000000 ; Pmax: 0.865300 ; wcR: 0.600000 ; newSi: 0.079200 ; pMod: 80 ; 
+[09/20 05:17:02     37s] Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 1277.4M)
+[09/20 05:17:02     37s] Creating parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d' for storing RC.
+[09/20 05:17:02     37s] Extracted 10.3376% (CPU Time= 0:00:00.1  MEM= 1325.4M)
+[09/20 05:17:02     37s] Extracted 20.2532% (CPU Time= 0:00:00.1  MEM= 1325.4M)
+[09/20 05:17:02     37s] Extracted 30.3797% (CPU Time= 0:00:00.1  MEM= 1325.4M)
+[09/20 05:17:02     37s] Extracted 40.2954% (CPU Time= 0:00:00.1  MEM= 1325.4M)
+[09/20 05:17:02     37s] Extracted 50.4219% (CPU Time= 0:00:00.1  MEM= 1325.4M)
+[09/20 05:17:02     37s] Extracted 60.3376% (CPU Time= 0:00:00.1  MEM= 1325.4M)
+[09/20 05:17:02     37s] Extracted 70.2532% (CPU Time= 0:00:00.1  MEM= 1325.4M)
+[09/20 05:17:02     37s] Extracted 80.3797% (CPU Time= 0:00:00.1  MEM= 1325.4M)
+[09/20 05:17:02     37s] Extracted 90.2954% (CPU Time= 0:00:00.1  MEM= 1325.4M)
+[09/20 05:17:02     37s] Extracted 100% (CPU Time= 0:00:00.1  MEM= 1325.4M)
+[09/20 05:17:02     37s] Number of Extracted Resistors     : 863
+[09/20 05:17:02     37s] Number of Extracted Ground Cap.   : 878
+[09/20 05:17:02     37s] Number of Extracted Coupling Cap. : 396
+[09/20 05:17:02     37s] Opening parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d' for reading (mem: 1293.426M)
+[09/20 05:17:02     37s] Filtering XCap in 'relativeOnly' mode using values relative_c_threshold=0.03 and total_c_threshold=5fF.
+[09/20 05:17:02     37s]  Corner: rc_worst
+[09/20 05:17:02     37s]  Corner: rc_best
+[09/20 05:17:02     37s] Checking LVS Completed (CPU Time= 0:00:00.0  MEM= 1293.4M)
+[09/20 05:17:02     37s] Creating parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb_Filter.rcdb.d' for storing RC.
+[09/20 05:17:03     37s] Closing parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d': 85 access done (mem: 1293.426M)
+[09/20 05:17:03     37s] Lumped Parasitic Loading Started (total cpu=0:00:00.0, real=0:00:00.0, current mem=1293.426M)
+[09/20 05:17:03     37s] Opening parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d' for reading (mem: 1293.426M)
+[09/20 05:17:03     37s] processing rcdb (/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d) for hinst (top) of cell (rca);
+[09/20 05:17:08     43s] Closing parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d': 0 access done (mem: 1293.426M)
+[09/20 05:17:08     43s] Lumped Parasitic Loading Completed (total cpu=0:00:05.4, real=0:00:05.0, current mem=1293.426M)
+[09/20 05:17:08     43s] PostRoute (effortLevel low) RC Extraction DONE (CPU Time: 0:00:05.5  Real Time: 0:00:06.0  MEM: 1293.426M)
+[09/20 05:17:08     43s] Effort level <high> specified for reg2reg path_group
+[09/20 05:17:08     43s] All LLGs are deleted
+[09/20 05:17:08     43s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1242.3M
+[09/20 05:17:08     43s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1242.3M
+[09/20 05:17:08     43s] OPERPROF: Starting spInitSiteArr at level 1, MEM:1242.3M
+[09/20 05:17:08     43s] OPERPROF:   Starting spiInitFpSiteArr at level 2, MEM:1242.3M
+[09/20 05:17:08     43s] OPERPROF:     Starting spiCheckSiteIfFastDPInitAvailable at level 3, MEM:1242.3M
+[09/20 05:17:08     43s] OPERPROF:     Finished spiCheckSiteIfFastDPInitAvailable at level 3, CPU:0.000, REAL:0.004, MEM:1242.3M
+[09/20 05:17:08     43s] Fast DP-INIT is on for default
+[09/20 05:17:08     43s] OPERPROF:   Finished spiInitFpSiteArr at level 2, CPU:0.020, REAL:0.024, MEM:1242.3M
+[09/20 05:17:08     43s] OPERPROF: Finished spInitSiteArr at level 1, CPU:0.020, REAL:0.026, MEM:1242.3M
+[09/20 05:17:08     43s] OPERPROF: Starting spSiteCleanup(true) at level 1, MEM:1242.3M
+[09/20 05:17:08     43s] OPERPROF: Finished spSiteCleanup(true) at level 1, CPU:0.000, REAL:0.000, MEM:1242.3M
+[09/20 05:17:08     43s] Starting delay calculation for Hold views
+[09/20 05:17:08     43s] Starting SI iteration 1 using Infinite Timing Windows
+[09/20 05:17:08     43s] #################################################################################
+[09/20 05:17:08     43s] # Design Stage: PostRoute
+[09/20 05:17:08     43s] # Design Name: rca
+[09/20 05:17:08     43s] # Design Mode: 90nm
+[09/20 05:17:08     43s] # Analysis Mode: MMMC OCV 
+[09/20 05:17:08     43s] # Parasitics Mode: SPEF/RCDB 
+[09/20 05:17:08     43s] # Signoff Settings: SI On 
+[09/20 05:17:08     43s] #################################################################################
+[09/20 05:17:08     43s] AAE_INFO: 1 threads acquired from CTE.
+[09/20 05:17:08     43s] Setting infinite Tws ...
+[09/20 05:17:08     43s] First Iteration Infinite Tw... 
+[09/20 05:17:08     43s] Calculate late delays in OCV mode...
+[09/20 05:17:08     43s] Calculate early delays in OCV mode...
+[09/20 05:17:08     43s] Topological Sorting (REAL = 0:00:00.0, MEM = 1240.3M, InitMEM = 1240.3M)
+[09/20 05:17:08     43s] Start delay calculation (fullDC) (1 T). (MEM=1240.28)
+[09/20 05:17:08     43s] *** Calculating scaling factor for min_timing libraries using the default operating condition of each library.
+[09/20 05:17:08     43s] LayerId::1 widthSet size::4
+[09/20 05:17:08     43s] LayerId::2 widthSet size::4
+[09/20 05:17:08     43s] LayerId::3 widthSet size::4
+[09/20 05:17:08     43s] LayerId::4 widthSet size::3
+[09/20 05:17:08     43s] eee: pegSigSF::1.070000
+[09/20 05:17:08     43s] Initializing multi-corner resistance tables ...
+[09/20 05:17:08     43s] eee: l::1 avDens::0.101627 usedTrk::5706.023759 availTrk::56146.977133 sigTrk::5706.023759
+[09/20 05:17:08     43s] eee: l::2 avDens::0.014367 usedTrk::204.703214 availTrk::14248.333532 sigTrk::204.703214
+[09/20 05:17:08     43s] eee: l::3 avDens::0.011869 usedTrk::317.213928 availTrk::26726.011002 sigTrk::317.213928
+[09/20 05:17:08     43s] eee: l::4 avDens::0.029805 usedTrk::816.880000 availTrk::27407.565144 sigTrk::816.880000
+[09/20 05:17:08     43s] Preroute length aware model : n: 40 ; LLS: 2-2 ; HLS: 4-4 ; rDens: 0.000000 ; uaWl: 1.000000 ; uaWlH: 0.383189 ; aWlH: 0.000000 ; Pmax: 0.865300 ; wcR: 0.600000 ; newSi: 0.079200 ; pMod: 80 ; 
+[09/20 05:17:08     43s] End AAE Lib Interpolated Model. (MEM=1251.89 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[09/20 05:17:08     43s] Opening parasitic data file '/tmp/innovus_temp_29346_nsdcs.iiti.ac.in_Chandrahaas_60OvGW/rca_29346_209kS6.rcdb.d' for reading (mem: 1251.891M)
+[09/20 05:17:08     43s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 1251.9M)
+[09/20 05:17:08     43s] Total number of fetched objects 85
+[09/20 05:17:08     43s] AAE_INFO-618: Total number of nets in the design is 89,  93.3 percent of the nets selected for SI analysis
+[09/20 05:17:08     43s] Total number of fetched objects 85
+[09/20 05:17:08     43s] AAE_INFO-618: Total number of nets in the design is 89,  93.3 percent of the nets selected for SI analysis
+[09/20 05:17:08     43s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[09/20 05:17:08     43s] End Timing Check Calculation. (CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[09/20 05:17:08     43s] End delay calculation. (MEM=1272.1 CPU=0:00:00.1 REAL=0:00:00.0)
+[09/20 05:17:08     43s] End delay calculation (fullDC). (MEM=1272.1 CPU=0:00:00.1 REAL=0:00:00.0)
+[09/20 05:17:08     43s] *** CDM Built up (cpu=0:00:00.1  real=0:00:00.0  mem= 1272.1M) ***
+[09/20 05:17:08     43s] Loading CTE timing window with TwFlowType 0...(CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1272.1M)
+[09/20 05:17:08     43s] Add other clocks and setupCteToAAEClockMapping during iter 1
+[09/20 05:17:08     43s] Loading CTE timing window is completed (CPU = 0:00:00.0, REAL = 0:00:00.0, MEM = 1272.1M)
+[09/20 05:17:08     43s] Starting SI iteration 2
+[09/20 05:17:08     43s] Calculate late delays in OCV mode...
+[09/20 05:17:08     43s] Calculate early delays in OCV mode...
+[09/20 05:17:08     43s] Start delay calculation (fullDC) (1 T). (MEM=1238.22)
+[09/20 05:17:08     43s] End AAE Lib Interpolated Model. (MEM=1238.22 CPU Time=0:00:00.0, Real Time=0:00:00.0)
+[09/20 05:17:08     43s] RC Database In Completed (CPU Time= 0:00:00.0  Real Time=0:00:00.0  MEM= 1240.2M)
+[09/20 05:17:08     43s] Glitch Analysis: View best -- Total Number of Nets Skipped = 0. 
+[09/20 05:17:08     43s] Glitch Analysis: View best -- Total Number of Nets Analyzed = 0. 
+[09/20 05:17:08     43s] Total number of fetched objects 85
+[09/20 05:17:08     43s] AAE_INFO-618: Total number of nets in the design is 89,  2.2 percent of the nets selected for SI analysis
+[09/20 05:17:08     43s] Total number of fetched objects 85
+[09/20 05:17:08     43s] AAE_INFO-618: Total number of nets in the design is 89,  0.0 percent of the nets selected for SI analysis
+[09/20 05:17:08     43s] End delay calculation. (MEM=1299.47 CPU=0:00:00.0 REAL=0:00:00.0)
+[09/20 05:17:08     43s] End delay calculation (fullDC). (MEM=1299.47 CPU=0:00:00.0 REAL=0:00:00.0)
+[09/20 05:17:08     43s] *** CDM Built up (cpu=0:00:00.0  real=0:00:00.0  mem= 1299.5M) ***
+[09/20 05:17:08     43s] *** Done Building Timing Graph (cpu=0:00:00.2 real=0:00:00.0 totSessionCpu=0:00:43.5 mem=1299.5M)
+[09/20 05:17:08     43s] 
+------------------------------------------------------------------
+          timeDesign Summary
+------------------------------------------------------------------
+
+Hold views included:
+ best 
+
++--------------------+---------+---------+---------+
+|     Hold mode      |   all   | reg2reg | default |
++--------------------+---------+---------+---------+
+|           WNS (ns):|  0.023  |   N/A   |  0.023  |
+|           TNS (ns):|  0.000  |   N/A   |  0.000  |
+|    Violating Paths:|    0    |   N/A   |    0    |
+|          All Paths:|   18    |   N/A   |   18    |
++--------------------+---------+---------+---------+
+
+Tech dependent Parameter, Build TLibAnalyzer for: HybridTechSiteEnabled
+[09/20 05:17:08     43s] Density: 0.087%
+------------------------------------------------------------------
+Reported timing to dir timingReports
+[09/20 05:17:08     43s] Total CPU time: 5.86 sec
+[09/20 05:17:08     43s] Total Real time: 6.0 sec
+[09/20 05:17:08     43s] Total Memory Usage: 1203.738281 Mbytes
+[09/20 05:17:08     43s] Reset AAE Options
+[09/20 05:17:08     43s] *** timeDesign #2 [finish] : cpu/real = 0:00:05.9/0:00:06.3 (0.9), totSession cpu/real = 0:00:43.6/0:02:15.1 (0.3), mem = 1203.7M
+[09/20 05:17:08     43s] 
+[09/20 05:17:08     43s] =============================================================================================
+[09/20 05:17:08     43s]  Final TAT Report for timeDesign #2                                             20.14-s095_1
+[09/20 05:17:08     43s] =============================================================================================
+[09/20 05:17:08     43s]  Step Name                  Count        Real  (       % )      Step Total Real / CPU  Scale
+[09/20 05:17:08     43s] ---------------------------------------------------------------------------------------------
+[09/20 05:17:08     43s] [ ViewPruning            ]      2   0:00:00.0  (   0.0 % )     0:00:00.0 /  0:00:00.0    0.0
+[09/20 05:17:08     43s] [ ExtractRC              ]      1   0:00:06.0  (  94.4 % )     0:00:06.0 /  0:00:05.5    0.9
+[09/20 05:17:08     43s] [ TimingUpdate           ]      1   0:00:00.0  (   0.2 % )     0:00:00.2 /  0:00:00.2    1.0
+[09/20 05:17:08     43s] [ FullDelayCalc          ]      1   0:00:00.2  (   2.9 % )     0:00:00.2 /  0:00:00.2    1.0
+[09/20 05:17:08     43s] [ OptSummaryReport       ]      1   0:00:00.0  (   0.7 % )     0:00:00.3 /  0:00:00.3    1.0
+[09/20 05:17:08     43s] [ TimingReport           ]      1   0:00:00.0  (   0.1 % )     0:00:00.0 /  0:00:00.0    0.0
+[09/20 05:17:08     43s] [ GenerateReports        ]      1   0:00:00.0  (   0.4 % )     0:00:00.0 /  0:00:00.0    1.3
+[09/20 05:17:08     43s] [ MISC                   ]          0:00:00.1  (   1.4 % )     0:00:00.1 /  0:00:00.1    0.9
+[09/20 05:17:08     43s] ---------------------------------------------------------------------------------------------
+[09/20 05:17:08     43s]  timeDesign #2 TOTAL                0:00:06.3  ( 100.0 % )     0:00:06.3 /  0:00:05.9    0.9
+[09/20 05:17:08     43s] ---------------------------------------------------------------------------------------------
+[09/20 05:17:08     43s] 

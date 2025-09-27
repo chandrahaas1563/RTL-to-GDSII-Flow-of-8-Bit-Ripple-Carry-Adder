@@ -1,0 +1,49 @@
+xrun(64): 20.09-s012: (c) Copyright 1995-2021 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	20.09-s012: Started on Sep 18, 2025 at 00:21:28 IST
+xrun
+	-f zero_delay_simulation.f
+		-gui
+		/opt/chandrahaas/TEST/04_SYNTHESIS/output_files/rca_incremental.v
+		/opt/chandrahaas/TEST/01_RCA_src/rca_tb_with_pad.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/stdcell/fs120/4M1IL/verilog/vcs_sim_model/tsl18fs120_scl.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3c01.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3d01.v
+		-v /opt/pdk/SCLPDK_V3.0_KIT/scl180/iopad/cio150/4M1L/verilog/tsl18cio150/zero/pc3o05.v
+		-relax
+		-timescale 1ns/10ps
+		-mess
+		+delay_mode_zero
+		-access +rwc
+
+-------------------------------------
+Relinquished control to SimVision...
+xcelium> 
+xcelium> source /opt/cadence/XCELIUM2009/tools/xcelium/files/xmsimrc
+xcelium> database -open waves -into waves.shm -default
+Created default SHM database waves
+xcelium> probe -create -shm rca_tb_with_pad.A_pad rca_tb_with_pad.B_pad rca_tb_with_pad.Cin_pad rca_tb_with_pad.Cout_pad rca_tb_with_pad.Sum_pad rca_tb_with_pad.clk_pad rca_tb_with_pad.rst_pad
+Created probe 1
+xcelium> run
+Time	clk_pad	rst_pad	A_pad	B_pad	Cin_pad	|	Sum_pad	Cout_pad
+-------------------------------------------------------------------------------
+10000	0	1	01	01	0	|	00	0
+15000	1	1	01	01	0	|	02	0
+20000	0	1	55	aa	0	|	02	0
+25000	1	1	55	aa	0	|	ff	0
+30000	0	1	ff	01	0	|	ff	0
+35000	1	1	ff	01	0	|	00	1
+40000	0	1	ff	ff	1	|	00	1
+45000	1	1	ff	ff	1	|	ff	1
+50000	0	1	3c	c3	0	|	ff	1
+55000	1	1	3c	c3	0	|	ff	0
+60000	0	0	3c	c3	0	|	00	0
+65000	1	0	3c	c3	0	|	00	0
+70000	0	1	3c	c3	0	|	00	0
+75000	1	1	3c	c3	0	|	ff	0
+80000	0	1	0f	f0	1	|	ff	0
+85000	1	1	0f	f0	1	|	00	1
+Simulation complete via $finish(1) at time 90 NS + 0
+/opt/chandrahaas/TEST/01_RCA_src/rca_tb_with_pad.v:55         $finish;
+xcelium> ^C
+xcelium> exit
+TOOL:	xrun(64)	20.09-s012: Exiting on Sep 18, 2025 at 00:26:22 IST  (total: 00:04:54)

@@ -1,0 +1,3 @@
+[{"object": {"name": "lec_run"}, "lec": "20.20-s200 (01-Feb-2021) (64 bit executable)", "pid": "14532"},
+{"Total_DesignSize": "87", "Inout_count": "0", "Output_count": "9", "object": {"OBJID": "0", "NAME": "rca", "DESIGN": "golden"}, "DESFILE": "1", "LIBFILE": "2", "Input_count": "19", "Root_name": "rca", "Total_Hierachies": "3", "Design_search_path": ["."]},
+{"Total_DesignSize": "108", "Inout_count": "0", "Output_count": "9", "object": {"OBJID": "1", "NAME": "rca", "DESIGN": "revised"}, "DESFILE": "1", "LIBFILE": "0", "Input_count": "19", "Root_name": "rca", "Total_Hierachies": "3", "Design_search_path": ["."]}]

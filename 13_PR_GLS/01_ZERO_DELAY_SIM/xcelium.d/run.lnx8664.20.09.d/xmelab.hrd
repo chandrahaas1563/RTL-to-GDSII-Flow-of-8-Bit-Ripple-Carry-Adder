@@ -1,0 +1,12 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-RELAX
+-timescale
+1ns/10ps
+-DELAY_MODE
+-DELAY_MODE
+ZERO
+-ACCESS
++rwc

@@ -1,0 +1,13 @@
+   --------------------------------------------------------------------------------------------------------------------------------------------  
+    From                         To                           ArcType                      Sense                      Reason                     
+   --------------------------------------------------------------------------------------------------------------------------------------------  
+   Cout_reg/CDN                 Cout_reg/Q                   clear                        positive_unate             timing_enable_preset_clear_arcs = false
+   Sum_reg[7]/CDN               Sum_reg[7]/Q                 clear                        positive_unate             timing_enable_preset_clear_arcs = false
+   Sum_reg[6]/CDN               Sum_reg[6]/Q                 clear                        positive_unate             timing_enable_preset_clear_arcs = false
+   Sum_reg[5]/CDN               Sum_reg[5]/Q                 clear                        positive_unate             timing_enable_preset_clear_arcs = false
+   Sum_reg[4]/CDN               Sum_reg[4]/Q                 clear                        positive_unate             timing_enable_preset_clear_arcs = false
+   Sum_reg[3]/CDN               Sum_reg[3]/Q                 clear                        positive_unate             timing_enable_preset_clear_arcs = false
+   Sum_reg[2]/CDN               Sum_reg[2]/Q                 clear                        positive_unate             timing_enable_preset_clear_arcs = false
+   Sum_reg[1]/CDN               Sum_reg[1]/Q                 clear                        positive_unate             timing_enable_preset_clear_arcs = false
+   Sum_reg[0]/CDN               Sum_reg[0]/Q                 clear                        positive_unate             timing_enable_preset_clear_arcs = false
+   --------------------------------------------------------------------------------------------------------------------------------------------

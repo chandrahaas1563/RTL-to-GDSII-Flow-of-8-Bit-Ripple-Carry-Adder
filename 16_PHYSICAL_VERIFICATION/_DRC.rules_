@@ -1,0 +1,35 @@
+//
+//  Rule file generated on Sat Sep 27 00:38:13 2025
+//  by Calibre Interactive v2022.4_37.20    Fri Dec 2 17:41:17 PST 2022
+//
+//      *** PLEASE DO NOT MODIFY THIS FILE ***
+//
+//
+
+
+// +++ CUSTOMIZATION SETTINGS START +++
+
+#define "DRC_OPT" ANTENNA
+#define "DRC_TECH" ts18scl
+#define "4M1L" 
+#define "USG" 
+
+// +++ CUSTOMIZATION SETTINGS END +++
+
+
+LAYOUT PATH "rca.gds"
+LAYOUT SYSTEM GDSII
+LAYOUT PRIMARY "rca"
+
+DRC RESULTS DATABASE "rca_antenna.drc.results" ASCII
+DRC CELL NAME YES CELL SPACE XFORM
+
+DRC SUMMARY REPORT "rca.drc.summary" REPLACE HIER
+
+DRC MAXIMUM RESULTS 1000
+
+DRC MAXIMUM VERTEX 4096
+
+DRC ICSTATION YES
+
+INCLUDE "/opt/pdk/SCLPDK_V3.0_KIT/scl180/pdk/cdns/sclpdk_v3//HOTCODE/techs/ts18scl/calibre/default_scr/headers/DRC.rules"

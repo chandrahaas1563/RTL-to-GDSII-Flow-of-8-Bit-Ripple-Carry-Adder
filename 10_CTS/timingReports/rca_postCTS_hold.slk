@@ -1,0 +1,19 @@
+# Format: clock  timeReq  slackR/slackF  holdR/holdF  instName/pinName   # cycle(s)
+@(R)->clk(R)	0.393    0.206/*         0.017/*         Sum_reg[5]/D    1
+@(R)->clk(R)	0.392    0.208/*         0.017/*         Sum_reg[4]/D    1
+@(R)->clk(R)	0.391    0.212/*         0.017/*         Sum_reg[3]/D    1
+@(R)->clk(R)	0.381    0.225/*         0.028/*         Sum_reg[6]/D    1
+@(R)->clk(R)	0.695    0.248/*         -0.292/*        Sum_reg[1]/CDN    1
+@(R)->clk(R)	0.693    0.250/*         -0.292/*        Sum_reg[0]/CDN    1
+@(R)->clk(R)	0.383    0.257/*         0.018/*         Sum_reg[0]/D    1
+@(R)->clk(R)	0.385    0.286/*         0.018/*         Sum_reg[1]/D    1
+@(R)->clk(R)	0.389    0.294/*         0.018/*         Sum_reg[2]/D    1
+@(R)->clk(R)	0.390    0.320/*         0.020/*         Sum_reg[7]/D    1
+@(R)->clk(R)	0.380    0.397/*         0.028/*         Cout_reg/D    1
+@(R)->clk(R)	0.732    0.409/*         -0.325/*        Sum_reg[2]/CDN    1
+@(R)->clk(R)	0.733    0.409/*         -0.325/*        Cout_reg/CDN    1
+@(R)->clk(R)	0.733    0.409/*         -0.325/*        Sum_reg[3]/CDN    1
+@(R)->clk(R)	0.734    0.410/*         -0.325/*        Sum_reg[5]/CDN    1
+@(R)->clk(R)	0.734    0.410/*         -0.325/*        Sum_reg[4]/CDN    1
+@(R)->clk(R)	0.734    0.410/*         -0.325/*        Sum_reg[6]/CDN    1
+@(R)->clk(R)	0.734    0.411/*         -0.325/*        Sum_reg[7]/CDN    1

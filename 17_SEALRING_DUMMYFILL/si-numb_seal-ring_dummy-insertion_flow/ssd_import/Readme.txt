@@ -1,0 +1,1 @@
+This folder contains the seal-ring and silicon no. files

@@ -1,0 +1,3 @@
+SOFTINCLUDE /opt/cadence/IC618/share/cdssetup/cds.lib
+
+DEFINE ts018_scl_prim /opt/pdk/SCLPDK_V3.0_KIT/scl180/pdk/cdns/sclpdk_v3/HOTCODE/amslibs/cds_oa/cdslibs/ts18scl/devices/ts018_oa_compana_4M1L/rev2.0/ref_libs/ts018_scl_prim

@@ -1,0 +1,53 @@
+2025-09-17 23:26:45.898730 (12464) main____ INFO    ----------------------------------------
+2025-09-17 23:26:45.898834 (12464) main____ INFO    JasperGold version info
+2025-09-17 23:26:45.898849 (12464) main____ INFO      tool      : JasperGold 2019.09
+2025-09-17 23:26:45.898859 (12464) main____ INFO      version   : 2019.09p002 64 bits
+2025-09-17 23:26:45.898866 (12464) main____ INFO      build date: 2019.11.26 18:17:27 PST
+2025-09-17 23:26:45.898871 (12464) main____ INFO    ----------------------------------------
+2025-09-17 23:26:45.898876 (12464) main____ INFO    Runtime info:
+2025-09-17 23:26:45.898882 (12464) main____ INFO      platform  : Linux 3.10.0-1160.119.1.el7.x86_64 x86_64
+2025-09-17 23:26:45.898890 (12464) main____ INFO      hostname  : nsdcs.iiti.ac.in
+2025-09-17 23:26:45.898896 (12464) main____ INFO      pid       : 12464
+2025-09-17 23:26:45.898901 (12464) main____ INFO      arguments : '-style' 'windows' '-superlint' 'script_lint.tcl'
+2025-09-17 23:26:45.898906 (12464) main____ INFO    ----------------------------------------
+2025-09-17 23:26:45.898911 (12464) main____ INFO    System resource limits info:
+2025-09-17 23:26:45.898916 (12464) main____ INFO      virtual memory: unlimited
+2025-09-17 23:26:45.898921 (12464) main____ INFO      cpu time      : unlimited
+2025-09-17 23:26:45.898937 (12464) main____ INFO      stack size    : 8388608 B
+2025-09-17 23:26:45.898946 (12464) main____ INFO      core file size: 0 B
+2025-09-17 23:26:45.898958 (12464) main____ INFO      open files    : 1024
+2025-09-17 23:26:45.898964 (12464) main____ INFO      file size     : unlimited
+2025-09-17 23:26:45.898969 (12464) main____ INFO    ----------------------------------------
+2025-09-17 23:26:45.898973 (12464) main____ INFO    Memory statistics:
+2025-09-17 23:26:45.898978 (12464) main____ INFO      total physical memory  : 32685724 kB
+2025-09-17 23:26:45.898983 (12464) main____ INFO      free physical memory   : 9076776 kB
+2025-09-17 23:26:45.898988 (12464) main____ INFO      committed address space: 41460628 kB
+2025-09-17 23:26:45.898992 (12464) main____ INFO    ----------------------------------------
+2025-09-17 23:26:45.899024 (12464) main____ INFO    Important environment variables:
+2025-09-17 23:26:45.899036 (12464) main____ INFO      CDS_LIC_FILE   : '5280@14.139.1.126'
+2025-09-17 23:26:45.899044 (12464) main____ INFO      DISPLAY        : ':11.0'
+2025-09-17 23:26:45.899051 (12464) main____ INFO      EDITOR         : 'gedit'
+2025-09-17 23:26:45.899058 (12464) main____ INFO      LM_LICENSE_FILE: '1717@14.139.1.126'
+2025-09-17 23:26:45.899062 (12464) main____ INFO    ----------------------------------------
+2025-09-17 23:26:45.899544 (12464) lic_core INFO    Initializing license system ...
+2025-09-17 23:26:45.900043 (12464) lic_core INFO    ... license system initialized.
+2025-09-17 23:26:45.901457 (12464) lic__man INFO    Claim 'main' for <ui>.
+2025-09-17 23:26:45.901509 (12464) lic_core INFO    (1) checking out 'jasper_interactive' ...
+2025-09-17 23:26:56.650742 (12464) lic_core INFO    ... (1) checkout succeeded
+2025-09-17 23:26:56.650916 (12464) lic__man INFO    Claim 'superlint' for <ui>.
+2025-09-17 23:26:56.650972 (12464) lic_core INFO    (2) checking out 'jasper_afl' ...
+2025-09-17 23:27:08.345078 (12464) lic_core INFO    ... (2) checkout failed (error: -5) ("FLEXnet ERROR(-5, 0, 0): No such feature exists.")
+2025-09-17 23:27:08.345146 (12464) lic_core INFO    (3) checking out 'jasper_dao' ...
+2025-09-17 23:27:18.844885 (12464) lic_core INFO    ... (3) checkout succeeded
+2025-09-17 23:27:19.482140 (12464) lic__man INFO    Claim 'superlint' for <ui>.
+2025-09-17 23:27:19.687012 (12464) lic__man INFO    Unclaim 'superlint' for <ui>.
+2025-09-17 23:27:19.687067 (12464) lic__man INFO    Claim 'superlint' for <ui>.
+2025-09-17 23:27:19.692375 (12464) session_ INFO    Starting analysis session with session id 'session_0' (launcher: <local>) ...
+2025-09-17 23:27:19.693941 (12464) session_ INFO    Analysis session with session id 'session_0' started (pid: 12518)
+2025-09-17 23:27:42.741963 (12464) session_ INFO    Analysis session 'session_0' connected to the console (host: 127.0.0.1:38766)
+2025-09-17 23:27:43.551665 (12464) lic__man INFO    Unclaim everything for 'session_0'.
+2025-09-17 23:27:43.683948 (12464) lic__man INFO    Claim 'superlint' for 'session_0'.
+2025-09-17 23:27:43.810286 (12464) lic__man INFO    Unclaim everything for 'session_0/prove-0'.
+2025-09-17 23:28:55.781863 (12464) main____ INFO    About to exit: requested from GUI
+2025-09-17 23:28:56.095575 (12464) session_ INFO    Analysis session 'session_0' disconnected.
+2025-09-17 23:28:56.104565 (12464) main____ INFO    Exiting with status 0.

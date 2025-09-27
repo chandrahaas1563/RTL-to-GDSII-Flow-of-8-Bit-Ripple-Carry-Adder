@@ -1,0 +1,45 @@
+====================================================
+  JasperGold - Superlint Violation/Property Report  
+====================================================
+
+---[ <Report Information> ]---------------
+------------------------------------------
+ Num  | module | created date             
+------------------------------------------
+[1]     rca      Sep 17 23:27:43 IST 2025 
+
+
+********************************************************************************************
+
+VIOLATIONS SUMMARY
+---[ <Domain: LINT> ]-----------------------------------------
+--------------------------------------------------------------
+ Num  | Category    | Error | Warning | Info | Waived | Total 
+--------------------------------------------------------------
+[1]     CODINGSTYLE   0       1         0      0        1     
+[2]     STRUCTURAL    0       5         0      0        5     
+[3]     Total         0       6         0      0        6     
+
+---[ <CODINGSTYLE> ]--------------------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity | Tag         | Message                                             | Source Location                            | Instance-Module | Grouping Status 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Warning    OTP_NR_ASYA   "Output port 'fa0.cout' is assigned asynchronously"   /opt/chandrahaas/TEST/01_RCA_src/rca.v :5    fa0-full_adder    Grouped         
+
+---[ <STRUCTURAL> ]--------------------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity | Tag         | Message                                                       | Source Location                             | Instance-Module | Grouping Status 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Warning    INS_NR_INPR   "Input port 'fa0.a' of instance 'fa0' is not a register"        /opt/chandrahaas/TEST/01_RCA_src/rca.v :4     fa0-full_adder    Grouped         
+[2]     Warning    MOD_NO_IPRG   "Input port 'A' of top-level design-unit is not registered"     /opt/chandrahaas/TEST/01_RCA_src/rca.v :24    rca-rca           -               
+[3]     Warning    MOD_NO_IPRG   "Input port 'B' of top-level design-unit is not registered"     /opt/chandrahaas/TEST/01_RCA_src/rca.v :25    rca-rca           -               
+[4]     Warning    MOD_NO_IPRG   "Input port 'Cin' of top-level design-unit is not registered"   /opt/chandrahaas/TEST/01_RCA_src/rca.v :26    rca-rca           -               
+[5]     Warning    MOD_NS_GLGC   "Glue logic inferred in top-level design-unit 'rca'"            /opt/chandrahaas/TEST/01_RCA_src/rca.v :48    rca-rca           -               
+
+
+
+********************************************************************************************
+
+
+
+[JasperGold 2019.09] [Platform Linux] [Version 2019.09p002 64 bits] [Build date 2019.11.26 18:17:27 PST]

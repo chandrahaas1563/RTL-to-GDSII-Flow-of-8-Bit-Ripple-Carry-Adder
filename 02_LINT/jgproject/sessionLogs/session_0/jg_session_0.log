@@ -1,0 +1,89 @@
+#----------------------------------------
+# JasperGold Version Info
+# tool      : JasperGold 2019.09
+# platform  : Linux 3.10.0-1160.119.1.el7.x86_64
+# version   : 2019.09p002 64 bits
+# build date: 2019.11.26 18:17:27 PST
+#----------------------------------------
+# started Mon Sep 22 18:37:39 IST 2025
+# hostname  : nsdcs.iiti.ac.in
+# pid       : 14422
+# arguments : '-label' 'session_0' '-console' '//127.0.0.1:35408' '-style' 'windows' '-data' 'AQAAADx/////AAAAAAAAA3oBAAAAEABMAE0AUgBFAE0ATwBWAEU=' '-proj' '/opt/chandrahaas/TEST/02_LINT/jgproject/sessionLogs/session_0' '-init' '-hidden' '/opt/chandrahaas/TEST/02_LINT/jgproject/.tmp/.initCmds.tcl' 'script_lint.tcl'
+
+Any disclosure about the Cadence Design Systems software or its use
+model to any third party violates the written Non-Disclosure Agreement
+between Cadence Design Systems, Inc. and the customer.
+
+THIS SOFTWARE CONTAINS CONFIDENTIAL INFORMATION AND TRADE SECRETS OF
+CADENCE DESIGN SYSTEMS, INC. USE, DISCLOSURE, OR REPRODUCTION IS
+PROHIBITED WITHOUT THE PRIOR EXPRESS WRITTEN PERMISSION OF CADENCE
+DESIGN SYSTEMS, INC.
+
+Copyright (C) 2000-2019 Cadence Design Systems, Inc. All Rights
+Reserved.  Unpublished -- rights reserved under the copyright laws of
+the United States.
+
+This product includes software developed by others and redistributed
+according to license agreement. See doc/third_party_readme.txt for
+further details.
+
+RESTRICTED RIGHTS LEGEND
+
+Use, duplication, or disclosure by the Government is subject to
+restrictions as set forth in subparagraph (c) (1) (ii) of the Rights in
+Technical Data and Computer Software clause at DFARS 252.227-7013 or
+subparagraphs (c) (1) and (2) of Commercial Computer Software -- Restricted
+Rights at 48 CFR 52.227-19, as applicable.
+
+
+                          Cadence Design Systems, Inc. 
+                          2655 Seely Avenue
+                          San Jose, CA 95134
+                          Phone: 408.943.1234
+
+For technical assistance visit http://support.cadence.com.
+
+JasperGold Apps Analysis Session - /opt/chandrahaas/TEST/02_LINT/jgproject/sessionLogs/session_0
+
+/opt/chandrahaas/TEST/02_LINT/jgproject/jg.log
+INFO: successfully checked out licenses "jasper_interactive" and "jasper_fao".
+INFO: reading configuration file "/home/Chandrahaas/.config/jasper/jaspergold.conf".
+% #to analyzing all mmodules
+% analyze -verilog {/opt/chandrahaas/TEST/01_RCA_src/rca.v} ;
+[-- (VERI-1482)] Analyzing Verilog file '/opt/chandrahaas/TEST/01_RCA_src/rca.v'
+% 
+% #elaborate
+% elaborate -top {rca} 
+INFO (ISW003): Top module name is "rca".
+[INFO (HIER-8002)] /opt/chandrahaas/TEST/01_RCA_src/rca.v(57): Disabling old hierarchical reference handler
+[INFO (VERI-1018)] /opt/chandrahaas/TEST/01_RCA_src/rca.v(23): compiling module 'rca'
+[INFO (VERI-1018)] /opt/chandrahaas/TEST/01_RCA_src/rca.v(3): compiling module 'full_adder'
+rca
+[<embedded>] % 
+[<embedded>] % #to declare clk with phase and factor
+[<embedded>] % clock clk {clk} 1 1 
+[<embedded>] % 
+[<embedded>] % #to declare reset active low
+[<embedded>] % reset -expression ~rst
+INFO (IPM031): Clearing proof results of all properties.
+INFO (IRS006): Current reset condition is "rst".
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % # for enabling only lint
+[<embedded>] % config_rtlds -rule  -enable -category {CONNECTIVITY BLACKBOX NAMING FILEFORMAT CODINGSTYLE SIM_SYNTH SYNTHESIS STRUCTURAL RACES}
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % #for disabling auto formal check as it is on by default
+[<embedded>] % config_rtlds -rule  -disable -category {AUTO_FORMAL_ARITHMETIC_OVERFLOW AUTO_FORMAL_BUS AUTO_FORMAL_CASE AUTO_FORMAL_DEAD_CODE AUTO_FORMAL_OUT_OF_BOUND_INDEXING} 
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % # to generate and prove violations
+[<embedded>] % check_superlint -extract -task .
+ERROR: please run 'check_superlint -init' before using Superlint related commands
+
+ERROR: problem encountered at line 24 in file script_lint.tcl
+
+INFO (IPL005): Received request to exit from the console.
+INFO: Waiting for proof threads to stop...
+INFO: Proof threads stopped.

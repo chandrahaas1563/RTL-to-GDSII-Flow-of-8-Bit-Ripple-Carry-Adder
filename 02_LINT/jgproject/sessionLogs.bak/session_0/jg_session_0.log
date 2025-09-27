@@ -1,0 +1,153 @@
+#----------------------------------------
+# JasperGold Version Info
+# tool      : JasperGold 2019.09
+# platform  : Linux 3.10.0-1160.119.1.el7.x86_64
+# version   : 2019.09p002 64 bits
+# build date: 2019.11.26 18:17:27 PST
+#----------------------------------------
+# started Wed Sep 17 23:27:30 IST 2025
+# hostname  : nsdcs.iiti.ac.in
+# pid       : 12518
+# arguments : '-label' 'session_0' '-console' '//127.0.0.1:36441' '-style' 'windows' '-data' 'AQAAADx/////AAAAAAAAA3oBAAAAEABMAE0AUgBFAE0ATwBWAEU=' '-proj' '/opt/chandrahaas/TEST/02_LINT/jgproject/sessionLogs/session_0' '-init' '-hidden' '/opt/chandrahaas/TEST/02_LINT/jgproject/.tmp/.initCmds.tcl' 'script_lint.tcl'
+
+Any disclosure about the Cadence Design Systems software or its use
+model to any third party violates the written Non-Disclosure Agreement
+between Cadence Design Systems, Inc. and the customer.
+
+THIS SOFTWARE CONTAINS CONFIDENTIAL INFORMATION AND TRADE SECRETS OF
+CADENCE DESIGN SYSTEMS, INC. USE, DISCLOSURE, OR REPRODUCTION IS
+PROHIBITED WITHOUT THE PRIOR EXPRESS WRITTEN PERMISSION OF CADENCE
+DESIGN SYSTEMS, INC.
+
+Copyright (C) 2000-2019 Cadence Design Systems, Inc. All Rights
+Reserved.  Unpublished -- rights reserved under the copyright laws of
+the United States.
+
+This product includes software developed by others and redistributed
+according to license agreement. See doc/third_party_readme.txt for
+further details.
+
+RESTRICTED RIGHTS LEGEND
+
+Use, duplication, or disclosure by the Government is subject to
+restrictions as set forth in subparagraph (c) (1) (ii) of the Rights in
+Technical Data and Computer Software clause at DFARS 252.227-7013 or
+subparagraphs (c) (1) and (2) of Commercial Computer Software -- Restricted
+Rights at 48 CFR 52.227-19, as applicable.
+
+
+                          Cadence Design Systems, Inc. 
+                          2655 Seely Avenue
+                          San Jose, CA 95134
+                          Phone: 408.943.1234
+
+For technical assistance visit http://support.cadence.com.
+
+JasperGold Apps Analysis Session - /opt/chandrahaas/TEST/02_LINT/jgproject/sessionLogs/session_0
+
+/opt/chandrahaas/TEST/02_LINT/jgproject/jg.log
+INFO: successfully checked out licenses "jasper_interactive" and "jasper_dao".
+INFO: reading configuration file "/home/Chandrahaas/.config/jasper/jaspergold.conf".
+% check_superlint -init
+INFO (INL204): Disabling pipeline elaboration since it is not supported in Superlint App.
+% #to analyzing all mmodules
+% analyze -verilog {/opt/chandrahaas/TEST/01_RCA_src/rca.v} ;
+[-- (VERI-1482)] Analyzing Verilog file '/opt/chandrahaas/TEST/01_RCA_src/rca.v'
+% 
+% #elaborate
+% elaborate -top {rca} 
+INFO (ISW003): Top module name is "rca".
+[INFO (HIER-8002)] /opt/chandrahaas/TEST/01_RCA_src/rca.v(57): Disabling old hierarchical reference handler
+[INFO (VERI-1018)] /opt/chandrahaas/TEST/01_RCA_src/rca.v(23): compiling module 'rca'
+[INFO (VERI-1018)] /opt/chandrahaas/TEST/01_RCA_src/rca.v(3): compiling module 'full_adder'
+rca
+[<embedded>] % 
+[<embedded>] % #to declare clk with phase and factor
+[<embedded>] % clock clk {clk} 1 1 
+[<embedded>] % 
+[<embedded>] % #to declare reset active low
+[<embedded>] % reset -expression ~rst
+INFO (IPM031): Clearing proof results of all properties.
+INFO (IRS006): Current reset condition is "rst".
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % # for enabling only lint
+[<embedded>] % config_rtlds -rule  -enable -category {CONNECTIVITY BLACKBOX NAMING FILEFORMAT CODINGSTYLE SIM_SYNTH SYNTHESIS STRUCTURAL RACES}
+WARNING (WSL003): You have enabled one or more checks that must be specified before elaboration.
+    Run "clear -all, analyze and elaborate" before you run "check_superlint -extract".
+    The enabled checks are: LOP_NR_GLID,LOP_NR_INFL,LOP_NR_SRLG,MOD_IS_RCMP,MOD_NR_ALAS,MOD_NR_CNDO,MOD_NR_DSBC,MOD_NR_EVRP,MOD_NR_FINB,MOD_NR_FKJN,MOD_NR_FORE,MOD_NR_FREL,MOD_NR_IFSM,MOD_NR_INIB,MOD_NR_NSLP,MOD_NR_USWC,MOD_NS_ADAS,MOD_NS_DCSP,MOD_NS_GTIN,OPR_NR_WCCO,RST_NR_ASRO,SIG_NO_HIER,SIG_NR_MDRV,SIG_NR_TIME,TSK_NR_CLKE,VAR_NO_COMR,VAR_NR_MNBA,VAR_NR_OUTR,VAR_NR_REAL,ELB_IS_ERRO,BLK_NF_NMCV,FNC_NF_NMCV,IDN_NF_ALCA,IDN_NF_FCNL,IDN_NF_NMCV,IDN_NR_ESCA,INS_NF_NMCV,INT_NF_NMCV,MOD_NF_NMCV,PAR_NF_NMCV,REA_NF_NMCV,REG_NF_NMCV,SIG_NF_NMCV,SIG_NF_NMLN,TSK_NF_NMCV,WIR_NF_NMCV,FIL_MS_DUNM,FIL_NF_NMCV,FIL_NR_MMOD,FIL_NS_SUFX,ALW_IS_TASK,ALW_NR_OPSL,ARC_NR_GLSG,ARC_NR_UDAT,ARY_MS_DRNG,ARY_NR_LBND,ARY_NR_LOPR,ARY_NR_SLRG,ASG_MS_RPAD,ASG_MS_RTRU,ASG_NR_LMSB,ASG_NR_MINP,ASG_NR_NBFC,ASG_NS_TRNB,CAS_NO_CNST,CAS_NO_DEFA,CAS_NR_CMUL,CAS_NR_DEFA,CAS_NR_DEFN,CAS_NR_DEFX,CAS_NR_EXCS,CAS_NR_FCDF,CAS_NR_OVCI,CAS_NR_UCIT,CAS_NR_XCAZ,CND_IR_CCAS,CND_NS_MBEX,CST_MS_LPDZ,CST_MS_SIZE,CST_NO_DELY,DLY_NO_CSAG,DLY_NR_NEGT,ENT_NR_DECL,EXP_NR_ITYC,EXP_NR_OVFB,FIL_NR_MTMS,FNC_MS_AFPR,FNC_MS_MTYP,FNC_NO_AVAC,FNC_NO_UASG,FNC_NO_USED,FNC_NR_AVGV,FNC_NR_NARG,FNC_NR_RETV,FNC_NR_UGLV,IDN_NR_AMKW,IDN_NR_CKYW,IDN_NR_SVKW,IDN_NR_VHKW,IDN_NR_VKYW,IDX_MS_INDL,IDX_NR_DTTY,IFC_NO_FALW,IFC_NR_DGEL,INP_NO_USED,INS_MS_PRMS,INS_MS_PSIZ,INS_NR_PODL,INS_NR_PTEX,INT_NR_PSBT,IOP_NO_USED,IOP_NR_UASG,IOP_NR_UNRD,LOP_NR_CTCE,LOP_NR_FCND,LOP_NR_IDTY,LOP_NR_MLPV,LOP_NR_MSTP,LOP_NR_RPVR,MAC_NR_DMUL,MOD_NO_PRTD,MOD_NO_TMSL,MOD_NR_ALLD,MOD_NR_CASX,MOD_NR_CASZ,MOD_NR_PGAT,MOD_NR_PLIF,MOD_NR_PRIM,MOD_NR_SYTS,MOD_NR_UNGN,NAM_NR_REPU,OPR_NR_LOSD,OPR_NR_REAL,OPR_NR_TRNB,OPR_NR_UCMP,OPR_NR_UEOP,OPR_NR_UEAS,OPR_NR_TERN,OPR_NR_UREL,OTP_NO_USED,OTP_NR_TSUP,PAR_MS_SDAS,PRG_NO_EXPT,PRG_NR_PROF,PRO_NR_WAIT,PRT_NR_DFRG,PRT_NR_IOPT,REG_NO_READ,REG_NO_USED,REG_NR_MBNT,REG_NR_UASR,RST_IS_CPLX,SEQ_NR_BLKA,SIG_NO_ASIG,SIG_NO_READ,SIG_NO_USED,SIG_NR_IDRG,SIG_NR_INDL,TSK_NO_USED,TSK_NR_ASGV,TSK_NR_ESDE,TSK_NR_UGLV,VAR_NO_ASIG,VAR_NO_EVTR,VAR_NO_INTL,VAR_NO_READ,VAR_NO_USED,VAR_NR_PRCD,VAR_NR_RDBA,VAR_NR_UBDL,WIR_NO_READ,WIR_NO_USED,WIR_NR_UASR,ALW_NR_MSLV,ALW_NR_UNUV,CST_NO_BWID,CST_NR_MSBX,CST_NR_MSBZ,DLY_NR_XZVL,MOD_NR_SYXZ,VAR_NR_NDCL,ALW_IC_SENL,ALW_NO_COMB,ALW_NO_ETRG,ALW_NO_EVTS,ALW_NO_FFLP,ALW_NO_LATH,ALW_NR_MCLK,ALW_NR_MXCK,ALW_NR_TCST,ASG_NR_NBCB,ASG_NR_SUPN,CAS_NR_EVLX,CLK_IS_NSYT,CND_NR_CMXZ,DLY_NR_ASGN,FLP_NR_ASMX,FLP_NR_INDL,FLP_NR_MBCK,FNC_NR_CREC,IDX_NR_LBOU,IDX_NR_ORNG,INP_NR_ASGN,LAT_NR_BLAS
+    For message help, type "help -message WSL003"
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % #for disabling auto formal check as it is on by default
+[<embedded>] % config_rtlds -rule  -disable -category {AUTO_FORMAL_ARITHMETIC_OVERFLOW AUTO_FORMAL_BUS AUTO_FORMAL_CASE AUTO_FORMAL_DEAD_CODE AUTO_FORMAL_OUT_OF_BOUND_INDEXING} 
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % # to generate and prove violations
+[<embedded>] % check_superlint -extract -task .
+INFO (ISL018): Started extraction of structural checks
+INFO (ISL018): Started building clock tree
+INFO (ISL018): Finished building clock tree
+INFO (ISL018): Started building reset tree
+INFO (ISL018): Finished building reset tree
+INFO (ISL018): Violation Count: Errors = 0 Warnings = 44 Info = 0
+44
+[<embedded>] % check_superlint -prove -task {.} -bg
+background 0
+[<embedded>] % 
+[<embedded>] % 
+[<embedded>] % #to generate report
+[<embedded>] % check_superlint -report -violation -order category -file rca_lint_report.txt -force -detailed
+[<embedded>] % check_superlint -report -violation -order category -detailed
+========================
+  VIOLATIONS SUMMARY  
+========================
+
+Domain: LINT        
+  Total             :6
+  Error             :0
+  Warning           :6
+  Info              :0
+  Waived            :0
+
+  Category          :CODINGSTYLE
+    Total           :1
+    Error           :0
+    Warning         :1
+    Info            :0
+    Waived          :0
+
+  Category          :STRUCTURAL
+    Total           :5
+    Error           :0
+    Warning         :5
+    Info            :0
+    Waived          :0
+
+---[ <CODINGSTYLE> ]--------------------------------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity | Tag         | Message                                             | Source Location                            | Instance-Module | Grouping Status 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Warning    OTP_NR_ASYA   "Output port 'fa0.cout' is assigned asynchronously"   /opt/chandrahaas/TEST/01_RCA_src/rca.v :5    fa0-full_adder    Grouped         
+
+---[ <STRUCTURAL> ]--------------------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Num  | Severity | Tag         | Message                                                       | Source Location                             | Instance-Module | Grouping Status 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+[1]     Warning    INS_NR_INPR   "Input port 'fa0.a' of instance 'fa0' is not a register"        /opt/chandrahaas/TEST/01_RCA_src/rca.v :4     fa0-full_adder    Grouped         
+[2]     Warning    MOD_NO_IPRG   "Input port 'A' of top-level design-unit is not registered"     /opt/chandrahaas/TEST/01_RCA_src/rca.v :24    rca-rca           -               
+[3]     Warning    MOD_NO_IPRG   "Input port 'B' of top-level design-unit is not registered"     /opt/chandrahaas/TEST/01_RCA_src/rca.v :25    rca-rca           -               
+[4]     Warning    MOD_NO_IPRG   "Input port 'Cin' of top-level design-unit is not registered"   /opt/chandrahaas/TEST/01_RCA_src/rca.v :26    rca-rca           -               
+[5]     Warning    MOD_NS_GLGC   "Glue logic inferred in top-level design-unit 'rca'"            /opt/chandrahaas/TEST/01_RCA_src/rca.v :48    rca-rca           -               
+
+
+[<embedded>] % 
+[<embedded>] % #to add waiver
+[<embedded>] % #check_superlint -waiver -add -source_file <path> -instance <instance_name> -tag <tag_name> comment {<comment>} -force 
+[<embedded>] % 
+[<embedded>] % #to export waiver
+[<embedded>] % #check_superlint -waiver -export -<path> 
+INFO (IPL005): Received request to exit from the console.
+INFO: Waiting for proof threads to stop...
+INFO: Proof threads stopped.

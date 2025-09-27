@@ -1,0 +1,5471 @@
+#VERSION#
+1.06
+#SIGNALTUPLE#
+1
+114
+fa0.a
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+2
+115
+fa0.b
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+3
+116
+fa0.cin
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+4
+118
+fa0.cout
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+5
+117
+fa0.sum
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+6
+126
+fa1.a
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+7
+127
+fa1.b
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+8
+128
+fa1.cin
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+9
+130
+fa1.cout
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+10
+129
+fa1.sum
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+11
+138
+fa2.a
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+12
+139
+fa2.b
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+13
+140
+fa2.cin
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+14
+142
+fa2.cout
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+15
+141
+fa2.sum
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+16
+150
+fa3.a
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+17
+151
+fa3.b
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+18
+152
+fa3.cin
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+19
+154
+fa3.cout
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+20
+153
+fa3.sum
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+21
+162
+fa4.a
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+22
+163
+fa4.b
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+23
+164
+fa4.cin
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+24
+166
+fa4.cout
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+25
+165
+fa4.sum
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+26
+174
+fa5.a
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+27
+175
+fa5.b
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+28
+176
+fa5.cin
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+29
+178
+fa5.cout
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+30
+177
+fa5.sum
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+31
+186
+fa6.a
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+32
+187
+fa6.b
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+33
+188
+fa6.cin
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+34
+190
+fa6.cout
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+35
+189
+fa6.sum
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+36
+198
+fa7.a
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+37
+199
+fa7.b
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+38
+200
+fa7.cin
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+39
+202
+fa7.cout
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+40
+201
+fa7.sum
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+41
+5
+A
+7
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+42
+13
+B
+7
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#SIGNALTUPLE#
+43
+21
+Cin
+0
+0
+<obsolete>
+0
+<reference>
+0
+<resetValue>
+
+1
+
+u
+
+#POITUPLE#
+1
+11
+2
+1
+0
+0
+0
+1
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+1
+20
+1
+fa0
+<signalCorrelation-vector>
+0
+0
+0
+1
+1
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa0
+11
+12
+4
+4
+#POITUPLE#
+2
+11
+2
+1
+0
+0
+0
+1
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+2
+20
+1
+fa0
+<signalCorrelation-vector>
+0
+0
+0
+1
+2
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa0
+14
+15
+4
+4
+#POITUPLE#
+3
+11
+2
+1
+0
+0
+0
+1
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+3
+20
+1
+fa0
+<signalCorrelation-vector>
+0
+0
+0
+1
+3
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa0
+17
+20
+4
+4
+#POITUPLE#
+4
+11
+2
+1
+0
+0
+0
+1
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+4
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+4
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa0
+17
+21
+5
+5
+#POITUPLE#
+5
+11
+2
+1
+0
+0
+0
+1
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+5
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+5
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa0
+12
+15
+5
+5
+#POITUPLE#
+6
+11
+2
+1
+0
+0
+0
+2
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+6
+20
+1
+fa1
+<signalCorrelation-vector>
+0
+0
+0
+1
+6
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa1
+11
+12
+4
+4
+#POITUPLE#
+7
+11
+2
+1
+0
+0
+0
+2
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+7
+20
+1
+fa1
+<signalCorrelation-vector>
+0
+0
+0
+1
+7
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa1
+14
+15
+4
+4
+#POITUPLE#
+8
+11
+2
+1
+0
+0
+0
+2
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+8
+20
+1
+fa1
+<signalCorrelation-vector>
+0
+0
+0
+1
+8
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa1
+17
+20
+4
+4
+#POITUPLE#
+9
+11
+2
+1
+0
+0
+0
+2
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+9
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+9
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa1
+17
+21
+5
+5
+#POITUPLE#
+10
+11
+2
+1
+0
+0
+0
+2
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+10
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+10
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa1
+12
+15
+5
+5
+#POITUPLE#
+11
+11
+2
+1
+0
+0
+0
+3
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+11
+20
+1
+fa2
+<signalCorrelation-vector>
+0
+0
+0
+1
+11
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa2
+11
+12
+4
+4
+#POITUPLE#
+12
+11
+2
+1
+0
+0
+0
+3
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+12
+20
+1
+fa2
+<signalCorrelation-vector>
+0
+0
+0
+1
+12
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa2
+14
+15
+4
+4
+#POITUPLE#
+13
+11
+2
+1
+0
+0
+0
+3
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+13
+20
+1
+fa2
+<signalCorrelation-vector>
+0
+0
+0
+1
+13
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa2
+17
+20
+4
+4
+#POITUPLE#
+14
+11
+2
+1
+0
+0
+0
+3
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+14
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+14
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa2
+17
+21
+5
+5
+#POITUPLE#
+15
+11
+2
+1
+0
+0
+0
+3
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+15
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+15
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa2
+12
+15
+5
+5
+#POITUPLE#
+16
+11
+2
+1
+0
+0
+0
+4
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+16
+20
+1
+fa3
+<signalCorrelation-vector>
+0
+0
+0
+1
+16
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa3
+11
+12
+4
+4
+#POITUPLE#
+17
+11
+2
+1
+0
+0
+0
+4
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+17
+20
+1
+fa3
+<signalCorrelation-vector>
+0
+0
+0
+1
+17
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa3
+14
+15
+4
+4
+#POITUPLE#
+18
+11
+2
+1
+0
+0
+0
+4
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+18
+20
+1
+fa3
+<signalCorrelation-vector>
+0
+0
+0
+1
+18
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa3
+17
+20
+4
+4
+#POITUPLE#
+19
+11
+2
+1
+0
+0
+0
+4
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+19
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+19
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa3
+17
+21
+5
+5
+#POITUPLE#
+20
+11
+2
+1
+0
+0
+0
+4
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+20
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+20
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa3
+12
+15
+5
+5
+#POITUPLE#
+21
+11
+2
+1
+0
+0
+0
+5
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+21
+20
+1
+fa4
+<signalCorrelation-vector>
+0
+0
+0
+1
+21
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa4
+11
+12
+4
+4
+#POITUPLE#
+22
+11
+2
+1
+0
+0
+0
+5
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+22
+20
+1
+fa4
+<signalCorrelation-vector>
+0
+0
+0
+1
+22
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa4
+14
+15
+4
+4
+#POITUPLE#
+23
+11
+2
+1
+0
+0
+0
+5
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+23
+20
+1
+fa4
+<signalCorrelation-vector>
+0
+0
+0
+1
+23
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa4
+17
+20
+4
+4
+#POITUPLE#
+24
+11
+2
+1
+0
+0
+0
+5
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+24
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+24
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa4
+17
+21
+5
+5
+#POITUPLE#
+25
+11
+2
+1
+0
+0
+0
+5
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+25
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+25
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa4
+12
+15
+5
+5
+#POITUPLE#
+26
+11
+2
+1
+0
+0
+0
+6
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+26
+20
+1
+fa5
+<signalCorrelation-vector>
+0
+0
+0
+1
+26
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa5
+11
+12
+4
+4
+#POITUPLE#
+27
+11
+2
+1
+0
+0
+0
+6
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+27
+20
+1
+fa5
+<signalCorrelation-vector>
+0
+0
+0
+1
+27
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa5
+14
+15
+4
+4
+#POITUPLE#
+28
+11
+2
+1
+0
+0
+0
+6
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+28
+20
+1
+fa5
+<signalCorrelation-vector>
+0
+0
+0
+1
+28
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa5
+17
+20
+4
+4
+#POITUPLE#
+29
+11
+2
+1
+0
+0
+0
+6
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+29
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+29
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa5
+17
+21
+5
+5
+#POITUPLE#
+30
+11
+2
+1
+0
+0
+0
+6
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+30
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+30
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa5
+12
+15
+5
+5
+#POITUPLE#
+31
+11
+2
+1
+0
+0
+0
+7
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+31
+20
+1
+fa6
+<signalCorrelation-vector>
+0
+0
+0
+1
+31
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa6
+11
+12
+4
+4
+#POITUPLE#
+32
+11
+2
+1
+0
+0
+0
+7
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+32
+20
+1
+fa6
+<signalCorrelation-vector>
+0
+0
+0
+1
+32
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa6
+14
+15
+4
+4
+#POITUPLE#
+33
+11
+2
+1
+0
+0
+0
+7
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+33
+20
+1
+fa6
+<signalCorrelation-vector>
+0
+0
+0
+1
+33
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa6
+17
+20
+4
+4
+#POITUPLE#
+34
+11
+2
+1
+0
+0
+0
+7
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+34
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+34
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa6
+17
+21
+5
+5
+#POITUPLE#
+35
+11
+2
+1
+0
+0
+0
+7
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+35
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+35
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa6
+12
+15
+5
+5
+#POITUPLE#
+36
+11
+2
+1
+0
+0
+0
+8
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+36
+20
+1
+fa7
+<signalCorrelation-vector>
+0
+0
+0
+1
+36
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa7
+11
+12
+4
+4
+#POITUPLE#
+37
+11
+2
+1
+0
+0
+0
+8
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+37
+20
+1
+fa7
+<signalCorrelation-vector>
+0
+0
+0
+1
+37
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa7
+14
+15
+4
+4
+#POITUPLE#
+38
+11
+2
+1
+0
+0
+0
+8
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+38
+20
+1
+fa7
+<signalCorrelation-vector>
+0
+0
+0
+1
+38
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa7
+17
+20
+4
+4
+#POITUPLE#
+39
+11
+2
+1
+0
+0
+0
+8
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+39
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+39
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa7
+17
+21
+5
+5
+#POITUPLE#
+40
+11
+2
+1
+0
+0
+0
+8
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+40
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+40
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+fa7
+12
+15
+5
+5
+#POITUPLE#
+41
+11
+2
+1
+0
+0
+0
+0
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+41
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+41
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+
+17
+18
+24
+24
+#POITUPLE#
+42
+11
+2
+1
+0
+0
+0
+0
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+42
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+42
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+
+17
+18
+25
+25
+#POITUPLE#
+43
+11
+2
+1
+0
+0
+0
+0
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+
+1
+clock
+1
+1
+43
+20
+0
+<signalCorrelation-vector>
+0
+0
+0
+1
+43
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+
+11
+14
+26
+26
+#POITUPLE#
+44
+11
+2
+1
+0
+0
+0
+0
+<user-defined>
+0
+<obsolete>
+0
+<userdefined-clocks>
+0
+0
+<clocks>
+1
+clock
+:global_clock
+1
+clock
+1
+0
+20
+1
+rca
+<signalCorrelation-vector>
+0
+0
+0
+1
+44
+0
+0
+0
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+
+9
+12
+48
+54
+#MESSAGETUPLE#
+0
+1
+1
+INS_NR_INPR
+Warning
+"Input port 'fa0.a' of instance 'fa0' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa0.a
+0 fa0
+</string-helpers>
+<message-args>
+fa0.a
+fa0
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+2
+2
+INS_NR_INPR
+Warning
+"Input port 'fa0.b' of instance 'fa0' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa0.b
+0 fa0
+</string-helpers>
+<message-args>
+fa0.b
+fa0
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+3
+3
+INS_NR_INPR
+Warning
+"Input port 'fa0.cin' of instance 'fa0' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa0.cin
+0 fa0
+</string-helpers>
+<message-args>
+fa0.cin
+fa0
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+4
+4
+OTP_NR_ASYA
+Warning
+"Output port 'fa0.cout' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa0.cout
+</string-helpers>
+<message-args>
+fa0.cout
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+5
+5
+OTP_NR_ASYA
+Warning
+"Output port 'fa0.sum' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa0.sum
+</string-helpers>
+<message-args>
+fa0.sum
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+6
+6
+INS_NR_INPR
+Warning
+"Input port 'fa1.a' of instance 'fa1' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa1.a
+0 fa1
+</string-helpers>
+<message-args>
+fa1.a
+fa1
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+7
+7
+INS_NR_INPR
+Warning
+"Input port 'fa1.b' of instance 'fa1' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa1.b
+0 fa1
+</string-helpers>
+<message-args>
+fa1.b
+fa1
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+8
+8
+INS_NR_INPR
+Warning
+"Input port 'fa1.cin' of instance 'fa1' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa1.cin
+0 fa1
+</string-helpers>
+<message-args>
+fa1.cin
+fa1
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+9
+9
+OTP_NR_ASYA
+Warning
+"Output port 'fa1.cout' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa1.cout
+</string-helpers>
+<message-args>
+fa1.cout
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+10
+10
+OTP_NR_ASYA
+Warning
+"Output port 'fa1.sum' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa1.sum
+</string-helpers>
+<message-args>
+fa1.sum
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+11
+11
+INS_NR_INPR
+Warning
+"Input port 'fa2.a' of instance 'fa2' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa2.a
+0 fa2
+</string-helpers>
+<message-args>
+fa2.a
+fa2
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+12
+12
+INS_NR_INPR
+Warning
+"Input port 'fa2.b' of instance 'fa2' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa2.b
+0 fa2
+</string-helpers>
+<message-args>
+fa2.b
+fa2
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+13
+13
+INS_NR_INPR
+Warning
+"Input port 'fa2.cin' of instance 'fa2' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa2.cin
+0 fa2
+</string-helpers>
+<message-args>
+fa2.cin
+fa2
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+14
+14
+OTP_NR_ASYA
+Warning
+"Output port 'fa2.cout' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa2.cout
+</string-helpers>
+<message-args>
+fa2.cout
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+15
+15
+OTP_NR_ASYA
+Warning
+"Output port 'fa2.sum' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa2.sum
+</string-helpers>
+<message-args>
+fa2.sum
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+16
+16
+INS_NR_INPR
+Warning
+"Input port 'fa3.a' of instance 'fa3' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa3.a
+0 fa3
+</string-helpers>
+<message-args>
+fa3.a
+fa3
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+17
+17
+INS_NR_INPR
+Warning
+"Input port 'fa3.b' of instance 'fa3' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa3.b
+0 fa3
+</string-helpers>
+<message-args>
+fa3.b
+fa3
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+18
+18
+INS_NR_INPR
+Warning
+"Input port 'fa3.cin' of instance 'fa3' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa3.cin
+0 fa3
+</string-helpers>
+<message-args>
+fa3.cin
+fa3
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+19
+19
+OTP_NR_ASYA
+Warning
+"Output port 'fa3.cout' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa3.cout
+</string-helpers>
+<message-args>
+fa3.cout
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+20
+20
+OTP_NR_ASYA
+Warning
+"Output port 'fa3.sum' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa3.sum
+</string-helpers>
+<message-args>
+fa3.sum
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+21
+21
+INS_NR_INPR
+Warning
+"Input port 'fa4.a' of instance 'fa4' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa4.a
+0 fa4
+</string-helpers>
+<message-args>
+fa4.a
+fa4
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+22
+22
+INS_NR_INPR
+Warning
+"Input port 'fa4.b' of instance 'fa4' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa4.b
+0 fa4
+</string-helpers>
+<message-args>
+fa4.b
+fa4
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+23
+23
+INS_NR_INPR
+Warning
+"Input port 'fa4.cin' of instance 'fa4' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa4.cin
+0 fa4
+</string-helpers>
+<message-args>
+fa4.cin
+fa4
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+24
+24
+OTP_NR_ASYA
+Warning
+"Output port 'fa4.cout' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa4.cout
+</string-helpers>
+<message-args>
+fa4.cout
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+25
+25
+OTP_NR_ASYA
+Warning
+"Output port 'fa4.sum' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa4.sum
+</string-helpers>
+<message-args>
+fa4.sum
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+26
+26
+INS_NR_INPR
+Warning
+"Input port 'fa5.a' of instance 'fa5' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa5.a
+0 fa5
+</string-helpers>
+<message-args>
+fa5.a
+fa5
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+27
+27
+INS_NR_INPR
+Warning
+"Input port 'fa5.b' of instance 'fa5' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa5.b
+0 fa5
+</string-helpers>
+<message-args>
+fa5.b
+fa5
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+28
+28
+INS_NR_INPR
+Warning
+"Input port 'fa5.cin' of instance 'fa5' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa5.cin
+0 fa5
+</string-helpers>
+<message-args>
+fa5.cin
+fa5
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+29
+29
+OTP_NR_ASYA
+Warning
+"Output port 'fa5.cout' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa5.cout
+</string-helpers>
+<message-args>
+fa5.cout
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+30
+30
+OTP_NR_ASYA
+Warning
+"Output port 'fa5.sum' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa5.sum
+</string-helpers>
+<message-args>
+fa5.sum
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+31
+31
+INS_NR_INPR
+Warning
+"Input port 'fa6.a' of instance 'fa6' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa6.a
+0 fa6
+</string-helpers>
+<message-args>
+fa6.a
+fa6
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+32
+32
+INS_NR_INPR
+Warning
+"Input port 'fa6.b' of instance 'fa6' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa6.b
+0 fa6
+</string-helpers>
+<message-args>
+fa6.b
+fa6
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+33
+33
+INS_NR_INPR
+Warning
+"Input port 'fa6.cin' of instance 'fa6' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa6.cin
+0 fa6
+</string-helpers>
+<message-args>
+fa6.cin
+fa6
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+34
+34
+OTP_NR_ASYA
+Warning
+"Output port 'fa6.cout' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa6.cout
+</string-helpers>
+<message-args>
+fa6.cout
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+35
+35
+OTP_NR_ASYA
+Warning
+"Output port 'fa6.sum' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa6.sum
+</string-helpers>
+<message-args>
+fa6.sum
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+36
+36
+INS_NR_INPR
+Warning
+"Input port 'fa7.a' of instance 'fa7' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa7.a
+0 fa7
+</string-helpers>
+<message-args>
+fa7.a
+fa7
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+37
+37
+INS_NR_INPR
+Warning
+"Input port 'fa7.b' of instance 'fa7' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa7.b
+0 fa7
+</string-helpers>
+<message-args>
+fa7.b
+fa7
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+38
+38
+INS_NR_INPR
+Warning
+"Input port 'fa7.cin' of instance 'fa7' is not a register"
+0
+<label>
+
+<string-helpers>
+0 fa7.cin
+0 fa7
+</string-helpers>
+<message-args>
+fa7.cin
+fa7
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+39
+39
+OTP_NR_ASYA
+Warning
+"Output port 'fa7.cout' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa7.cout
+</string-helpers>
+<message-args>
+fa7.cout
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+40
+40
+OTP_NR_ASYA
+Warning
+"Output port 'fa7.sum' is assigned asynchronously"
+0
+<label>
+
+<string-helpers>
+0 fa7.sum
+</string-helpers>
+<message-args>
+fa7.sum
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+41
+41
+MOD_NO_IPRG
+Warning
+"Input port 'A' of top-level design-unit is not registered"
+0
+<label>
+
+<string-helpers>
+</string-helpers>
+<message-args>
+A
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+42
+42
+MOD_NO_IPRG
+Warning
+"Input port 'B' of top-level design-unit is not registered"
+0
+<label>
+
+<string-helpers>
+</string-helpers>
+<message-args>
+B
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+43
+43
+MOD_NO_IPRG
+Warning
+"Input port 'Cin' of top-level design-unit is not registered"
+0
+<label>
+
+<string-helpers>
+</string-helpers>
+<message-args>
+Cin
+</message-args>
+<waivers>
+0
+0
+1
+#MESSAGETUPLE#
+0
+44
+44
+MOD_NS_GLGC
+Warning
+"Glue logic inferred in top-level design-unit 'rca'"
+0
+<label>
+
+<string-helpers>
+</string-helpers>
+<message-args>
+rca
+</message-args>
+<waivers>
+0
+0
+1
+#MODULETUPLE#
+1
+full_adder
+8
+1
+2
+3
+4
+5
+6
+7
+8
+#INSTANCETUPLE#
+1
+fa0
+1
+#INSTANCETUPLE#
+2
+fa1
+1
+#INSTANCETUPLE#
+3
+fa2
+1
+#INSTANCETUPLE#
+4
+fa3
+1
+#INSTANCETUPLE#
+5
+fa4
+1
+#INSTANCETUPLE#
+6
+fa5
+1
+#INSTANCETUPLE#
+7
+fa6
+1
+#INSTANCETUPLE#
+8
+fa7
+1
+<source-checksums>
+0
+<tag-defenition>
+20
+
+23
+
+   module top (clk1,reset,out);
+   input clk1,reset;
+   reg [7:0] count1;
+   output [7:0] out;
+   always @(posedge clk1)begin
+     if(!reset)begin
+       count1 <= 8'b00000000;
+     end
+     else begin
+       if (count1 == 8'b11111110)
+       begin
+          count1 <= 8'b00000000;
+       end
+       else begin
+         count1 = count1+ 8'b00000010;
+       end
+     end
+   end
+   assign out = count1;
+   endmodule
+   In the given example, a violation is reported for count1, in which the signal
+   does not toggle to its original value at any point of time.
+ARY_IS_OOBI
+20
+   A bit/part select reference in an expression has an index specification
+   outside of the defined range of the variable.
+   This can lead to unexpected results. It is
+   recommended that this reference be modified such that the index/subrange
+   falls within the defined range.
+   The following code illustrates the problem.
+   module test1 (a, b, out1);
+   input [3:0] a;
+   input [3:0] b;
+   output out1;
+   wire [3:0] a;
+   reg [2:0] out1;
+   wire [2:-1] q;
+   wire [2:-4] w;
+   always @(a or b)
+       out1 = q[4] & b[3];
+       assign a[3] = out1[3];
+     assign q = w[1+:3];
+   endmodule
+   In the above code, 'q[4]' and 'out1[3]' are used, which are outside the defined range.
+ASG_IS_XRCH
+12
+   A reachable X assignment was detected in the design.
+   If the X assignment is reachable, it will become
+   an active X source. 'X' source present in the design can lead to unexpected functionality.
+
+   The following examples illustrates this problem:
+   always @(port_a or port_b or port_c or port_d)
+   casez(port_d)
+       2'b00: port_e = port_a;
+       2'b01: port_e = port_b;
+       2'b10: port_e = port_c;
+       2'b11: port_e = 4'b00xx;
+   endcase
+BLK_NO_RCHB
+20
+   Unreachable block statement was detected. This needs to be reviewed to determine if this is intentional or undesired. RTL needs to be modified accordingly.
+   The following example illustrates the issue:
+
+   module blkif (out, a, b);
+   input a, b;
+   output out;
+   reg out;
+   wire sel;
+   assign sel = 1'b1;
+   always @(sel or a or b)
+   begin
+   if (sel)
+       out <= a;
+   else
+       out <= b;
+   end
+  endmodule
+  In the given example, a violation is reported as 'sel' has a
+  a constant value due to which one branch of the 'if' block is not reachable.
+
+BUS_IS_CONT
+8
+   The specified bus has multiple drivers which can
+   be active simultaneously. This may lead to signal/register
+   having undefined/unexpected value.
+
+   The following example illustrates the problem:
+   assign sig_a = var_a;
+   assign sig_a = var_b;
+   In the above example, 'sig_a' is multiply driven.
+BUS_IS_FLOT
+21
+   A bus without any driver was detected. This could be unintentional and can lead to unexpected functionality.
+
+   Following example illustrates this scenario:
+   module mod_a(port_a, port_b, port_c, reg_a, reg_b, reg_c);
+       input [1:0] port_a, port_b, port_c;
+       output [1:0] reg_a, reg_b, reg_c;
+       reg  [1:0] reg_a;
+       reg  [1:0] reg_b;
+       reg  [1:0] reg_c;
+       wire [1:0] wir_a;
+       wire [1:0] wir_b;
+       wire [1:0] wir_c;
+
+       assign wire_a = port_a;
+       assign reg_a = wir_a;
+       assign reg_b = wir_b;
+
+   endmodule
+
+   reg_b is a floating bus.
+   Design needs to be remodelled to avoid this problem.
+CAS_IS_DFRC
+31
+   The case statement has a default case which is reachable. This could be a result of an incompletely specified case.
+   The following example illustrates this scenario:
+
+   module FSM (clk, rst);
+   input clk, rst;
+   reg [2:0] state, next;
+   wire en;
+   always @(posedge clk)
+       if (rst)
+           state <= 3'b000;
+       else
+           state <= next;
+   always @(state)
+   begin
+   case(state)
+       3'b000:
+           next = 3'b001;
+       3'b001:
+           if (en)
+               next = 3'b010;
+           else
+               next = 3'b011;
+       3'b010:
+               next = 3'b100;
+       3'b011:
+               next = 3'b101;
+       default:
+               next = 3'bxxx;
+   endcase
+   end
+   endmodule
+CAS_NO_PRIO
+16
+   The keywords 'unique' and 'priority' indicate the intent that the case statement will have exactly one case item that matches the case expression. However, the specified case statement, qualified with a'priority' keyword, does not have all the cases covered.
+   The following example illustrates this problem:
+   module mod_a (port_a, port_b, port_c);
+       input [3:0] port_a;
+       input [1:0] port_c;
+       output port_b;
+       reg port_b;
+       always @(port_c)
+       begin
+           priority case(port_c)
+           2'b01 : port_b = port_a[1];
+           2'b10 : port_b = port_a[2];
+           2'b11 : port_b = port_a[3];
+       endcase
+       end
+   endmodule
+CAS_NO_UNIQ
+18
+   The keywords 'unique' and 'priority' indicate the intent that the case statement will have exactly one case item that matches the case expression. However, the specified case statement, qualified with a'unique' keyword, has more than one case item that matches the
+   case expression.
+   The following example illustrates this problem:
+   reg  [3:0]  reg_a;
+   always @(posedge clk)
+   begin
+       reg_a = 12;
+       unique case ( reg_a )
+       6, 12, 14:  out_a = 32'd10012;
+       2, 6, 7:    out_a = 32'd10015;
+       3, 12, 10:  out_a = 32'd50009;
+       default:    out_a = 32'd0;
+   endcase
+   end
+
+   In the above code example, 'reg_a' is used as the case expression in a
+   'unique case' statement, where two of the case item expressions are 12.
+   It is recommended that case item expressions are mutually exclusive.
+EXP_IS_OVFL
+20
+   Arithmetic operation results in overflow of bits leading to potential loss of data.
+   The following example illustrates the problem:
+
+   module mod_a();
+       reg  [1:0] reg_a;
+       reg  [1:0] reg_b;
+       reg  [1:0] reg_c;
+       wire [1:0] wir_a;
+       wire [1:0] wir_b;
+       wire [1:0] wir_c;
+       assign wir_a = reg_a + 2'd2;
+       assign wir_b = reg_b + 2'b11;
+       assign wir_c = reg_c - 2'b11;
+   endmodule
+
+   In the above code, 2-bit wires, wir_a, wir_b, wir_c
+   are being assigned a value that can be greater than
+   the maximum value that it can hold. This can lead to loss
+   of bits.
+   Remodel the design to avoid this violation.
+FSM_IS_DLCK
+45
+   A deadlock situation has been detected for a state of the FSM. This can occur if either
+   there is no outgoing edge from the current state or the condition of the outgoing edge
+   cannot be met. To avoid this violation, modify the RTL and rerun the design.
+   Consider the given example:
+   module FSM (din, a_rst, clk, z_o);
+      input  din, a_rst,clk;
+      output z_o;
+      reg z_o;
+      parameter [1:0] s0=0, s1=1, s2=2;
+      reg [1:0] ps, ns;
+      // sequential block
+      always @ (posedge clk or posedge a_rst)
+      begin: seq_block
+         if (a_rst)
+            ps = s0;
+         else
+            ps = ns;
+      end
+
+      // combinational block
+      always @ (ps or din)
+      begin: comb_block
+         ns  = s0;
+         z_o = 1'b1;
+         case (ps)
+           s0: begin
+             z_o = 1'b0;
+              end
+           s1: begin
+                if (din == 1'b0)
+                   ns = s0;
+                else
+                   ns = s2;
+              end
+           s2: begin
+                if (din == 1'b1)
+                   ns = s1;
+                else
+                   ns = s0;
+              end
+         endcase
+      end
+   endmodule
+   In the given example, after reaching s0, the design remains in that state.
+   This means that a deadlock has been reached, and a violation is reported.
+FSM_IS_LLCK
+62
+   Livelock condition detected for the FSM. The states of the processes involved in this
+   condition constantly change with regard to one another but do not progress to some other state.
+   To avoid this violation, modify the RTL and rerun the design.
+   Consider the given example:
+   module FSM (err, ack,req, clk, rst);
+   output err;
+   output [3:0] ack;
+   input [3:0] req;
+   input clk, rst;
+   reg err;
+   reg [3:0] ack;
+   reg [2:0] state, next;
+   integer i;
+   always @(posedge clk)
+      if (rst)
+        state <= 3'b000;
+      else
+        state <= next;
+   always @(state or req)
+   begin
+      next = 3'bxxx;
+      err = 0;
+      ack = 0;
+    case(state)
+           3'b000: begin
+                  case(req)
+                     4'b0001 : next = 3'b001;
+                     default : next = 3'b000;
+                 endcase
+                 end
+           3'b001: begin
+                  case(req)
+                     4'b0010 : next = 3'b010;
+                     default : next = 3'b001;
+                 endcase
+                 ack[0] = 1;
+                 ack[1] = 1;
+               end
+           3'b010: begin
+                  case(req)
+                     4'b0100 : next = 3'b011;
+                 endcase
+                 ack[1] = 1;
+                 ack[2] = 1;
+               end
+           3'b011: begin
+                  case(req)
+                     4'b1000 : next = 3'b100; // missing default statement
+                 endcase
+                 ack[3] = 1;
+               end
+           3'b100: begin
+                  case(req)
+                     4'b0000 : next = 3'b000;
+                     default : next = 3'b100;
+                 endcase
+                 err = 1;
+                 end
+      endcase
+      end
+   endmodule
+   In the given example, a Livelock is detected at state 3'b011 and a violation is reported.
+FSM_NO_MTRN
+36
+   An unreachable consequent transition in a FSM has been detected. There is no
+   scenario where the mentioned source state will move to the first target state
+   and then to the next target state in sequence.
+
+   The following example illustrates this scenario:
+
+   module FSM (clk, rst);
+   input clk, rst;
+   reg [2:0] state, next;
+   wire en;
+   always @(posedge clk)
+       if (rst)
+           state <= 2'b00;
+       else
+           state <= next;
+   always @(state)
+   begin
+   case(state)
+          2'b00:
+            next = 2'b01;
+           2'b01:
+             if (en)
+                 next = 2'b10;
+             else
+                 next = 2'b11;
+           2'b10:
+             next = 2'b11;
+           2'b11:
+             next = 2'b00;
+           default:
+             next = 2'bxx;
+   endcase
+   end
+   endmodule
+
+   In this example, if 'en' is stuck at 1'b0, the transition from 2'b01 to 2'b10 and then to 2'b11 is unreachable.
+FSM_NO_RCHB
+33
+   There are unreachable states in the specified FSM. The unreachable
+   states may create extra states that were not intended.
+   The tool is unable to perform analysis for reachable states if variables
+   are used in the combinational logic for the next state computations
+   and therefore, takes a pessimistic approach.
+
+   params FSMURS { fsm_states_in_default_clause="no/yes" }
+   The default value for this parameter is 'no'.
+   By default, the states that can only be reached from the default clause
+   of the case statement are not considered for next state computations
+   and are reported as unreachable states in the FSM.
+   When the value of the parameter is set to 'yes', the tool
+   considers the states in the default clause of the case statement as
+   reachable.
+
+   The following code illustrates the occurrence of FSMURS
+
+   pro_comb : process (fsm, d)
+   begin
+       case fsm is
+         when State_0 =>
+             z <= '0';
+             next_fsm <= State_1;
+         when State_1 =>
+             z <= '1';
+             next_fsm <= State_0;
+         when State_2 =>
+             z <= d;
+             next_fsm <= State_0;
+       end case;
+   end process pro_comb;
+   In the above code,'State_2' is reported as an unreachable state because
+  there is no path to this state from any other valid state in the FSM.
+FSM_NO_TRRN
+33
+   An unreachable transition in a FSM has been detected. There is no scenario where the mentioned source state will move to the mentioned target state.
+   The following example illustrates this scenario:
+
+   module FSM (clk, rst);
+   input clk, rst;
+   reg [1:0] state, next;
+   wire en;
+   always @(posedge clk)
+      if (rst)
+        state <= 2'b00;
+      else
+        state <= next;
+   always @(state)
+   begin
+   case(state)
+           2'b00:
+             next = 2'b01;
+           2'b01:
+               if (en)
+                   next = 2'b10;
+               else
+                   next = 2'b11;
+           2'b10:
+               next = 2'b11;
+           2'b11:
+               next = 2'b00;
+           default:
+               next = 2'bxx;
+   endcase
+   end
+   endmodule
+
+   In this example, if 'en' is stuck at 1'b0, the transition from 2'b01 to 2'b10 is unreachable.
+MOD_IS_FCMB
+55
+    A combinational loop has been detected involving the listed
+    signals/wires/expressions. As Per RMM section 5.5.3, you should avoid
+    combinational feedback that is looping of combinational processes.
+    The following code illustrates the occurrence of MOD_IS_FCMB.
+
+    library ieee;
+    use ieee.std_logic_1164.all;
+    entity TEST is
+      port (
+      a,b,c,d,e,f: buffer std_logic;
+      o ,o2 : out std_logic);
+    end;
+
+    Architecture structural of test is
+    component NAND_2
+    port (I0, I1: in std_logic;
+          o: buffer std_logic);
+    end component;
+
+    component OR_2
+       port (I0, I1: in std_logic;
+             o:      buffer std_logic);
+    end component;
+    begin
+       x1: NAND_2 port map (a, b,c);
+       x2: OR_2 port map (c,d,b);
+    end structural;
+    library ieee;
+    use ieee.std_logic_1164.all;
+
+    entity nand_2 is
+    port (I0, I1: in std_logic;
+         o: buffer std_logic);
+    end;
+    architecture dataflow of NAND_2 is
+    begin
+       O <= I0 nand I1;
+    end dataflow;
+
+    library ieee;
+    use ieee.std_logic_1164.all;
+
+    entity OR_2 is
+    port (I0, I1: in std_logic;
+           o : buffer std_logic);
+    end entity;
+
+    architecture dataflow of OR_2 is
+    begin
+       O <= I0 or I1;
+    end dataflow;
+
+    In the above example, "c" is NAND of "a" and "b" and "b" is OR of "c" and "d"
+    resulting in a combinational feedback loop between c and b. This kind of
+    looping of combinational processes is not a good design practice.
+SIG_IS_DLCK
+46
+   A deadlock situation has been detected for a signal.
+   To avoid this violation, modify the RTL and rerun the design.
+   Consider the given example:
+
+   module FSM (din, a_rst, clk, z_o);
+     input  din, a_rst,clk;
+     output z_o;
+     reg z_o;
+     parameter [1:0] s0=0, s1=1, s2=2;
+     reg [1:0] ps, ns;
+     // sequential block
+     always @ (posedge clk or posedge a_rst)
+     begin: seq_block
+       if (a_rst)
+          ps = s0;
+       else
+          ps = ns;
+     end
+
+     // combinational block
+     always @ (ps or din)
+     begin: comb_block
+        ns  = s0;
+        z_o = 1'b1;
+        case (ps)
+          s0: begin
+           z_o = 1'b0;
+              end
+          s1: begin
+                if (din == 1'b0)
+                  ns = s0;
+                else
+                  ns = s2;
+              end
+          s2: begin
+                if (din == 1'b1)
+                  ns = s1;
+                else
+                 ns = s0;
+             end
+           endcase
+         end
+    endmodule
+
+   In the given example, after reaching s0, the design remains in that state.
+   This means that a deadlock has been reached, and a violation is reported
+SIG_IS_STCK
+17
+   A logic element stuck at a constant value has been detected. There is no design scenario where the logic element will get any other value.
+   The following example illustrates this scenario
+
+   module mod_a(clk, rst, port_a, port_b);
+      input clk, rst, port_a;
+      output port_b;
+      reg port_b;
+      always @(posedge clk or negedge rst)
+      begin
+      if (!rst)
+          port_b = 1'b1;
+      else
+          port_b = port_a | 1'b1;
+      end
+   endmodule
+   In this example 'port_b' is always stuck at '1'b1'.
+   To avoid this violation, modify the RTL.
+SIG_NO_TGFL
+24
+   The signal has not toggled from 1 to 0. Modify the RTL and rerun the design.
+   Consider the given example:
+   module top (clk1,reset,out);
+   input clk1,reset;
+   reg [7:0] count1;
+   output [7:0] out;
+   always @(posedge clk1)begin
+     if(!reset)begin
+       count1 <= 8'b00000000;
+     end
+     else begin
+       if (count1 == 8'b11111110)
+       begin
+          count1 <= 8'b00000000;
+       end
+       else begin
+         count1 = count1+ 8'b00000010;
+       end
+     end
+   end
+   assign out = count1;
+   endmodule
+   In the given example, a violation is reported for count1, in which the signal
+   does not toggle from 1 to 0 at any point of time.
+SIG_NO_TGRS
+25
+   The signal has not toggled from 0 to 1. Modify the RTL and rerun the design.
+   Consider the given example:
+
+   module top (clk1,reset,out);
+   input clk1,reset;
+   reg [7:0] count1;
+   output [7:0] out;
+   always @(posedge clk1)begin
+     if(!reset)begin
+       count1 <= 8'b00000000;
+     end
+     else begin
+       if (count1 == 8'b11111110)
+       begin
+          count1 <= 8'b00000000;
+       end
+       else begin
+         count1 = count1+ 8'b00000010;
+       end
+     end
+   end
+   assign out = count1;
+   endmodule
+   In the given example, a violation is reported for LSB of count1, in which
+   the signal does not toggle from 0 to1 at any point of time.
+<superLintPoiType-tagAndMessage>
+20
+ARITHMETIC_OVERFLOW
+EXP_IS_OVFL
+Arithmetic overflow failure found.
+COMBINATIONAL_LOOP
+MOD_IS_FCMB
+Combinational loop detected passing through: "%1"
+CONTENTION_BUS
+BUS_IS_CONT
+Contention bus failure found in bus "%1".
+DEAD_CODE
+BLK_NO_RCHB
+The block is not reachable.
+DEFAULT_CASE
+CAS_IS_DFRC
+A reachable default case was found.
+FLOATING_BUS
+BUS_IS_FLOT
+Floating bus failure found in bus "%1".
+FSM_MULTI_TRANS_COVER
+FSM_NO_MTRN
+Unreachable consequence transitions (%d1->%d2->%d3) found in the FSM "%1".
+FSM_STATE_COVER
+FSM_NO_RCHB
+Unreachable states found (%d) in the FSM "%1".
+FSM_STATE_DEADLOCK
+FSM_IS_DLCK
+A deadlock situation was found (%d) for a state of the FSM "%1".
+FSM_STATE_LIVELOCK
+FSM_IS_LLCK
+Livelock condition found (%d) in the FSM "%1".
+FSM_TRANS_COVER
+FSM_NO_TRRN
+Unreachable transitions found (%d1->%d2) in the FSM "%1".
+OUT_OF_BOUND_INDEXING
+ARY_IS_OOBI
+Out-of-bound indexing failure found.
+PRIORITY_CASE
+CAS_NO_PRIO
+Priority case failure found.
+SIGNALS_DEADLOCK_SIGNALS
+SIG_IS_DLCK
+The signal "%1" is a deadlock signal.
+SIGNALS_STUCKAT
+SIG_IS_STCK
+The signal "%1" is stuck-at %s.
+SIGNALS_TOGGLE_FALL
+SIG_NO_TGFL
+The signal "%1" has not toggled from 1 to 0.
+SIGNALS_TOGGLE_RISE
+SIG_NO_TGRS
+The signal "%1" has not toggled from 0 to 1.
+SIGNALS_TOGGLE_STABLE
+SIG_NO_TGST
+The signal "%1" has not toggled stable.
+UNIQUE_CASE
+CAS_NO_UNIQ
+Unique case failure found.
+X_ASSIGNMENT
+ASG_IS_XRCH
+A reachable x-assignment was found.
+<top-model-name>
+rca
+<progress-events>
+0
+<alias-tag>
+0
+<tag-mode>
+0
+<property-category-is-enabled>
+0
+<hal-category-is-enabled>
+0
+<candidate-merged-group>
+6
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+<NewGroupType>
+0
+24
+1
+2
+3
+6
+7
+8
+11
+12
+13
+16
+17
+18
+21
+22
+23
+26
+27
+28
+31
+32
+33
+36
+37
+38
+$MOD_NO_IPRG/opt/chandrahaas/TEST/01_RCA_src/rca.v2424
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+24
+24
+MOD_NO_IPRG
+
+<NewGroupType>
+0
+1
+41
+$MOD_NO_IPRG/opt/chandrahaas/TEST/01_RCA_src/rca.v2525
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+25
+25
+MOD_NO_IPRG
+
+<NewGroupType>
+0
+1
+42
+$MOD_NO_IPRG/opt/chandrahaas/TEST/01_RCA_src/rca.v2626
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+26
+26
+MOD_NO_IPRG
+
+<NewGroupType>
+0
+1
+43
+$MOD_NS_GLGC/opt/chandrahaas/TEST/01_RCA_src/rca.v4854
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+48
+54
+MOD_NS_GLGC
+
+<NewGroupType>
+0
+1
+44
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+<NewGroupType>
+0
+16
+4
+5
+9
+10
+14
+15
+19
+20
+24
+25
+29
+30
+34
+35
+39
+40
+<id-to-merged-signature>
+88
+1
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+1
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+2
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+2
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+3
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+3
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+4
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+4
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+5
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+5
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+6
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+6
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+7
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+7
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+8
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+8
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+9
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+9
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+10
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+10
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+11
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+11
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+12
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+12
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+13
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+13
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+14
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+14
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+15
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+15
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+16
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+16
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+17
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+17
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+18
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+18
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+19
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+19
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+20
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+20
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+21
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+21
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+22
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+22
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+23
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+23
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+24
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+24
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+25
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+25
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+26
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+26
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+27
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+27
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+28
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+28
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+29
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+29
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+30
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+30
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+31
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+31
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+32
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+32
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+33
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+33
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+34
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+34
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+35
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+35
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+36
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+36
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+37
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+37
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+38
+<NewGroupType>
+0
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+0
+38
+<NewGroupType>
+1
+$INS_NR_INPR/opt/chandrahaas/TEST/01_RCA_src/rca.v44
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+4
+4
+INS_NR_INPR
+
+1
+39
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+39
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+40
+<NewGroupType>
+0
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+0
+40
+<NewGroupType>
+1
+$OTP_NR_ASYA/opt/chandrahaas/TEST/01_RCA_src/rca.v55
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+5
+5
+OTP_NR_ASYA
+
+1
+41
+<NewGroupType>
+0
+$MOD_NO_IPRG/opt/chandrahaas/TEST/01_RCA_src/rca.v2424
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+24
+24
+MOD_NO_IPRG
+
+0
+41
+<NewGroupType>
+1
+$MOD_NO_IPRG/opt/chandrahaas/TEST/01_RCA_src/rca.v2424
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+24
+24
+MOD_NO_IPRG
+
+1
+42
+<NewGroupType>
+0
+$MOD_NO_IPRG/opt/chandrahaas/TEST/01_RCA_src/rca.v2525
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+25
+25
+MOD_NO_IPRG
+
+0
+42
+<NewGroupType>
+1
+$MOD_NO_IPRG/opt/chandrahaas/TEST/01_RCA_src/rca.v2525
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+25
+25
+MOD_NO_IPRG
+
+1
+43
+<NewGroupType>
+0
+$MOD_NO_IPRG/opt/chandrahaas/TEST/01_RCA_src/rca.v2626
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+26
+26
+MOD_NO_IPRG
+
+0
+43
+<NewGroupType>
+1
+$MOD_NO_IPRG/opt/chandrahaas/TEST/01_RCA_src/rca.v2626
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+26
+26
+MOD_NO_IPRG
+
+1
+44
+<NewGroupType>
+0
+$MOD_NS_GLGC/opt/chandrahaas/TEST/01_RCA_src/rca.v4854
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+48
+54
+MOD_NS_GLGC
+
+0
+44
+<NewGroupType>
+1
+$MOD_NS_GLGC/opt/chandrahaas/TEST/01_RCA_src/rca.v4854
+/opt/chandrahaas/TEST/01_RCA_src/rca.v
+48
+54
+MOD_NS_GLGC
+
+1
+<propertyId-to-fsmInfo>
+0
+<fsmName-to-idleState>
+0
+<fsmName-to-disablingState>
+0
+<idToPrimaryGroupData>
+44
+44
+2
+-1
+<priority>
+1
+0
+43
+2
+-1
+<priority>
+1
+0
+42
+2
+-1
+<priority>
+1
+0
+41
+2
+-1
+<priority>
+1
+0
+40
+2
+-1
+<priority>
+1
+0
+39
+2
+-1
+<priority>
+1
+0
+38
+2
+-1
+<priority>
+1
+0
+37
+2
+-1
+<priority>
+1
+0
+36
+2
+-1
+<priority>
+1
+0
+35
+2
+-1
+<priority>
+1
+0
+34
+2
+-1
+<priority>
+1
+0
+33
+2
+-1
+<priority>
+1
+0
+32
+2
+-1
+<priority>
+1
+0
+31
+2
+-1
+<priority>
+1
+0
+30
+2
+-1
+<priority>
+1
+0
+29
+2
+-1
+<priority>
+1
+0
+28
+2
+-1
+<priority>
+1
+0
+27
+2
+-1
+<priority>
+1
+0
+26
+2
+-1
+<priority>
+1
+0
+25
+2
+-1
+<priority>
+1
+0
+24
+2
+-1
+<priority>
+1
+0
+23
+2
+-1
+<priority>
+1
+0
+10
+2
+-1
+<priority>
+1
+0
+9
+2
+-1
+<priority>
+1
+0
+8
+2
+-1
+<priority>
+1
+0
+7
+2
+-1
+<priority>
+1
+0
+6
+2
+-1
+<priority>
+1
+0
+5
+2
+-1
+<priority>
+1
+0
+1
+2
+-1
+<priority>
+1
+0
+2
+2
+-1
+<priority>
+1
+0
+3
+2
+-1
+<priority>
+1
+0
+4
+2
+-1
+<priority>
+1
+0
+11
+2
+-1
+<priority>
+1
+0
+12
+2
+-1
+<priority>
+1
+0
+13
+2
+-1
+<priority>
+1
+0
+14
+2
+-1
+<priority>
+1
+0
+15
+2
+-1
+<priority>
+1
+0
+16
+2
+-1
+<priority>
+1
+0
+17
+2
+-1
+<priority>
+1
+0
+18
+2
+-1
+<priority>
+1
+0
+19
+2
+-1
+<priority>
+1
+0
+20
+2
+-1
+<priority>
+1
+0
+21
+2
+-1
+<priority>
+1
+0
+22
+2
+-1
+<priority>
+1
+0
+<verificMsgData>
+0
+<isNewFlowUsed>
+1

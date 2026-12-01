@@ -1,6 +1,6 @@
 <div align="center">
 
-#  RTL to GDSII — 8-Bit Ripple Carry Adder
+# ⚡ RTL to GDSII — 8-Bit Ripple Carry Adder
 
 ### From Boolean Logic to Physical Silicon Layout
 
@@ -14,7 +14,7 @@
 
 **An end-to-end ASIC design flow covering front-end design, physical implementation, and signoff verification using Cadence EDA tools.**
 
-[Project Overview](#-project-overview) • [Architecture](#-design-architecture) • [Design Flow](#-rtl-to-gdsii-flow) • [Repository](#-repository-roadmap) • [Getting Started](#-getting-started)
+[Project Overview](#-project-overview) • [Design Flow](#-rtl-to-gdsii-flow) • [Repository](#-repository-roadmap) • [Getting Started](#-getting-started)
 
 </div>
 
@@ -37,40 +37,6 @@ The objective is to connect digital design fundamentals with practical ASIC impl
 | **Documented flow stages** | 18 |
 
 > The die area represents the specified overall die dimensions, not the standard-cell area of the adder.
-
-## 🧩 Design Architecture
-
-The ripple carry adder performs binary addition using eight cascaded full-adder stages. Each stage receives two operand bits and the carry from the preceding stage, producing a sum bit and a carry for the next stage.
-
-```mermaid
-flowchart LR
-    C0([Cin]) --> F0[FA 0]
-    F0 -->|C1| F1[FA 1]
-    F1 -->|C2| F2[FA 2]
-    F2 -->|C3| F3[FA 3]
-    F3 -->|C4| F4[FA 4]
-    F4 -->|C5| F5[FA 5]
-    F5 -->|C6| F6[FA 6]
-    F6 -->|C7| F7[FA 7]
-    F7 --> C8([Cout])
-    classDef adder fill:#155E75,stroke:#67E8F9,color:#FFFFFF,stroke-width:2px;
-    classDef terminal fill:#5B21B6,stroke:#C4B5FD,color:#FFFFFF;
-    class F0,F1,F2,F3,F4,F5,F6,F7 adder;
-    class C0,C8 terminal;
-```
-
-<div align="center">
-<em>Conceptual carry propagation from the least significant bit to the most significant bit. Each full adder also receives A[i] and B[i] and produces S[i].</em>
-</div>
-
-**Full-adder Boolean equations**
-
-```text
-Sum[i]   = A[i] XOR B[i] XOR C[i]
-C[i+1]   = (A[i] AND B[i]) OR ((A[i] XOR B[i]) AND C[i])
-```
-
-The RCA has a straightforward architecture, but its worst-case combinational carry delay grows with operand width. This makes it a useful example for studying synthesis, path timing, placement, and routing effects.
 
 ## 🔄 RTL-to-GDSII Flow
 

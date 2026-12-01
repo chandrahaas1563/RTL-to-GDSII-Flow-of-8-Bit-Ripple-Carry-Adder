@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ RTL to GDSII — 8-Bit Ripple Carry Adder
+#  RTL to GDSII — 8-Bit Ripple Carry Adder
 
 ### From Boolean Logic to Physical Silicon Layout
 
